@@ -1,0 +1,1310 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="author" content="Fatima Khudhair">
+<meta name="copyright" content="© Fatima Khudhair">
+<title>Himmel – Deutsch A1</title>
+<meta name="claude:search" content="Himmel is a German A1 course companion with 24 lessons. Learners enter their name, study vocabulary with Arabic translations, short grammar rules and key sentences, practise the alphabet and pronunciation, listen to sentences for shadowing, write short emails, try an unofficial exam simulation with listening dialogues, and take 10-question quizzes with a score. It has a friendly cloud, a day sky and a night sky.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{
+  --top:#5aa9ee;--bot:#e6f3ff;--ink:#0f2f55;--ink2:#3f5f84;--card:#fff;--line:#b9dbf6;
+  --acc:#2f8fe6;--acci:#fff;--ok:#1c9a6b;--bad:#d4533b;--cloud:#fff;--cloudo:.95;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --top:#0e2442;--bot:#0a1830;--ink:#e6f1ff;--ink2:#9bb6d6;--card:#14304f;--line:#24507f;
+  --acc:#6db6ff;--acci:#08203a;--ok:#4fd1a1;--bad:#ff8a73;--cloud:#8fb8e8;--cloudo:.16}}
+:root[data-theme="dark"]{--top:#0e2442;--bot:#0a1830;--ink:#e6f1ff;--ink2:#9bb6d6;--card:#14304f;--line:#24507f;
+  --acc:#6db6ff;--acci:#08203a;--ok:#4fd1a1;--bad:#ff8a73;--cloud:#8fb8e8;--cloudo:.16}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic","Helvetica Neue",Arial,Tahoma,sans-serif;
+  color:var(--ink);background:var(--bot) linear-gradient(var(--top),var(--bot) 640px) no-repeat;line-height:1.5}
+@supports (background:color-mix(in srgb,red,blue)){body{background:var(--bot) linear-gradient(var(--top),color-mix(in srgb,var(--top) 45%,var(--bot)) 320px,var(--bot) 760px) no-repeat}}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.hero{position:relative;overflow:hidden;padding:34px 20px 64px;text-align:center}
+.hero h1{margin:0;font-size:4.4rem;font-size:clamp(3.4rem,16vw,5.4rem);font-weight:800;letter-spacing:-.03em;line-height:1;position:relative}
+.hero p{margin:6px 0 0;color:var(--ink);position:relative}
+.cloud{position:absolute;left:0;width:230px;height:64px;border-radius:64px;background:var(--cloud);opacity:var(--cloudo);animation:drift 75s linear infinite}
+.cloud::before,.cloud::after{content:"";position:absolute;background:inherit;border-radius:50%}
+.cloud::before{width:100px;height:100px;left:36px;top:-46px}
+.cloud::after{width:76px;height:76px;left:112px;top:-30px}
+.c1{top:40px}.c2{top:110px;transform:scale(.8);animation-duration:95s;animation-delay:-45s}
+.c3{top:150px;transform:scale(.55);animation-duration:120s;animation-delay:-80s}
+@keyframes drift{from{translate:-280px 0}to{translate:100vw 0}}
+@media (prefers-reduced-motion:reduce){.cloud{animation:none;translate:15vw 0}}
+main{max-width:640px;margin:0 auto;padding:0 16px 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.tile{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:start;background:var(--card);border:1px solid var(--line);
+  border-radius:30px 30px 30px 10px;padding:16px;box-shadow:0 8px 24px -14px var(--acc)}
+.tile .ic{font-size:1.8rem;line-height:1.2}.tile b{font-size:1.15rem}
+.ar{color:var(--ink2);font-size:.95rem}
+.bar{display:block;width:100%;height:6px;border-radius:6px;background:var(--line);margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);border-radius:6px}
+.tile small{color:var(--ink2)}
+.total{text-align:center;color:var(--ink2);margin:18px 0 0}
+.back{background:none;border:0;padding:6px 0;color:var(--acc);font-weight:600}
+h2{margin:4px 0 0;font-size:1.9rem}
+.tabs{display:flex;gap:8px;margin:14px 0}
+.tabs button{flex:1;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 0;font-weight:600}
+.tabs button.on{background:var(--acc);color:var(--acci);border-color:var(--acc)}
+.hint{color:var(--ink2);font-size:.9rem;margin:0 0 10px}
+.wc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:12px 14px;margin-bottom:10px;cursor:pointer}
+.row{display:flex;align-items:center;gap:8px}
+.de{flex:1;font-size:1.35rem;font-weight:800}
+.more{display:none;margin-top:6px;border-top:1px dashed var(--line);padding-top:8px}
+.wc.open .more{display:block}
+.more .t{font-size:1.2rem;color:var(--acc);font-weight:600}
+.more .e{margin:2px 0 0;color:var(--ink2)}
+.ib{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--bot);flex:none}
+.ib.on{background:var(--ok);color:#fff;border-color:var(--ok)}
+.rule{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px}
+.rule p{margin:0 0 10px;font-size:1.05rem}
+.rule .x{font-weight:800;font-size:1.1rem;color:var(--acc)}
+.qh{color:var(--ink2);margin-bottom:4px}
+.qp{font-size:1.35rem;font-weight:800;margin:0 0 12px}
+.opt{display:block;width:100%;text-align:start;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:11px 14px;margin-bottom:9px;font-size:1.1rem}
+.opt.ok{border-color:var(--ok);background:rgba(40,170,120,.22)}
+.opt.bad{border-color:var(--bad);background:rgba(220,90,70,.22)}
+.go{background:var(--acc);color:var(--acci);border:0;border-radius:999px;padding:10px 26px;font-weight:800;margin-top:6px}
+.res{text-align:center;padding:10px 0}.res .big{font-size:2.4rem;min-height:3rem}
+.best{color:var(--ink2);font-size:.9rem;margin-bottom:8px}
+footer{text-align:center;color:var(--ink2);font-size:.85rem;padding:0 16px 20px}
+.hi{font-size:1.5rem;font-weight:800;margin:0 0 4px}
+.nm{display:flex;gap:8px;margin:0 0 14px}
+.nm input{flex:1;min-width:0;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px;font:inherit}
+.lk{background:none;border:0;color:var(--ink2);text-decoration:underline;padding:0 0 12px;font-size:.85rem}
+.tile.wide{width:100%;flex-direction:row;align-items:center;gap:12px;margin-bottom:14px}
+.tile.wide .ic{font-size:2rem}
+.lg{display:grid;grid-template-columns:repeat(auto-fill,minmax(60px,1fr));gap:8px;margin-bottom:12px}
+.lt{aspect-ratio:1;min-height:56px;border-radius:20px;border:1px solid var(--line);background:var(--card);font-size:1.4rem;font-weight:800}
+.lt.on{background:var(--acc);color:var(--acci);border-color:var(--acc)}
+.ld{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px 16px;margin-bottom:12px}
+.ld p{margin:2px 0}
+.ws{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:6px}
+.wb{border:1px solid var(--line);background:var(--bot);border-radius:999px;padding:4px 12px}
+audio{width:100%;margin-top:8px}
+.tools{position:absolute;top:12px;left:12px;display:flex;gap:8px;z-index:2}
+.ld textarea{width:100%;border:2px solid var(--line);background:var(--bot);color:var(--ink);border-radius:16px;padding:10px;font:inherit}
+.ck{display:block;padding:4px 0}
+.okb{background:var(--ok);color:#fff;border-color:var(--ok)}
+.badb{background:var(--bad);color:#fff;border-color:var(--bad)}
+.st{margin:8px 0}.st p{margin:0 0 4px}
+.fl{display:block;margin:6px 0}
+.fi{display:block;width:100%;border:2px solid var(--line);background:var(--bot);color:var(--ink);border-radius:14px;padding:8px 12px;font:inherit}
+.fi.ok{border-color:var(--ok)}.fi.bad{border-color:var(--bad)}
+.tabs{flex-wrap:wrap}.tabs button{flex:1 1 auto;padding:8px 12px}
+.tile.soon{opacity:.55;cursor:default}
+.moon,.stars{display:none;position:absolute;pointer-events:none}
+:root[data-theme="dark"] .moon,:root[data-theme="dark"] .stars{display:block}
+.stars{top:0;left:0;right:0;bottom:0;opacity:.75;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 80px 90px,#fff,transparent),radial-gradient(1.5px 1.5px at 140px 50px,#fff,transparent),radial-gradient(1px 1px at 60px 140px,#fff,transparent),radial-gradient(1.5px 1.5px at 190px 120px,#fff,transparent);background-size:220px 170px}
+.moon{top:22px;right:24px;width:34px;height:34px;border-radius:50%;box-shadow:inset -11px -4px 0 0 #f3efcf;transform:rotate(-15deg)}
+
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+#app>*,#qz>*,#gq>*,#mq>*,#yq>*,#shq>*,#sk>*{animation:rise .45s ease both}
+#app>*:nth-child(2){animation-delay:.05s}#app>*:nth-child(3){animation-delay:.1s}#app>*:nth-child(4){animation-delay:.15s}
+.tile{transition:transform .2s ease,box-shadow .2s ease}.tile:not(:disabled):hover{transform:translateY(-3px)}.tile:not(:disabled):active{transform:scale(.97)}
+.opt{transition:transform .15s ease,background .2s ease,border-color .2s ease}.opt:not(:disabled):active{transform:scale(.98)}
+@media (prefers-reduced-motion:reduce){#app>*,#qz>*,#gq>*,#mq>*,#yq>*,#shq>*,#sk>*{animation:none}.tile{transition:none}}
+.sec{margin:22px 0 10px}.sec b{font-size:1.15rem}
+.bul{margin:0 0 8px;padding:0;list-style:none}
+.bul li{position:relative;padding:5px 22px 5px 0;line-height:1.7}
+.bul li::before{content:"";position:absolute;right:2px;top:1.05em;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.exl{direction:ltr;text-align:left;font-weight:800;color:var(--acc);padding:3px 0}
+.welcome{text-align:center;padding:12px 0}.welcome h2{font-size:2rem;margin:6px 0}
+.mascot{max-width:100%;height:auto}
+.hills{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:46px}
+:root[data-theme="dark"] .hills{opacity:.35}
+.icn{width:46px;height:46px;flex:none}
+.mot{font-weight:800;font-size:1.1rem;margin:6px 0}
+
+.mascot{display:block;margin:0 auto;max-width:100%;height:auto;animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.mascot .eye{transform-box:fill-box;transform-origin:center;animation:blink 4.5s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.mascot .ray{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.mascot .spk{transform-box:fill-box;transform-origin:center;animation:tw 1.8s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.25;transform:scale(.6)}50%{opacity:1;transform:scale(1)}}
+.ring{width:124px;height:124px;display:block;margin:4px auto;color:var(--ink)}
+.rg{animation:ringin 1.1s ease-out both}
+@keyframes ringin{from{stroke-dashoffset:var(--c)}}
+.sc{font-weight:800;font-size:1.2rem;margin:2px 0}
+.sim{display:inline-block;background:#f0a24a;color:#3a2200;font-weight:800;border-radius:999px;padding:2px 14px;margin:6px 0;font-size:.85rem}
+.by{font-size:.85rem;margin-top:2px}
+@media (prefers-reduced-motion:reduce){.mascot,.mascot *,.rg{animation:none}}
+.cloud{width:190px;height:auto;background:none;border-radius:0;opacity:1}
+.cloud::before,.cloud::after{display:none}
+.cloud svg path,.hills path{fill:var(--cloud)}
+.rb{stroke:var(--line)}
+.rg{stroke:var(--acc)}
+.cloud svg{display:block;width:100%;height:auto;opacity:var(--cloudo)}
+:root[data-theme="dark"] .cloud svg{opacity:.45}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="stars"></span><span class="moon"></span><span class="cloud c1"><svg viewBox="0 0 160 100" aria-hidden="true"><path d="M36 88a24 24 0 0 1 4-47 32 32 0 0 1 60-6 26 26 0 0 1 12 53z"/></svg></span><span class="cloud c2"><svg viewBox="0 0 160 100" aria-hidden="true"><path d="M36 88a24 24 0 0 1 4-47 32 32 0 0 1 60-6 26 26 0 0 1 12 53z"/></svg></span><span class="cloud c3"><svg viewBox="0 0 160 100" aria-hidden="true"><path d="M36 88a24 24 0 0 1 4-47 32 32 0 0 1 60-6 26 26 0 0 1 12 53z"/></svg></span>
+  <div class="tools"><button class="ib" id="tg" aria-label="Theme" onclick="toggleTheme()">🌗</button></div>
+  <h1>Himmel</h1>
+  <p>Deutsch A1 · المستوى الأول</p>
+<svg class="hills" viewBox="0 0 400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46V26C60 8 120 8 190 24S320 40 400 14V46z" opacity=".28"/><path d="M0 46V34C70 20 140 24 210 34S330 40 400 28V46z" opacity=".5"/></svg>
+</header>
+<main id="app"><p class="hint">Lädt… <noscript>JavaScript ist aus · جافا سكربت موقوف بالمتصفح</noscript></p></main>
+<footer>© Fatima Khudhair · Design &amp; Produktion: Fatima Khudhair<br>تصميم وإنتاج: <bdi dir="ltr">Fatima Khudhair</bdi> · جميع الحقوق محفوظة</footer>
+<script>window.onerror=function(m,s,l){var a=document.getElementById("app");if(a)a.innerHTML='<p style="padding:12px;border:2px solid #d4533b;border-radius:16px">Fehler · خطأ: '+String(m).replace(/</g,"&lt;")+' (Zeile '+l+')</p>'};</script>
+<script>setTimeout(function(){var a=document.getElementById("app");if(a&&!window.__ok&&a.textContent.indexOf("Fehler")<0){a.innerHTML='<p style="padding:12px;border:2px solid #d4533b;border-radius:16px">Die App konnte nicht starten. Bitte direkt in Safari öffnen und JavaScript prüfen. <span dir="rtl">التطبيق ما اشتغل. افتح الرابط مباشرة في Safari وتأكد من تفعيل JavaScript.</span><br><small>'+navigator.userAgent+'</small></p>'}},2500);</script>
+<script>(function(){if(!Object.assign)Object.assign=function(t){for(var i=1;i<arguments.length;i++){var s=arguments[i];if(s)for(var k in s)if(Object.prototype.hasOwnProperty.call(s,k))t[k]=s[k]}return t};
+if(!String.prototype.repeat)String.prototype.repeat=function(n){var r="";for(var i=0;i<n;i++)r+=this;return r};
+if(!Array.prototype.includes)Array.prototype.includes=function(x){return this.indexOf(x)>-1};
+if(!String.prototype.includes)String.prototype.includes=function(x){return this.indexOf(x)>-1};
+if(!String.prototype.startsWith)String.prototype.startsWith=function(x){return this.indexOf(x)===0};
+if(!Array.from)Array.from=function(a){return Array.prototype.slice.call(a)};
+if(window.NodeList&&!NodeList.prototype.forEach)NodeList.prototype.forEach=Array.prototype.forEach;
+if(window.Element&&!Element.prototype.remove)Element.prototype.remove=function(){if(this.parentNode)this.parentNode.removeChild(this)};
+if(window.Element&&!Element.prototype.matches)Element.prototype.matches=Element.prototype.msMatchesSelector||Element.prototype.webkitMatchesSelector;
+var ok=false;try{ok=!!(window.CSS&&CSS.supports&&CSS.supports("color","var(--a)"))}catch(e){}
+if(ok)return;var st=document.getElementsByTagName("style")[0];if(!st)return;var src=st.textContent||st.innerHTML;
+function block(sel){var i=src.indexOf(sel+"{");if(i<0)return{};var j=src.indexOf("}",i);var b=src.slice(i+sel.length+1,j),o={},re=/(--[\w-]+)\s*:\s*([^;]+);?/g,m;while((m=re.exec(b)))o[m[1]]=m[2];return o}
+var light=block(":root"),dark=block(':root[data-theme="dark"]');
+window.__varfix=function(){var v={},k;for(k in light)v[k]=light[k];if(document.documentElement.getAttribute("data-theme")==="dark")for(k in dark)v[k]=dark[k];st.textContent=src.replace(/var\((--[\w-]+)\)/g,function(a,n){return v[n]||a})};
+window.__varfix()})();</script>
+<script>
+function _slicedToArray(e, i) { return _iterableToArrayLimit(e, i) || _unsupportedIterableToArray(e, i) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (Array.isArray(r) && (null == t || t === ("undefined" != typeof Symbol && [][Symbol.iterator]) || t === []["@@iterator"])) return r; if (null != t) { var e, n, i, a, o = [], u = !0, f = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; u = !1; } else for (; !(u = (e = i.call(t)).done) && (o.push(e.value), o.length !== l); u = !0); } catch (r) { f = !0, n = r; } finally { try { if (!u && null != (a = t.return) && (a = a.call(t), Object(a) !== a)) return; } finally { if (f) throw n; } } return o; } }
+function _toConsumableArray(t) { var m = _iterableToArray(t); return m === t ? _arrayLikeToArray(t) : m || _unsupportedIterableToArray(t) || _nonIterableSpread(); }
+function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(t, e) { if (t) { if ("string" == typeof t) return _arrayLikeToArray(t, e); var o = {}.toString.call(t).slice(8, -1); return "Object" === o && t.constructor && (o = t.constructor.name), "Map" === o || "Set" === o ? Array.from(t) : "Arguments" === o || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(o) ? _arrayLikeToArray(t, e) : void 0; } }
+function _iterableToArray(r) { var e = "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (Array.isArray(r) && (null == e || e === ("undefined" != typeof Symbol && [][Symbol.iterator]) || e === []["@@iterator"])) return r; if (null != e) { for (var t, o = [], a = e.call(r); !(t = a.next()).done;) o.push(t.value); return o; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) n[e] = r[e]; return n; }
+var T_OLD = [{
+  t: "Begrüßen",
+  ar: "التحية والتعارف",
+  ic: "👋",
+  r: ["نستخدم du مع الأصدقاء والصغار، وSie مع الكبار والمواقف الرسمية.", "Wie heißt du? / Wie heißen Sie?"],
+  w: [["Hallo", "مرحباً", "Hallo, ich bin Fatima.", "Hallo"], ["Guten Morgen", "صباح الخير", "Guten Morgen, Anna!", "Guten Morgen"], ["Guten Abend", "مساء الخير", "Guten Abend, Herr Weber.", "Guten Abend"], ["Tschüss", "إلى اللقاء", "Tschüss, bis morgen!", "Tschüss"], ["Danke", "شكراً", "Danke für die Hilfe.", "Danke"], ["Bitte", "عفواً / من فضلك", "Danke! – Bitte!", "Bitte"], ["Wie heißt du?", "ما اسمك؟", "Wie heißt du? – Ich heiße Lina.", "Wie heißt du?"]]
+}, {
+  t: "Zahlen",
+  ar: "الأرقام",
+  ic: "🔢",
+  r: ["الأرقام مفتاح العمر والسعر والوقت. نقول العمر هكذا:", "Ich bin 28 Jahre alt."],
+  w: [["eins", "1 — واحد", "Ich zähle: eins, zwei, drei.", "eins"], ["zwei", "2 — اثنان", "Ich habe zwei Brüder.", "zwei"], ["drei", "3 — ثلاثة", "Wir sind drei Frauen.", "drei"], ["vier", "4 — أربعة", "Der Tisch hat vier Beine.", "vier"], ["fünf", "5 — خمسة", "Ich habe fünf Minuten Zeit.", "fünf"], ["zehn", "10 — عشرة", "Der Kurs kostet zehn Euro.", "zehn"]]
+}, {
+  t: "Familie",
+  ar: "العائلة",
+  ic: "👨‍👩‍👧",
+  r: ["للتملّك: mein للمذكّر والمحايد، meine للمؤنّث.", "mein Vater · mein Kind · meine Mutter"],
+  w: [["die Mutter", "الأم", "Meine Mutter kocht gern.", "Mutter"], ["der Vater", "الأب", "Mein Vater arbeitet viel.", "Vater"], ["der Bruder", "الأخ", "Mein Bruder wohnt in Berlin.", "Bruder"], ["die Schwester", "الأخت", "Meine Schwester ist Ärztin.", "Schwester"], ["die Oma", "الجدة", "Meine Oma ist 70 Jahre alt.", "Oma"], ["das Kind", "الطفل", "Das Kind spielt im Garten.", "Kind"]]
+}, {
+  t: "Essen und Trinken",
+  ar: "الأكل والشرب",
+  ic: "🍎",
+  r: ["كل اسم ألماني له أداة: der مذكّر، die مؤنّث، das محايد. مثل تصنيف العيّنات، احفظ الاسم دائماً مع أداته.", "der Apfel · die Milch · das Brot"],
+  w: [["das Brot", "الخبز", "Zum Frühstück esse ich Brot mit Butter.", "Brot"], ["das Wasser", "الماء", "Ein Glas Wasser, bitte.", "Wasser"], ["der Tee", "الشاي", "Jeden Morgen trinke ich Tee mit Zitrone.", "Tee"], ["der Reis", "الرز", "Zum Mittagessen gibt es Reis mit Gemüse.", "Reis"], ["der Apfel", "التفاحة", "Ein Apfel am Tag ist gesund.", "Apfel"], ["die Milch", "الحليب", "Ich kaufe einen Liter Milch im Supermarkt.", "Milch"]]
+}, {
+  t: "Wochentage",
+  ar: "أيام الأسبوع",
+  ic: "📅",
+  r: ["مع اليوم نستخدم am: am Montag = يوم الاثنين.", "Am Montag lerne ich Deutsch."],
+  w: [["Montag", "الاثنين", "Nach Sonntag kommt Montag.", "Montag"], ["Dienstag", "الثلاثاء", "Nach Montag kommt Dienstag.", "Dienstag"], ["Mittwoch", "الأربعاء", "Nach Dienstag kommt Mittwoch.", "Mittwoch"], ["Donnerstag", "الخميس", "Nach Mittwoch kommt Donnerstag.", "Donnerstag"], ["Freitag", "الجمعة", "Nach Donnerstag kommt Freitag.", "Freitag"], ["Samstag", "السبت", "Nach Freitag kommt Samstag.", "Samstag"], ["Sonntag", "الأحد", "Nach Samstag kommt Sonntag.", "Sonntag"]]
+}, {
+  t: "Verben",
+  ar: "الأفعال الأساسية",
+  ic: "✏️",
+  r: ["الفعل دائماً بالمكان الثاني في الجملة الخبرية، مثل خطوة ثابتة في البروتوكول.", "Ich lerne Deutsch. · Heute lerne ich Deutsch."],
+  w: [["lernen", "يتعلّم", "Ich lerne Deutsch.", "lerne"], ["kommen", "يأتي من", "Ich komme aus dem Irak.", "komme"], ["wohnen", "يسكن", "Wir wohnen in einer Stadt.", "wohnen"], ["arbeiten", "يعمل", "Ich arbeite im Labor.", "arbeite"], ["sprechen", "يتكلّم", "Du sprichst gut Englisch.", "sprichst"], ["heißen", "يُسمّى", "Ich heiße Fatima.", "heiße"]]
+}];
+var $ = function $(s) {
+    return document.querySelector(s);
+  },
+  app = $("#app");
+var S = {
+  known: {},
+  best: {}
+};
+try {
+  var r = localStorage.getItem("himmel:v1");
+  if (r) S = Object.assign(S, JSON.parse(r));
+} catch (e) {}
+var save = function save() {
+  try {
+    localStorage.setItem("himmel:v1", JSON.stringify(S));
+  } catch (e) {}
+};
+var sh = function sh(a) {
+  return _toConsumableArray(a).sort(function () {
+    return Math.random() - .5;
+  });
+};
+var cnt = function cnt(i) {
+  return T[i].w.filter(function (_, j) {
+    return S.known[i + ":" + j];
+  }).length;
+};
+function speak(t) {
+  try {
+    var u = new SpeechSynthesisUtterance(t);
+    u.lang = "de-DE";
+    u.rate = .85;
+    speechSynthesis.cancel();
+    speechSynthesis.speak(u);
+  } catch (e) {}
+}
+function home() {
+  var k = 0,
+    n = 0;
+  T.forEach(function (t, i) {
+    k += cnt(i);
+    n += t.w.length;
+  });
+  app.innerHTML = '<div class="grid">' + T.map(function (t, i) {
+    var c = cnt(i),
+      m = t.w.length || 1;
+    return "<button class=\"tile".concat(t.soon ? " soon" : "", "\" ").concat(t.soon ? "disabled" : "onclick=\"topic(".concat(i, ",'w')\""), "><span class=\"ic\">").concat(t.ic, "</span><small>").concat(t.m, "</small><b>").concat(t.t, "</b><span class=\"ar\" dir=\"rtl\">").concat(t.ar, "</span><span class=\"bar\"><i style=\"width:").concat(c / m * 100, "%\"></i></span><small>").concat(t.soon ? "قريباً" : c + " / " + m, "</small></button>");
+  }).join("") + "</div><p class=\"total\">".concat(k, " von ").concat(n, " W\xF6rtern gelernt</p>");
+  app.insertAdjacentHTML("afterbegin", greet() + '<button class="tile wide" onclick="abc(\'l\')"><span class="ic">🔤</span><span><b>Alphabet und Aussprache</b><br><span class="ar" dir="rtl">الحروف والنطق</span></span></button>' + '<button class="tile wide" onclick="mail(\'a\')"><span class="ic">✉️</span><span><b>Schreiben: E-Mail</b><br><span class="ar" dir="rtl">كتابة الإيميل</span></span></button>' + '<button class="tile wide" onclick="prf(\'l\')"><span class="ic">🎓</span><span><b>Goethe A1 Training</b><br><span class="ar" dir="rtl">تدريب الامتحان</span></span></button>' + '<button class="tile wide" onclick="shd(\'m\')"><span class="ic">🎧</span><span><b>Shadowing</b><br><span class="ar" dir="rtl">التقليد الصوتي</span></span></button>');
+  window.scrollTo(0, 0);
+}
+function topic(i, tab) {
+  var t = T[i];
+  var h = "<button class=\"back\" onclick=\"home()\">Zur\xFCck</button><h2>".concat(t.ic, " ").concat(t.t, "</h2><div class=\"ar\" dir=\"rtl\">").concat(t.ar, "</div><div class=\"tabs\">") + [["w", "Wörter"], ["s", "Sätze"], ["r", "Regel"], ["q", "Quiz"]].map(function (_ref) {
+    var _ref2 = _slicedToArray(_ref, 2),
+      k = _ref2[0],
+      l = _ref2[1];
+    return "<button class=\"".concat(k == tab ? "on" : "", "\" onclick=\"topic(").concat(i, ",'").concat(k, "')\">").concat(l, "</button>");
+  }).join("") + "</div>";
+  if (tab == "w") {
+    h += '<p class="hint" dir="rtl">اضغط على البطاقة حتى تظهر الترجمة والجملة. علّم ✓ على الكلمة اللي حفظتها.</p>' + t.w.map(function (w, j) {
+      return "<div class=\"wc\" tabindex=\"0\" role=\"button\" onclick=\"this.classList.toggle('open')\" onkeydown=\"if(event.key==='Enter')this.click()\"><div class=\"row\"><span class=\"de\">".concat(w[0], "</span><button class=\"ib\" aria-label=\"Aussprache\" onclick=\"event.stopPropagation();speak(T[").concat(i, "].w[").concat(j, "][0])\">\uD83D\uDD0A</button><button class=\"ib ").concat(S.known[i + ":" + j] ? "on" : "", "\" aria-label=\"Gelernt\" onclick=\"event.stopPropagation();known(").concat(i, ",").concat(j, ",this)\">\u2713</button></div><div class=\"more\"><div class=\"t\" dir=\"auto\">").concat(w[1], "</div><p class=\"e\">").concat(w[2], "</p></div></div>");
+    }).join("");
+  } else if (tab == "r") {
+    h += t.r.map(ruleHtml).join("");
+  } else if (tab == "s") {
+    h += t.s.map(function (s, j) {
+      return "<div class=\"ld\"><div class=\"row\"><span class=\"de\" style=\"font-size:1.1rem\">".concat(s[0], "</span><button class=\"ib\" aria-label=\"Aussprache\" onclick=\"speak(T[").concat(i, "].s[").concat(j, "][0])\">\uD83D\uDD0A</button></div><div class=\"ar\" dir=\"rtl\">").concat(s[1], "</div></div>");
+    }).join("");
+  } else {
+    h += '<div id="qz"></div>';
+  }
+  app.innerHTML = h;
+  window.scrollTo(0, 0);
+  if (tab == "q") quiz(i);
+}
+function known(i, j, b) {
+  var k = i + ":" + j;
+  S.known[k] = !S.known[k];
+  b.classList.toggle("on");
+  save();
+}
+var Z;
+function mk(i) {
+  var w = T[i].w;
+  return sh(w.map(function (_, j) {
+    return j;
+  })).slice(0, Math.min(10, w.length)).map(function (j, n) {
+    var c = w[j],
+      o = sh(w.filter(function (_, x) {
+        return x !== j;
+      }));
+    if (n % 2 == 0) return {
+      p: "Was bedeutet „" + c[0] + "“?",
+      a: c[1],
+      o: sh([c[1], o[0][1], o[1][1]]),
+      sp: c[0]
+    };
+    return {
+      p: c[2].replace(c[3], "_____"),
+      a: c[3],
+      o: sh([c[3], o[0][3], o[1][3]])
+    };
+  });
+}
+function quiz(i) {
+  Z = {
+    i: i,
+    q: mk(i),
+    n: 0,
+    s: 0
+  };
+  qshow();
+}
+function qshow() {
+  var q = Z.q[Z.n],
+    b = S.best[Z.i];
+  $("#qz").innerHTML = (Z.n == 0 && b != null ? "<div class=\"best\">Bestes Ergebnis: ".concat(b, " / 10</div>") : "") + "<div class=\"qh\">Frage ".concat(Z.n + 1, " / ").concat(Z.q.length, "</div><div class=\"qp\">").concat(q.p, "</div>") + (q.sp ? "<button class=\"ib\" aria-label=\"Aussprache\" onclick=\"speak(Z.q[Z.n].sp)\" style=\"margin-bottom:10px\">\uD83D\uDD0A</button>" : "") + q.o.map(function (o, k) {
+    return "<button class=\"opt\" dir=\"auto\" onclick=\"pick(this,".concat(k, ")\">").concat(o, "</button>");
+  }).join("") + '<div id="nx"></div>';
+}
+function pick(b, k) {
+  var q = Z.q[Z.n],
+    ok = q.o[k] === q.a;
+  if (ok) Z.s++;
+  document.querySelectorAll(".opt").forEach(function (x, m) {
+    x.disabled = true;
+    if (q.o[m] === q.a) x.classList.add("ok");
+  });
+  if (!ok) b.classList.add("bad");
+  $("#nx").innerHTML = "<button class=\"go\" onclick=\"nextQ()\">".concat(Z.n + 1 < Z.q.length ? "Weiter" : "Ergebnis", "</button>");
+}
+function nextQ() {
+  Z.n++;
+  if (Z.n < Z.q.length) return qshow();
+  var l = Z.q.length;
+  if (S.best[Z.i] == null || Z.s > S.best[Z.i]) {
+    S.best[Z.i] = Z.s;
+    save();
+  }
+  var m = Z.s == l ? "Wunderbar! Der Himmel ist klar." : Z.s >= 3 ? "Gut gemacht! Noch eine Runde?" : "Kein Problem. Schau dir die Wörter noch einmal an.";
+  $("#qz").innerHTML = "<div class=\"res\"><div class=\"big\">".concat(Z.s == l ? "☀️" : "☁️".repeat(Z.s), "</div><p>").concat(Z.s, " / ").concat(l, " richtig</p><p>").concat(m).concat(S.name ? " " + esc(S.name) + "!" : "", "</p><button class=\"go\" onclick=\"quiz(").concat(Z.i, ")\">Nochmal</button></div>");
+}
+var esc = function esc(s) {
+  return s.replace(/[&<>"']/g, function (c) {
+    return "&#" + c.charCodeAt(0) + ";";
+  });
+};
+function greet() {
+  var h = new Date().getHours(),
+    g = h < 11 ? "Guten Morgen" : h < 18 ? "Guten Tag" : "Guten Abend";
+  return S.name ? "<p class=\"hi\">".concat(g, ", ").concat(esc(S.name), "!</p><button class=\"lk\" onclick=\"S.name='';save();home()\">Name \xE4ndern</button>") : "<p class=\"hi\">Hallo!</p><div class=\"nm\"><input id=\"nm\" maxlength=\"30\" placeholder=\"Wie hei\xDFt du? (\u0645\u0627 \u0627\u0633\u0645\u0643\u061F)\" aria-label=\"Name\" onkeydown=\"if(event.key==='Enter')setName()\"><button class=\"go\" style=\"margin:0\" onclick=\"setName()\">OK</button></div>";
+}
+function setName() {
+  var v = $("#nm").value.trim();
+  if (v) {
+    S.name = v.slice(0, 30);
+    save();
+    home();
+  }
+}
+var L = [["A", "آ", "Apfel", "تفاحة", ""], ["B", "بيه", "Brot", "خبز", ""], ["C", "تسيه", "Computer", "كمبيوتر", "نادر بالكلمات الألمانية الأصلية، ويجي بكلمات أجنبية."], ["D", "ديه", "Danke", "شكراً", ""], ["E", "إيه", "Essen", "أكل", "بآخر الكلمة تنقرأ خفيفة مثل Name."], ["F", "إف", "Familie", "عائلة", ""], ["G", "گيه", "Garten", "حديقة", "دائماً صلبة مثل گ."], ["H", "هاه", "Haus", "بيت", "بأول المقطع تنقرأ، وبعد حرف علة ما تنقرأ وتطوّل الحرف: sehen."], ["I", "إي", "Ich", "أنا", ""], ["J", "يوت", "Ja", "نعم", "تنقرأ مثل ي."], ["K", "كاه", "Kind", "طفل", ""], ["L", "إل", "Lehrer", "معلّم", ""], ["M", "إم", "Mutter", "أم", ""], ["N", "إن", "Nein", "لا", ""], ["O", "أوه", "Obst", "فاكهة", ""], ["P", "بيه", "Papa", "بابا", "العربية ما عندها p: هي ب مع نفخة هواء خفيفة."], ["Q", "كو", "Qualität", "جودة", "دائماً مع u وتنقرأ كڤ."], ["R", "إر", "Reis", "رز", "من الحلق، مو مثل r الإنجليزية."], ["S", "إس", "Sonne", "شمس", "قبل حرف علة تنقرأ ز."], ["T", "تيه", "Tee", "شاي", ""], ["U", "أو", "Uhr", "ساعة", ""], ["V", "فاو", "Vater", "أب", "غالباً تنقرأ ف."], ["W", "فيه", "Wasser", "ماء", "تنقرأ مثل v الإنجليزية."], ["X", "إكس", "Xylophon", "زيلوفون", ""], ["Y", "إبسيلون", "Yoga", "يوغا", ""], ["Z", "تسيت", "Zeit", "وقت", "تنقرأ تس."], ["Ä", "إيه", "Äpfel", "تفاح", "قريبة من e الطويلة."], ["Ö", "أوه", "Öl", "زيت", "دوّر شفتيك وانطق إيه."], ["Ü", "أوه", "Übung", "تمرين", "دوّر شفتيك وانطق إي."], ["ß", "إس-تسيت", "Straße", "شارع", "تنقرأ س قوية."]];
+var C = [["ei", "آي (مثل I الإنجليزية)", "nein", "لا"], ["ie", "إي طويلة", "Liebe", "حب"], ["eu / äu", "أوي", "neu", "جديد"], ["sch", "ش", "Schule", "مدرسة"], ["sp / st بأول الكلمة", "شب / شت", "Sport", "رياضة"], ["ch بعد i وe", "ناعمة بين ش وه", "ich", "أنا"], ["ch بعد a وo وu", "قريبة من خ", "Buch", "كتاب"], ["z", "تس", "Zeit", "وقت"], ["s قبل حرف علة", "ز", "Sonne", "شمس"], ["w", "ڤ", "Wasser", "ماء"], ["v", "غالباً ف", "Vater", "أب"], ["qu", "كڤ", "Qualität", "جودة"], ["pf", "بف", "Apfel", "تفاحة"], ["ß", "س قوية", "Straße", "شارع"]];
+var F = [["p و b", "العربية ما عندها p. هي بالألماني ب مع نفخة هواء خفيفة، وb ب عادية.", ["Pass", "Bass", "Post", "Boot"]], ["v و w", "w تنقرأ مثل V الإنجليزية، وv غالباً مثل ف.", ["Wasser", "Vater", "Vase", "Wort"]], ["ch", "عندنا نوعين: ich ناعمة، وach قريبة من خ. لا تقرأ ch دائماً خ.", ["ich", "Milch", "Buch", "acht"]], ["r", "تنقرأ من الحلق، وبآخر الكلمة تخف وتصير مثل آ خفيفة.", ["Reis", "rot", "Vater", "Lehrer"]], ["b وd وg بآخر الكلمة", "تنقرأ مثل p وt وk: Tag = تاك، Hund = هونت.", ["Tag", "Hund", "Kind", "gelb"]], ["ü و ö", "دوّر شفتيك وانطق إي (ü) أو إيه (ö).", ["Tür", "schön", "Übung", "Öl"]], ["الحرف الطويل والقصير", "Wahl طويلة، وWall قصيرة بعدها حرفين ساكنين.", ["Wahl", "Wall", "Miete", "Mitte"]]];
+var P = [["Vase", "مزهرية", "Base", "ابنة العم"], ["Pass", "جواز سفر", "Bass", "صوت الباص"], ["Tür", "باب", "Tier", "حيوان"], ["Schiff", "سفينة", "Schaf", "خروف"], ["Zeit", "وقت", "seit", "منذ"]];
+function abc(tab, sel) {
+  var h = "<button class=\"back\" onclick=\"home()\">Zur\xFCck</button><h2>\uD83D\uDD24 Alphabet</h2><div class=\"ar\" dir=\"rtl\">\u0627\u0644\u062D\u0631\u0648\u0641 \u0648\u0627\u0644\u0646\u0637\u0642</div><div class=\"tabs\">" + [["l", "ABC"], ["s", "Laute"], ["f", "Fallen"], ["q", "Hören"]].map(function (_ref3) {
+    var _ref4 = _slicedToArray(_ref3, 2),
+      k = _ref4[0],
+      l = _ref4[1];
+    return "<button class=\"".concat(k == tab ? "on" : "", "\" onclick=\"abc('").concat(k, "')\">").concat(l, "</button>");
+  }).join("") + "</div>";
+  if (tab == "l") {
+    h += '<p class="hint" dir="rtl">اضغط على أي حرف لتسمعه وتشوف كلمة مثال. الكتابة بالعربي تقريبية.</p><div class="lg">' + L.map(function (x, i) {
+      return "<button class=\"lt ".concat(i === sel ? "on" : "", "\" onclick=\"abc('l',").concat(i, ");speak(L[").concat(i, "][0])\">").concat(x[0], "</button>");
+    }).join("") + "</div>";
+    if (sel != null) {
+      var x = L[sel];
+      h += "<div class=\"ld\"><p><b>".concat(x[0], "</b> \u0627\u0633\u0645\u0647 \xAB").concat(x[1], "\xBB</p><p dir=\"rtl\">").concat(x[4], "</p><div class=\"ws\"><button class=\"wb\" onclick=\"speak('").concat(x[2], "')\">\uD83D\uDD0A ").concat(x[2], "</button><span dir=\"rtl\">").concat(x[3], "</span></div></div>");
+    }
+  } else if (tab == "s") {
+    h += '<p class="hint" dir="rtl">أصوات مركّبة تغيّر النطق. اضغط على الكلمة لتسمعها.</p>' + C.map(function (c) {
+      return "<div class=\"ld\"><b>".concat(c[0], "</b> <span dir=\"rtl\">: ").concat(c[1], "</span><div class=\"ws\"><button class=\"wb\" onclick=\"speak('").concat(c[2], "')\">\uD83D\uDD0A ").concat(c[2], "</button><span dir=\"rtl\">").concat(c[3], "</span></div></div>");
+    }).join("");
+  } else if (tab == "f") {
+    h += '<p class="hint" dir="rtl">أصوات يتلخبط بيها المتعلمون العرب غالباً.</p>' + F.map(function (f) {
+      return "<div class=\"ld\"><b>".concat(f[0], "</b><p dir=\"rtl\">").concat(f[1], "</p><div class=\"ws\">").concat(f[2].map(function (w) {
+        return "<button class=\"wb\" onclick=\"speak('".concat(w, "')\">\uD83D\uDD0A ").concat(w, "</button>");
+      }).join(""), "</div></div>");
+    }).join("") + '<div class="ld"><p dir="rtl"><b>تمرين المقارنة:</b> اسمع الكلمة، سجّل صوتك، وبعدين قارن.</p><button class="go" onclick="recToggle(this)">🎙️ سجّل</button><audio id="pl" controls hidden></audio><p id="rm" class="hint" dir="rtl"></p></div>';
+  } else {
+    h += '<p class="hint" dir="rtl">اسمع الكلمة واختر اللي سمعته.</p><div id="yq"></div>';
+  }
+  app.innerHTML = h;
+  if (sel == null) window.scrollTo(0, 0);
+  if (tab == "q") ayq();
+}
+var Y;
+function ayq() {
+  Y = {
+    q: sh(P).map(function (p) {
+      var w = Math.random() < .5 ? p[0] : p[2];
+      return {
+        w: w,
+        a: w,
+        o: sh([p[0], p[2]]),
+        m: p[0] + " = " + p[1] + " · " + p[2] + " = " + p[3]
+      };
+    }),
+    n: 0,
+    s: 0
+  };
+  ayshow();
+}
+function ayshow() {
+  var q = Y.q[Y.n];
+  speak(q.w);
+  $("#yq").innerHTML = "<div class=\"qh\">Frage ".concat(Y.n + 1, " / ").concat(Y.q.length, "</div><div class=\"qp\">Welches Wort h\xF6rst du?</div><button class=\"ib\" aria-label=\"Aussprache\" onclick=\"speak(Y.q[Y.n].w)\" style=\"margin-bottom:10px\">\uD83D\uDD0A</button>") + q.o.map(function (o, k) {
+    return "<button class=\"opt\" onclick=\"aypick(this,".concat(k, ")\">").concat(o, "</button>");
+  }).join("") + '<div id="nx"></div>';
+}
+function aypick(b, k) {
+  var q = Y.q[Y.n],
+    ok = q.o[k] === q.a;
+  if (ok) Y.s++;
+  document.querySelectorAll(".opt").forEach(function (x, m) {
+    x.disabled = true;
+    if (q.o[m] === q.a) x.classList.add("ok");
+  });
+  if (!ok) b.classList.add("bad");
+  $("#nx").innerHTML = "<p class=\"hint\" dir=\"rtl\">".concat(q.m, "</p><button class=\"go\" onclick=\"aynext()\">").concat(Y.n + 1 < Y.q.length ? "Weiter" : "Ergebnis", "</button>");
+}
+function aynext() {
+  Y.n++;
+  if (Y.n < Y.q.length) return ayshow();
+  $("#yq").innerHTML = "<div class=\"res\"><div class=\"big\">".concat(Y.s == Y.q.length ? "☀️" : "☁️".repeat(Y.s), "</div><p>").concat(Y.s, " / ").concat(Y.q.length, " richtig</p><button class=\"go\" onclick=\"ayq()\">Nochmal</button></div>");
+}
+var TH = null;
+try {
+  TH = localStorage.getItem("himmel:theme");
+} catch (e) {}
+function applyTheme() {
+  var h = new Date().getHours(),
+    auto = h >= 6 && h < 18 ? "light" : "dark";
+  document.documentElement.dataset.theme = TH === "light" || TH === "dark" ? TH : auto;
+  var b = $("#tg");
+  if (b) {
+    b.textContent = TH === "light" ? "☀️" : TH === "dark" ? "🌙" : "🌗";
+    b.setAttribute("aria-label", "Theme: " + (TH || "auto"));
+  }
+}
+function toggleTheme() {
+  TH = TH === "light" ? "dark" : TH === "dark" ? null : "light";
+  try {
+    TH ? localStorage.setItem("himmel:theme", TH) : localStorage.removeItem("himmel:theme");
+  } catch (e) {}
+  applyTheme();
+}
+var M = [["Persönlich (du)", "ودّي: لصديق أو قريب", [["Liebe Anna,", "عزيزتي آنا (لأنثى)"], ["Lieber Tom,", "عزيزي توم (لذكر)"], ["Hallo Anna,", "مرحباً آنا"], ["Wie geht es dir?", "كيف حالك؟"], ["Ich möchte dich einladen.", "أريد أن أدعوك."], ["Kannst du kommen?", "هل تستطيع الحضور؟"], ["Bis bald!", "إلى اللقاء قريباً!"], ["Viele Grüße", "تحياتي الكثيرة"], ["Liebe Grüße", "تحياتي الودّية"]]], ["Formell (Sie)", "رسمي: لشخص غير معروف أو جهة", [["Sehr geehrte Frau Weber,", "السيدة ويبر المحترمة"], ["Sehr geehrter Herr Weber,", "السيد ويبر المحترم"], ["Ich habe eine Frage.", "عندي سؤال."], ["Ich möchte einen Termin machen.", "أريد تحديد موعد."], ["Vielen Dank für Ihre Antwort.", "شكراً لردّكم."], ["Mit freundlichen Grüßen", "مع فائق التحية"]]]];
+var MS = [["Betreff", "الموضوع", "Einladung zum Geburtstag"], ["Anrede", "التحية", "Liebe Anna,"], ["Einleitung", "المقدمة", "wie geht es dir?"], ["Hauptteil", "الغرض", "Ich habe am Samstag Geburtstag. Ich lade dich zu meiner Party ein. Sie beginnt um 18 Uhr."], ["Frage", "سؤال أو طلب", "Kannst du kommen?"], ["Schluss", "الختام", "Viele Grüße"], ["Name", "الاسم", "Lina"]];
+var MQ = [["Wie beginnt eine E-Mail an eine Freundin (Anna)?", ["Liebe Anna,", "Sehr geehrte Frau Anna,", "Mit freundlichen Grüßen"]], ["Welcher Schluss passt zu einer formellen E-Mail?", ["Mit freundlichen Grüßen", "Bis bald!", "Liebe Grüße"]], ["Du schreibst an Frau Weber. Welche Anrede passt?", ["Sehr geehrte Frau Weber,", "Hallo Weber,", "Lieber Herr Weber,"]], ["Ich _____ dich zu meiner Party ein.", ["lade", "ladet", "laden"]], ["Was bedeutet „Kannst du kommen?“", ["هل تستطيع الحضور؟", "هل تحب الأكل؟", "متى تبدأ الحفلة؟"]], ["_____ du am Samstag Zeit?", ["Hast", "Bist", "Hat"]]];
+var MT = ["Lade eine Freundin zu deinem Geburtstag ein. Schreibe: Tag, Uhrzeit und Ort.", "Schreibe an deinen Lehrer. Du bist krank und kommst nicht zum Kurs.", "Schreibe an Frau Weber. Du möchtest einen Termin machen."];
+var CK = ["Anrede: du oder Sie?", "Grund der E-Mail", "Tag und Uhrzeit", "Eine Frage oder Bitte", "Schluss passt zur Anrede", "Dein Name"];
+var MTi = 0,
+  Q2;
+function mail(tab) {
+  var h = "<button class=\"back\" onclick=\"home()\">Zur\xFCck</button><h2>\u2709\uFE0F E-Mail</h2><div class=\"ar\" dir=\"rtl\">\u0643\u062A\u0627\u0628\u0629 \u0627\u0644\u0625\u064A\u0645\u064A\u0644</div><div class=\"tabs\">" + [["a", "Aufbau"], ["p", "Phrasen"], ["u", "Übung"], ["w", "Aufgabe"]].map(function (_ref5) {
+    var _ref6 = _slicedToArray(_ref5, 2),
+      k = _ref6[0],
+      l = _ref6[1];
+    return "<button class=\"".concat(k == tab ? "on" : "", "\" onclick=\"mail('").concat(k, "')\">").concat(l, "</button>");
+  }).join("") + "</div>";
+  if (tab == "a") {
+    h += '<p class="hint" dir="rtl">الإيميل البسيط له أجزاء ثابتة. هذا مثال لإيميل ودّي، وكل جزء مشروح.</p>' + MS.map(function (s) {
+      return "<div class=\"ld\"><b>".concat(s[0], "</b> <span class=\"ar\" dir=\"rtl\">: ").concat(s[1], "</span><p>").concat(s[2], "</p></div>");
+    }).join("") + "<button class=\"go\" onclick=\"speak(MS.slice(1,6).map(s=>s[2]).join(' '))\">\uD83D\uDD0A</button>";
+  } else if (tab == "p") {
+    h += M.map(function (g) {
+      return "<div class=\"ld\"><b>".concat(g[0], "</b><div class=\"ar\" dir=\"rtl\">").concat(g[1], "</div>") + g[2].map(function (p) {
+        return "<div class=\"ws\"><button class=\"wb\" onclick=\"speak('".concat(p[0], "')\">\uD83D\uDD0A ").concat(p[0], "</button><span dir=\"rtl\">").concat(p[1], "</span></div>");
+      }).join("") + "</div>";
+    }).join("");
+  } else if (tab == "u") {
+    h += '<div id="mq"></div>';
+  } else {
+    h += "<div class=\"ld\"><b>Aufgabe</b><p>".concat(MT[MTi % MT.length], "</p><p class=\"hint\" dir=\"rtl\">\u0627\u0643\u062A\u0628 \u062D\u0648\u0627\u0644\u064A 30 \u0643\u0644\u0645\u0629.</p><textarea id=\"tx\" rows=\"7\" oninput=\"wcount()\" placeholder=\"Liebe \u2026,\"></textarea><p class=\"hint\">W\xF6rter: <b id=\"wcn\">0</b></p></div><div class=\"ld\"><b>Checkliste</b>") + CK.map(function (c) {
+      return "<label class=\"ck\" dir=\"auto\"><input type=\"checkbox\"> ".concat(c, "</label>");
+    }).join("") + "</div><p class=\"hint\" dir=\"rtl\">\u0628\u0639\u062F \u0645\u0627 \u062A\u062E\u0644\u0651\u0635\u060C \u0627\u0639\u0631\u0636 \u0646\u0635\u0643 \u0639\u0644\u0649 \u0645\u0646 \u064A\u0635\u062D\u0651\u062D \u0644\u0643. \u0627\u0644\u062A\u0637\u0628\u064A\u0642 \u0645\u0627 \u064A\u0635\u062D\u0651\u062D \u0627\u0644\u0646\u0635 \u0627\u0644\u062D\u0631 \u062A\u0644\u0642\u0627\u0626\u064A\u0627\u064B.</p><button class=\"go\" onclick=\"MTi++;mail('w')\">Neue Aufgabe</button>";
+  }
+  app.innerHTML = h;
+  window.scrollTo(0, 0);
+  if (tab == "u") mqs();
+}
+function wcount() {
+  var v = $("#tx").value.trim();
+  $("#wcn").textContent = v ? v.split(/\s+/).length : 0;
+}
+function mqs() {
+  Q2 = {
+    q: sh(MQ),
+    n: 0,
+    s: 0
+  };
+  mqshow();
+}
+function mqshow() {
+  var q = Q2.q[Q2.n],
+    o = sh(q[1]);
+  Q2.cur = o;
+  $("#mq").innerHTML = "<div class=\"qh\">Frage ".concat(Q2.n + 1, " / ").concat(Q2.q.length, "</div><div class=\"qp\">").concat(q[0], "</div>") + o.map(function (x, k) {
+    return "<button class=\"opt\" dir=\"auto\" onclick=\"mqpick(this,".concat(k, ")\">").concat(x, "</button>");
+  }).join("") + '<div id="nx"></div>';
+}
+function mqpick(b, k) {
+  var a = Q2.q[Q2.n][1][0],
+    ok = Q2.cur[k] === a;
+  if (ok) Q2.s++;
+  document.querySelectorAll(".opt").forEach(function (x, m) {
+    x.disabled = true;
+    if (Q2.cur[m] === a) x.classList.add("ok");
+  });
+  if (!ok) b.classList.add("bad");
+  $("#nx").innerHTML = "<button class=\"go\" onclick=\"mqnext()\">".concat(Q2.n + 1 < Q2.q.length ? "Weiter" : "Ergebnis", "</button>");
+}
+function mqnext() {
+  Q2.n++;
+  if (Q2.n < Q2.q.length) return mqshow();
+  $("#mq").innerHTML = "<div class=\"res\"><div class=\"big\">".concat(Q2.s == Q2.q.length ? "☀️" : "☁️".repeat(Q2.s), "</div><p>").concat(Q2.s, " / ").concat(Q2.q.length, " richtig</p><button class=\"go\" onclick=\"mqs()\">Nochmal</button></div>");
+}
+var LS = [["Text 1: E-Mail", "Hallo Tom, am Samstag mache ich eine Party. Sie beginnt um 19 Uhr bei mir zu Hause. Bitte bring einen Kuchen mit. Viele Grüße, Lina", [["Die Party ist am Sonntag.", 0], ["Die Party beginnt um 19 Uhr.", 1], ["Tom soll einen Kuchen mitbringen.", 1]]], ["Text 2: Aushang", "Deutschkurs A1. Montag und Mittwoch, 18.00 bis 19.30 Uhr, Raum 4. Anmeldung im Sekretariat.", [["Der Kurs ist dreimal pro Woche.", 0], ["Der Kurs findet in Raum 4 statt.", 1], ["Der Kurs endet um 19 Uhr.", 0]]], ["Text 3: Schild", "Bibliothek: Montag bis Freitag 9 bis 17 Uhr, Samstag 10 bis 13 Uhr, Sonntag geschlossen.", [["Am Sonntag ist die Bibliothek offen.", 0], ["Am Samstag öffnet sie um 10 Uhr.", 1], ["Am Freitag schließt sie um 17 Uhr.", 1]]]];
+var HOD = [[[["A", "Guten Tag. Was möchten Sie?"], ["B", "Zwei Brötchen und ein Brot, bitte."], ["A", "Das macht vier Euro zwanzig."]], "Was kostet es?", ["4,02 €", "4,20 €", "2,40 €"], 1], [[["A", "Praxis Doktor Müller, guten Tag."], ["B", "Guten Tag. Ich möchte einen Termin, bitte."], ["A", "Kommen Sie am Dienstag um neun Uhr."]], "Wann ist der Termin?", ["Donnerstag, 9 Uhr", "Dienstag, 19 Uhr", "Dienstag, 9 Uhr"], 2], [[["A", "Entschuldigung, wann fährt der Zug nach Köln?"], ["B", "Um halb zehn, von Gleis vier."]], "Wann fährt der Zug?", ["9:30 Uhr", "10:30 Uhr", "9:00 Uhr"], 0], [[["A", "Ist das deine Schwester?"], ["B", "Nein, das ist meine Mutter."]], "Wer ist die Frau auf dem Foto?", ["Die Schwester", "Die Mutter", "Die Freundin"], 1], [[["A", "Was machst du gern in der Freizeit?"], ["B", "Ich spiele Gitarre und fahre Rad."]], "Was macht die Person gern?", ["Schwimmen und Tanzen", "Fernsehen und Schlafen", "Gitarre spielen und Rad fahren"], 2], [[["A", "Entschuldigung, wo ist die Post?"], ["B", "Gehen Sie geradeaus und an der Ampel links. Die Post ist neben dem Café."]], "Wo ist die Post?", ["Neben dem Café", "Vor dem Bahnhof", "Hinter der Schule"], 0], [[["A", "Möchten Sie etwas trinken?"], ["B", "Ja, ein Wasser und einen Tee, bitte."]], "Was bestellt die Person?", ["Kaffee und Milch", "Wasser und Saft", "Wasser und Tee"], 2], [[["A", "Wie groß ist die Wohnung?"], ["B", "Sie hat drei Zimmer, eine Küche und ein Bad. Sie kostet sechshundert Euro."]], "Wie viele Zimmer hat die Wohnung?", ["Zwei", "Drei", "Vier"], 1], [[["A", "Wie spät ist es?"], ["B", "Es ist Viertel nach drei."]], "Wie spät ist es?", ["3:15 Uhr", "3:45 Uhr", "2:15 Uhr"], 0], [[["A", "Achtung, eine Durchsage: Das Geschäft schließt in zehn Minuten."]], "Wann schließt das Geschäft?", ["Um zehn Uhr", "In zwanzig Minuten", "In zehn Minuten"], 2]];
+var HO = HOD.map(function (d) {
+  return [d[0].map(function (l) {
+    return l[1];
+  }).join(" "), d[1], d[2], d[3], d[0]];
+});
+var FM = [["Familienname", "Weiß"], ["Vorname", "Sara"], ["Alter", "24"], ["Land", "Italien"], ["Wohnort", "Berlin"], ["Beruf", "Studentin"]];
+var SD = [[["Name", "Wie heißen Sie?", "Ich heiße …"], ["Alter", "Wie alt sind Sie?", "Ich bin … Jahre alt."], ["Land", "Woher kommen Sie?", "Ich komme aus dem Irak."], ["Wohnort", "Wo wohnen Sie?", "Ich wohne in …"], ["Sprachen", "Welche Sprachen sprechen Sie?", "Ich spreche Arabisch, Englisch und ein bisschen Deutsch."], ["Beruf", "Was sind Sie von Beruf?", "Ich arbeite im Labor."], ["Hobby", "Was machen Sie gern?", "Ich lese gern."], ["Familie", "Haben Sie Geschwister?", "Ja, ich habe zwei Brüder und eine Schwester."], ["Telefon", "Wie ist Ihre Telefonnummer?", "Meine Telefonnummer ist null sieben …"], ["Geburtstag", "Wann haben Sie Geburtstag?", "Ich habe im Mai Geburtstag."], ["Adresse", "Wie ist Ihre Adresse?", "Ich wohne in der Hauptstraße zwölf."], ["Kinder", "Haben Sie Kinder?", "Nein, ich habe keine Kinder."]], [["Frühstück", "Was essen Sie zum Frühstück?", "Ich esse Brot und trinke Tee."], ["Familie", "Haben Sie eine große Familie?", "Ja, wir sind sechs Personen."], ["Wohnung", "Ist Ihre Wohnung groß?", "Meine Wohnung ist klein, aber schön."], ["Freizeit", "Was machen Sie am Wochenende?", "Ich lerne Deutsch und treffe Freunde."], ["Uhrzeit", "Wann stehen Sie auf?", "Ich stehe um sechs Uhr auf."], ["Einkaufen", "Wo kaufen Sie ein?", "Ich kaufe im Supermarkt ein."], ["Mittagessen", "Was essen Sie zu Mittag?", "Ich esse Reis und Salat."], ["Urlaub", "Wohin fahren Sie gern in den Urlaub?", "Ich fahre gern ans Meer."], ["Deutschkurs", "Wann haben Sie Deutschkurs?", "Ich habe am Montag und am Mittwoch Kurs."], ["Arbeit", "Wann beginnt Ihre Arbeit?", "Meine Arbeit beginnt um acht Uhr."], ["Sport", "Machen Sie gern Sport?", "Ja, ich gehe gern schwimmen."], ["Musik", "Hören Sie gern Musik?", "Ja, ich höre gern Musik."], ["Verkehrsmittel", "Wie fahren Sie zur Arbeit?", "Ich fahre mit dem Bus."], ["Freunde", "Treffen Sie oft Freunde?", "Ja, ich treffe am Samstag meine Freunde."]], [["Wasser", "Geben Sie mir bitte ein Glas Wasser."], ["Stift", "Können Sie mir bitte einen Stift geben?"], ["Fenster", "Können Sie bitte das Fenster aufmachen?"], ["Tür", "Machen Sie bitte die Tür zu."], ["Zeit", "Wie viel Uhr ist es, bitte?"], ["Hilfe", "Können Sie mir bitte helfen?"], ["Buch", "Können Sie mir bitte das Buch geben?"], ["Handy", "Kann ich bitte Ihr Handy benutzen?"], ["Wiederholen", "Können Sie das bitte wiederholen?"], ["Langsam", "Sprechen Sie bitte langsamer."], ["Licht", "Machen Sie bitte das Licht an."], ["Taxi", "Rufen Sie bitte ein Taxi."], ["Zucker", "Geben Sie mir bitte den Zucker."], ["Adresse", "Können Sie mir bitte Ihre Adresse aufschreiben?"]]];
+var HP = {};
+function prf(tab) {
+  var h = "<button class=\"back\" onclick=\"home()\">Zur\xFCck</button><h2>\uD83C\uDF93 Goethe A1</h2><div class=\"ar\" dir=\"rtl\">\u062A\u062F\u0631\u064A\u0628 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646</div><div class=\"tabs\">" + [["l", "Lesen"], ["h", "Hören"], ["s", "Schreiben"], ["k", "Sprechen"]].map(function (_ref7) {
+    var _ref8 = _slicedToArray(_ref7, 2),
+      k = _ref8[0],
+      l = _ref8[1];
+    return "<button class=\"".concat(k == tab ? "on" : "", "\" onclick=\"prf('").concat(k, "')\">").concat(l, "</button>");
+  }).join("") + "</div>";
+  if (tab == "l") {
+    h += '<p class="hint" dir="rtl">اقرأ النص وحدّد: هل الجملة صح (Richtig) أم غلط (Falsch)؟</p>' + LS.map(function (t) {
+      return "<div class=\"ld\"><b>".concat(t[0], "</b><p>").concat(t[1], "</p>") + t[2].map(function (s) {
+        return "<div class=\"st\"><p>".concat(s[0], "</p><button class=\"wb\" onclick=\"rf(this,").concat(s[1], ",1)\">Richtig</button> <button class=\"wb\" onclick=\"rf(this,").concat(s[1], ",0)\">Falsch</button></div>");
+      }).join("") + "</div>";
+    }).join("");
+  } else if (tab == "h") {
+    HP = {};
+    h += '<p class="hint" dir="rtl">اضغط 🔊 لتسمع النص (مرتين فقط). صوت التطبيق ليس مثل تسجيلات الامتحان الحقيقية، فهذا للتدريب.</p>' + HO.map(function (q, i) {
+      return "<div class=\"ld\"><button class=\"wb\" onclick=\"hplay(".concat(i, ",this)\">\uD83D\uDD0A Anh\xF6ren (2\xD7)</button><p class=\"qp\" style=\"margin-top:8px\">").concat(q[1], "</p>") + q[2].map(function (o, k) {
+        return "<button class=\"opt\" dir=\"auto\" onclick=\"hpick(".concat(i, ",").concat(k, ",this)\">").concat(o, "</button>");
+      }).join("") + '<p class="tr hint"></p></div>';
+    }).join("");
+  } else if (tab == "s") {
+    h += "<div class=\"ld\"><b>Teil 1: Formular</b><p>Ich hei\xDFe Sara Wei\xDF. Ich bin 24 Jahre alt und komme aus Italien. Ich wohne in Berlin. Ich bin Studentin.</p><p class=\"hint\" dir=\"rtl\">\u0627\u0645\u0644\u0623 \u0627\u0644\u0627\u0633\u062A\u0645\u0627\u0631\u0629 \u062D\u0633\u0628 \u0627\u0644\u0646\u0635.</p>" + FM.map(function (f, i) {
+      return "<label class=\"fl\">".concat(f[0], "<input class=\"fi\" id=\"f").concat(i, "\" autocomplete=\"off\"></label>");
+    }).join("") + "<button class=\"go\" onclick=\"fcheck()\">Pr\xFCfen</button><p id=\"sol\" class=\"hint\"></p></div><div class=\"ld\"><b>Teil 2: Kurze Nachricht</b><p class=\"hint\" dir=\"rtl\">\u0631\u0633\u0627\u0644\u0629 \u0642\u0635\u064A\u0631\u0629 \u0628\u062D\u0648\u0627\u0644\u064A 30 \u0643\u0644\u0645\u0629.</p><button class=\"go\" onclick=\"MTi=0;mail('w')\">Zur Aufgabe</button></div>";
+  } else {
+    h += '<p class="hint" dir="rtl">تدرّبوا بأزواج: واحد يسأل والثاني يجاوب بصوت عالٍ. اختر الجزء ثم أجب عن البطاقة.</p><div class="ws"><button class="wb" onclick="skshow(0,0)">Teil 1: Vorstellen</button><button class="wb" onclick="skshow(1,0)">Teil 2: Fragen</button><button class="wb" onclick="skshow(2,0)">Teil 3: Bitten</button></div><div id="sk"></div><div class="ld"><p dir="rtl"><b>سجّل جوابك</b> وقارنه مع المثال.</p><button class="go" onclick="recToggle(this)">🎙️ سجّل</button><audio id="pl" controls hidden></audio><p id="rm" class="hint" dir="rtl"></p></div>';
+  }
+  h += '<p class="hint" dir="rtl">هذه تمارين من تأليفي بنفس أسلوب الامتحان، ومو نماذج رسمية. للنماذج الرسمية المجانية: <a href="https://www.goethe.de/de/spr/prf/ueb/pa1.html" target="_blank" rel="noopener">goethe.de</a></p>';
+  app.innerHTML = h;
+  window.scrollTo(0, 0);
+  if (tab == "k") skshow(0, 0);
+}
+function rf(b, a, v) {
+  var bs = b.parentNode.querySelectorAll("button");
+  bs.forEach(function (x, i) {
+    x.disabled = true;
+    if ((i === 0 ? 1 : 0) === a) x.classList.add("okb");
+  });
+  if (v !== a) b.classList.add("badb");
+}
+function hplay(i, b) {
+  HP[i] = (HP[i] || 0) + 1;
+  speak(HO[i][0]);
+  b.textContent = "🔊 " + (2 - HP[i]) + "× übrig";
+  if (HP[i] >= 2) b.disabled = true;
+}
+function hpick(i, k, b) {
+  var q = HO[i],
+    p = b.parentNode;
+  p.querySelectorAll(".opt").forEach(function (x, m) {
+    x.disabled = true;
+    if (m === q[3]) x.classList.add("ok");
+  });
+  if (k !== q[3]) b.classList.add("bad");
+  p.querySelector(".tr").textContent = q[0];
+}
+function fcheck() {
+  var n = 0;
+  FM.forEach(function (f, i) {
+    var e = $("#f" + i),
+      ok = e.value.trim().toLowerCase() === f[1].toLowerCase();
+    if (ok) n++;
+    e.className = ok ? "fi ok" : "fi bad";
+  });
+  $("#sol").textContent = n == FM.length ? "Super!" : n + " / " + FM.length + " richtig. Lies den Text noch einmal genau.";
+}
+function skshow(t, i) {
+  var d = SD[t],
+    c = d[i % d.length],
+    q = t == 2 ? "Bitte: " + c[0] : c[1],
+    m = t == 2 ? c[1] : c[2];
+  $("#sk").innerHTML = "<div class=\"ld\"><div class=\"de\">".concat(c[0], "</div><p>").concat(q, "</p><button class=\"wb\" onclick=\"speak('").concat(m, "')\">\uD83D\uDD0A Beispiel</button> <button class=\"wb\" onclick=\"this.nextElementSibling.hidden=!this.nextElementSibling.hidden\">Zeigen</button><p hidden>").concat(m, "</p></div><button class=\"go\" onclick=\"skshow(").concat(t, ",").concat(i + 1, ")\">N\xE4chste Karte</button>");
+}
+var SH = [["Vorstellen", [["Hallo, ich heiße Lina.", "مرحباً، اسمي لينا."], ["Ich komme aus dem Irak.", "أنا من العراق."], ["Ich bin achtundzwanzig Jahre alt.", "عمري ثمانية وعشرون سنة."], ["Ich lerne seit zwei Jahren Deutsch.", "أتعلم الألمانية منذ سنتين."], ["Ich arbeite im Labor.", "أعمل في المختبر."], ["Ich spreche Arabisch und Englisch.", "أتكلم العربية والإنجليزية."]]], ["Alltag", [["Wie viel Uhr ist es, bitte?", "كم الساعة، من فضلك؟"], ["Ich stehe um sechs Uhr auf.", "أستيقظ في الساعة السادسة."], ["Am Montag habe ich Deutschkurs.", "يوم الاثنين عندي دورة ألمانية."], ["Ich trinke jeden Morgen Tee.", "أشرب الشاي كل صباح."], ["Heute ist das Wetter schön.", "الطقس جميل اليوم."]]], ["Höflich fragen", [["Können Sie mir bitte helfen?", "هل يمكنك مساعدتي من فضلك؟"], ["Entschuldigung, wo ist der Bahnhof?", "عفواً، أين محطة القطار؟"], ["Ich verstehe das nicht. Können Sie das bitte wiederholen?", "لا أفهم هذا. هل يمكنك إعادته من فضلك؟"], ["Sprechen Sie bitte langsamer.", "تحدّث ببطء من فضلك."], ["Vielen Dank für Ihre Hilfe.", "شكراً جزيلاً على مساعدتك."]]], ["Familie", [["Das ist meine Schwester.", "هذه أختي."], ["Meine Mutter kocht sehr gern.", "أمي تحب الطبخ كثيراً."], ["Am Samstag treffe ich meine Freunde.", "يوم السبت ألتقي أصدقائي."], ["Wir lernen zusammen Deutsch.", "نتعلم الألمانية معاً."], ["Ich habe zwei Brüder und eine Schwester.", "عندي أخوان وأخت."]]]];
+var SRC,
+  SCH = [],
+  SUR = null,
+  SR = .85,
+  SHs = 0,
+  SHi = 0,
+  spT = 0;
+function speakR(t, r, cb) {
+  try {
+    var u = new SpeechSynthesisUtterance(t),
+      k = ++spT;
+    u.lang = "de-DE";
+    u.rate = r;
+    u.onend = function () {
+      if (k === spT && cb) cb();
+    };
+    speechSynthesis.cancel();
+    speechSynthesis.speak(u);
+  } catch (e) {
+    if (cb) cb();
+  }
+}
+function shdone(i) {
+  var n = 0;
+  SH[i][1].forEach(function (_, j) {
+    if (S.sh[i + ":" + j] === 3) n++;
+  });
+  return n;
+}
+function shd(tab) {
+  try {
+    if (SRC && SRC.state === "recording") SRC.stop();
+  } catch (e) {}
+  if (!S.sh) S.sh = {};
+  var h = "<button class=\"back\" onclick=\"home()\">Zur\xFCck</button><h2>\uD83C\uDFA7 Shadowing</h2><div class=\"ar\" dir=\"rtl\">\u0627\u0644\u062A\u0642\u0644\u064A\u062F \u0627\u0644\u0635\u0648\u062A\u064A</div><div class=\"tabs\">" + [["m", "Methode"], ["u", "Üben"]].map(function (_ref9) {
+    var _ref0 = _slicedToArray(_ref9, 2),
+      k = _ref0[0],
+      l = _ref0[1];
+    return "<button class=\"".concat(k == tab ? "on" : "", "\" onclick=\"shd('").concat(k, "')\">").concat(l, "</button>");
+  }).join("") + "</div>";
+  if (tab == "m") {
+    h += "<div class=\"rule\"><p dir=\"rtl\"><b>\u0634\u0646\u0648 \u0647\u0648 Shadowing\u061F</b> \u062A\u0642\u0644\u064A\u062F \u0627\u0644\u062C\u0645\u0644\u0629 \u0641\u0648\u0631 \u0633\u0645\u0627\u0639\u0647\u0627 \u0628\u0646\u0641\u0633 \u0627\u0644\u0646\u0637\u0642 \u0648\u0627\u0644\u0625\u064A\u0642\u0627\u0639 \u0648\u0627\u0644\u0646\u0628\u0631\u0629\u060C \u0645\u062B\u0644 \u0638\u0644\u0651\u0647\u0627.</p><p dir=\"rtl\">1. \u0627\u0633\u0645\u0639 \u0627\u0644\u062C\u0645\u0644\u0629 \u0645\u0631\u062A\u064A\u0646 \u0623\u0648 \u062B\u0644\u0627\u062B\u0627\u064B \u0628\u062F\u0648\u0646 \u0643\u0644\u0627\u0645\u060C \u0648\u0627\u0646\u062A\u0628\u0647 \u0644\u0644\u0646\u063A\u0645\u0629.<br>2. \u0627\u0642\u0631\u0623 \u0627\u0644\u0646\u0635 \u0645\u0639 \u0627\u0644\u0635\u0648\u062A \u0648\u0627\u0646\u062A\u0628\u0647 \u0644\u0644\u0623\u0635\u0648\u0627\u062A \u0627\u0644\u0635\u0639\u0628\u0629 (\xFC\u060C ch\u060C r).<br>3. \u0643\u0631\u0651\u0631 \u0628\u0639\u062F \u0627\u0644\u0635\u0648\u062A \u0645\u0628\u0627\u0634\u0631\u0629.<br>4. \u062C\u0631\u0651\u0628 \u0623\u0646 \u062A\u062A\u0643\u0644\u0645 \u0645\u0639 \u0627\u0644\u0635\u0648\u062A \u0628\u0646\u0641\u0633 \u0627\u0644\u0648\u0642\u062A\u060C \u0648\u0627\u0644\u0623\u0641\u0636\u0644 \u0628\u0633\u0645\u0627\u0639\u0627\u062A \u0627\u0644\u0631\u0623\u0633.<br>5. \u0633\u062C\u0651\u0644 \u0635\u0648\u062A\u0643 \u0648\u0642\u0627\u0631\u0646\u0647 \u0645\u0639 \u0627\u0644\u0623\u0635\u0644\u064A.</p><p dir=\"rtl\"><b>\u0646\u0635\u0627\u0626\u062D:</b> 5 \u0625\u0644\u0649 10 \u062F\u0642\u0627\u0626\u0642 \u064A\u0648\u0645\u064A\u0627\u064B \u0623\u0641\u0636\u0644 \u0645\u0646 \u0633\u0627\u0639\u0629 \u0645\u0631\u0629 \u0628\u0627\u0644\u0623\u0633\u0628\u0648\u0639. \u0627\u0628\u062F\u0623 \u0628\u0627\u0644\u0633\u0631\u0639\u0629 \u0627\u0644\u0628\u0637\u064A\u0626\u0629\u060C \u0648\u0628\u0639\u062F\u0647\u0627 \u0627\u0644\u0639\u0627\u062F\u064A\u0629.</p><p dir=\"rtl\">\u0627\u0644\u0635\u0648\u062A \u062F\u0627\u062E\u0644 \u0627\u0644\u062A\u0637\u0628\u064A\u0642 \u0627\u0635\u0637\u0646\u0627\u0639\u064A\u060C \u0648\u0627\u0644\u062A\u0637\u0628\u064A\u0642 \u0645\u0627 \u064A\u0642\u064A\u0651\u0645 \u0646\u0637\u0642\u0643. \u0642\u0627\u0631\u0646 \u0623\u064A\u0636\u0627\u064B \u0645\u0639 \u0645\u062A\u062D\u062F\u062B\u064A\u0646 \u062D\u0642\u064A\u0642\u064A\u064A\u0646 (\u0641\u064A\u062F\u064A\u0648\u0647\u0627\u062A \u0623\u0648 \u0628\u0648\u062F\u0643\u0627\u0633\u062A \u0623\u0648 \u0627\u0644\u0645\u062F\u0631\u0651\u0633\u0629)\u060C \u0648\u0627\u0637\u0644\u0628 \u0631\u0623\u064A \u0634\u062E\u0635 \u064A\u0639\u0631\u0641 \u0627\u0644\u0623\u0644\u0645\u0627\u0646\u064A\u0629.</p></div><button class=\"go\" onclick=\"shd('u')\">\xDCben</button>";
+  } else {
+    var st = SH[SHs],
+      s = st[1][SHi],
+      rt = S.sh[SHs + ":" + SHi];
+    h += "<div class=\"ws\">" + SH.map(function (x, i) {
+      return "<button class=\"wb ".concat(i == SHs ? "okb" : "", "\" onclick=\"shset(").concat(i, ")\">").concat(x[0], " ").concat(shdone(i), "/").concat(x[1].length, "</button>");
+    }).join("") + "</div><div class=\"ld\"><div class=\"qh\">".concat(st[0], " \xB7 ").concat(SHi + 1, " / ").concat(st[1].length, "</div><div class=\"qp\">").concat(s[0], "</div><div class=\"ar\" dir=\"rtl\">").concat(s[1], "</div><div class=\"ws\"><button class=\"wb sp ").concat(SR === .6 ? "okb" : "", "\" onclick=\"shsp(.6,this)\">\uD83D\uDC22 Langsam</button><button class=\"wb sp ").concat(SR === .85 ? "okb" : "", "\" onclick=\"shsp(.85,this)\">Normal</button></div><p><button class=\"go\" onclick=\"speakR(SH[SHs][1][SHi][0],SR)\">1 \xB7 \uD83D\uDD0A Anh\xF6ren</button></p><p><button class=\"go\" onclick=\"shRec(this)\">2 \xB7 \uD83C\uDF99\uFE0F Aufnehmen</button> <button class=\"wb\" onclick=\"shBoth()\">\uD83C\uDFA7 Gleichzeitig</button></p><p><button class=\"go\" onclick=\"shCmp()\">3 \xB7 Vergleichen</button></p><audio id=\"pl2\" controls hidden></audio><p id=\"shm\" class=\"hint\" dir=\"rtl\"></p><div class=\"ws\"><span dir=\"rtl\">\u0643\u064A\u0641 \u0643\u0627\u0646 \u0646\u0637\u0642\u0643\u061F</span><button class=\"wb ").concat(rt == 1 ? "okb" : "", "\" onclick=\"shrate(1,this)\">\uD83D\uDE15</button><button class=\"wb ").concat(rt == 2 ? "okb" : "", "\" onclick=\"shrate(2,this)\">\uD83D\uDE10</button><button class=\"wb ").concat(rt == 3 ? "okb" : "", "\" onclick=\"shrate(3,this)\">\uD83D\uDE42</button></div></div><div class=\"ws\"><button class=\"wb\" onclick=\"shn(-1)\">Zur\xFCck</button><button class=\"wb\" onclick=\"shn(1)\">Weiter</button></div>");
+  }
+  app.innerHTML = h;
+  window.scrollTo(0, 0);
+}
+function shset(i) {
+  SHs = i;
+  SHi = 0;
+  SUR = null;
+  shd("u");
+}
+function shn(d) {
+  var n = SH[SHs][1].length;
+  SHi = (SHi + d + n) % n;
+  SUR = null;
+  shd("u");
+}
+function shsp(v, b) {
+  SR = v;
+  document.querySelectorAll(".sp").forEach(function (x) {
+    return x.classList.remove("okb");
+  });
+  b.classList.add("okb");
+}
+function shrate(v, b) {
+  S.sh[SHs + ":" + SHi] = v;
+  save();
+  b.parentNode.querySelectorAll("button").forEach(function (x) {
+    return x.classList.remove("okb");
+  });
+  b.classList.add("okb");
+}
+var T = [{
+  t: "Hallo! Ich bin Nicole ...",
+  ar: "التحية والتعارف",
+  ic: "👋",
+  m: "Modul 1 · L1",
+  r: [["الأفعال المنتظمة تأخذ نهاية حسب الضمير: ich komme، du kommst، Sie kommen. وheißen: ich heiße، du heißt، Sie heißen.", "ich komme · du kommst · Sie kommen"], ["sein فعل غير منتظم ويجب حفظه: ich bin، du bist، er/sie ist، Sie sind.", "Ich bin Nicole. · Du bist Paco. · Das ist Paco."], ["du مع الأصدقاء والصغار ويتبعه الاسم الأول. وSie مع الكبار والمواقف الرسمية ويتبعه اللقب واسم العائلة.", "Wie geht's? (du) · Wie geht es Ihnen? (Sie)"], ["سؤال W-Frage يبدأ بكلمة استفهام (wer, wie, woher) ثم الفعل بالمكان الثاني.", "Wer ist das? · Wie heißen Sie? · Woher kommst du?"], ["مع أغلب الدول نقول aus بدون أداة، ومع بعضها نضيف الأداة.", "aus Mexiko · aus der Schweiz · aus der Türkei · aus dem Irak"]],
+  s: [["Hallo! Ich bin Nicole.", "مرحباً! أنا نيكول."], ["Wie heißen Sie? / Wie heißt du?", "ما اسمك؟ (رسمي / ودّي)"], ["Mein Name ist Paco Rodriguez.", "اسمي باكو رودريغيز."], ["Woher kommst du? – Ich komme aus Mexiko.", "من أين أنت؟ – أنا من المكسيك."], ["Woher kommen Sie? – Aus der Schweiz.", "من أين حضرتك؟ – من سويسرا."], ["Wie geht es Ihnen? – Gut, danke.", "كيف حال حضرتك؟ – بخير، شكراً."], ["Es geht. / Nicht so gut.", "وسط. / مو زين."], ["Wie bitte? Ich buchstabiere: V-a-l-e-r-i-e.", "عفواً؟ سأتهجّى: V-a-l-e-r-i-e."]],
+  w: [["Hallo", "مرحباً", "Hallo, ich bin Nicole.", "Hallo"], ["Guten Tag", "طاب يومك (تحية النهار)", "Guten Tag, Frau Wachter.", "Guten Tag"], ["Guten Morgen", "صباح الخير", "Guten Morgen, Paco!", "Guten Morgen"], ["Guten Abend", "مساء الخير", "Guten Abend, Herr Rodriguez.", "Guten Abend"], ["Gute Nacht", "تصبح على خير", "Gute Nacht, Mama!", "Gute Nacht"], ["Auf Wiedersehen", "إلى اللقاء", "Auf Wiedersehen, Frau Wachter!", "Auf Wiedersehen"], ["Tschüs", "وداعاً (غير رسمي)", "Tschüs, bis morgen!", "Tschüs"], ["Wie geht's?", "كيف الحال؟", "Wie geht's? – Gut, danke.", "Wie geht's?"], ["Woher kommst du?", "من أين أنت؟", "Woher kommst du? – Aus Spanien.", "Woher kommst du?"], ["der Name", "الاسم", "Mein Name ist Paco.", "Name"], ["kommen", "يأتي / يأتي من", "Er kommt aus Mexiko.", "kommt"], ["heißen", "يُسمّى", "Wie heißen Sie?", "heißen"], ["sein", "يكون", "Wer ist das?", "ist"], ["gut", "جيد", "Mir geht es gut.", "gut"], ["danke", "شكراً", "Danke, gut!", "Danke"]]
+}, {
+  t: "Ich bin Journalistin.",
+  ar: "البيانات الشخصية والمهن",
+  ic: "💼",
+  m: "Modul 1 · L2",
+  r: [["arbeiten وmachen وwohnen أفعال منتظمة: ich arbeite، du arbeitest، Sie arbeiten. وhaben غير منتظم: ich habe، du hast، Sie haben.", "ich arbeite · du arbeitest · ich habe · du hast"], ["للمهنة نقول Ich bin + المهنة بدون أداة، أو Ich arbeite als + المهنة. ولمعظم المهن المؤنث بإضافة in.", "Er ist Lehrer. · Sie ist Lehrerin. · Ich arbeite als Ärztin."], ["الأرقام: null, eins, zwei, drei ... zehn, elf, zwölf ... zwanzig. بعد العشرين نقول الآحاد أولاً ثم und ثم العشرات.", "21 = einundzwanzig · 62 = zweiundsechzig · 100 = hundert"], ["العمر: Ich bin ... Jahre alt.", "Wie alt bist du? – Ich bin 28 Jahre alt."]],
+  s: [["Was sind Sie von Beruf? – Ich bin Journalistin.", "ما مهنة حضرتك؟ – أنا صحفية."], ["Was machen Sie beruflich? – Ich arbeite als Lehrer.", "ماذا تعمل؟ – أعمل معلّماً."], ["Ich arbeite bei einer Firma in Berlin.", "أعمل في شركة في برلين."], ["Ich mache eine Ausbildung als Friseurin.", "أتدرّب مهنياً لأصبح حلاقة."], ["Wo wohnen Sie? – Ich wohne in Bonn.", "أين تسكن؟ – أسكن في بون."], ["Ich bin verheiratet. / Ich bin Single.", "أنا متزوج/ة. / أنا أعزب/عزباء."], ["Ich habe zwei Kinder.", "عندي طفلان."], ["Wie alt bist du? – Ich bin 34 Jahre alt.", "كم عمرك؟ – عمري 34 سنة."]],
+  w: [["der Beruf", "المهنة", "Was sind Sie von Beruf?", "Beruf"], ["arbeiten", "يعمل", "Ich arbeite als Techniker.", "arbeite"], ["der Journalist / die Journalistin", "صحفي / صحفية", "Sie schreibt Artikel. Sie ist Journalistin.", "Journalistin"], ["der Student / die Studentin", "طالب / طالبة جامعي", "Er studiert in Berlin. Er ist Student.", "Student"], ["der Arzt / die Ärztin", "طبيب / طبيبة", "Sie arbeitet im Krankenhaus. Sie ist Ärztin.", "Ärztin"], ["der Lehrer / die Lehrerin", "معلّم / معلّمة", "Er arbeitet in der Schule. Er ist Lehrer.", "Lehrer"], ["der Ingenieur / die Ingenieurin", "مهندس / مهندسة", "Er baut Maschinen. Er ist Ingenieur.", "Ingenieur"], ["der Verkäufer / die Verkäuferin", "بائع / بائعة", "Sie arbeitet im Supermarkt. Sie ist Verkäuferin.", "Verkäuferin"], ["der Job", "وظيفة (عمل)", "Ich habe einen Job als Kellnerin.", "Job"], ["verheiratet", "متزوج / متزوجة", "Wir sind verheiratet.", "verheiratet"], ["geschieden", "مطلّق / مطلّقة", "Er ist geschieden.", "geschieden"], ["der Single", "أعزب / عزباء", "Ich bin Single.", "Single"], ["wohnen", "يسكن", "Ich wohne in Bonn.", "wohne"], ["alt", "عمره / كبير بالسن", "Wie alt bist du?", "alt"], ["haben", "يملك / عنده", "Ich habe zwei Kinder.", "habe"]]
+}, {
+  t: "Das ist meine Mutter.",
+  ar: "العائلة",
+  ic: "👨‍👩‍👧",
+  m: "Modul 1 · L3",
+  r: [["أدوات الملكية: mein للمذكّر والمحايد، meine للمؤنّث والجمع. وللمخاطب: dein / deine.", "mein Vater · meine Mutter · meine Eltern · dein Bruder · deine Schwester"], ["السؤال بنعم أو لا يبدأ بالفعل. أما الجملة الخبرية فالفعل فيها ثانياً.", "Wer ist das? · Das ist meine Mutter. · Ist das deine Frau?"], ["nein للنفي العادي. وdoch للرد بالإيجاب على سؤال منفي.", "Ist das deine Frau? – Nein. · Ist das nicht deine Mutter? – Doch."], ["مع wir وsie (جمع) الفعل ينتهي بـ en. وsein: wir sind، sie sind. وhaben: wir haben. ومع ihr: ihr wohnt، ihr seid، ihr habt.", "wir sind · wir haben · sie wohnen · ihr seid"], ["sprechen يغيّر حرف العلة مع du وer/sie: ich spreche، du sprichst، er spricht.", "Ich spreche Arabisch. · Er spricht Deutsch."]],
+  s: [["Das ist meine Mutter.", "هذه أمي."], ["Das sind meine Eltern.", "هؤلاء والداي."], ["Ist das deine Frau? – Nein, das ist meine Mutter.", "هل هذه زوجتك؟ – لا، هذه أمي."], ["Ist das nicht deine Mutter? – Doch!", "ألا تكون هذه أمك؟ – بلى!"], ["Wie heißt dein Bruder? – Er heißt Miguel.", "ما اسم أخيك؟ – اسمه ميغيل."], ["Ich habe einen Bruder und eine Schwester.", "عندي أخ وأخت."], ["Ich spreche Arabisch und ein bisschen Deutsch.", "أتكلم العربية وقليلاً من الألمانية."], ["Welche Sprachen sprechen Sie?", "ما اللغات التي تتكلمها؟"]],
+  w: [["die Eltern", "الوالدان", "Meine Eltern wohnen in Wien.", "Eltern"], ["der Vater", "الأب", "Mein Vater ist Schauspieler.", "Vater"], ["die Mutter", "الأم", "Das ist meine Mutter.", "Mutter"], ["der Sohn", "الابن", "Mein Sohn ist zehn Jahre alt.", "Sohn"], ["die Tochter", "الابنة", "Meine Tochter lernt Deutsch.", "Tochter"], ["der Bruder", "الأخ", "Mein Bruder wohnt in Berlin.", "Bruder"], ["die Schwester", "الأخت", "Meine Schwester ist Ärztin.", "Schwester"], ["die Geschwister", "الإخوة والأخوات", "Ich habe drei Geschwister.", "Geschwister"], ["der Opa", "الجد", "Mein Opa ist 80 Jahre alt.", "Opa"], ["die Oma", "الجدة", "Meine Oma kocht sehr gut.", "Oma"], ["die Großeltern", "الأجداد", "Meine Großeltern leben in Bonn.", "Großeltern"], ["der Mann", "الزوج / الرجل", "Mein Mann arbeitet im Büro.", "Mann"], ["die Frau", "الزوجة / المرأة", "Meine Frau ist Lehrerin.", "Frau"], ["der Freund / die Freundin", "صديق / صديقة", "Das ist meine Freundin Ewa.", "Freundin"], ["sprechen", "يتكلم", "Er spricht gut Englisch.", "spricht"], ["die Sprache", "اللغة", "Welche Sprache sprichst du?", "Sprache"]]
+}, {
+  t: "Der Tisch ist schön!",
+  ar: "التسوق والأثاث",
+  ic: "🛒",
+  m: "Modul 2 · L4",
+  r: [["الأسماء الألمانية لها جنس: der (مذكر) وdas (محايد) وdie (مؤنث). تعلّم الاسم دائماً مع أداته. وبدل تكرار الاسم نقول er للمذكر وes للمحايد وsie للمؤنث.", "der Tisch → Er kostet 90 €. · das Bett → Es ist groß. · die Lampe → Sie ist schön."], ["للسؤال عن السعر: Was kostet ...؟ أو Wie viel kostet ...؟ وللجواب: Der Tisch kostet ... Euro.", "Wie viel kostet die Lampe? – Sie kostet 119 Euro."], ["للتقييم نستخدم finden: Ich finde die Lampe schön. وللموافقة: Das finde ich auch. وللاعتراض: Das finde ich nicht. وكلمة zu تعني «أكثر من اللازم».", "Der Tisch ist zu groß. · Das finde ich auch."], ["الأرقام الكبيرة: 100 = hundert، 1000 = tausend، 1 000 000 = eine Million. والسعر 9,99 € نقوله: neun Euro neunundneunzig.", "351 = dreihunderteinundfünfzig"]],
+  s: [["Brauchen Sie Hilfe? – Ja, bitte.", "هل تحتاج مساعدة؟ – نعم، من فضلك."], ["Wie viel kostet der Tisch?", "كم سعر الطاولة؟"], ["Der Tisch kostet 1478 Euro. Das ist zu teuer!", "سعر الطاولة 1478 يورو. هذا غالٍ جداً!"], ["Die Lampe kostet nur 119 Euro. Das ist günstig.", "المصباح بـ119 يورو فقط. هذا سعر مناسب."], ["Ich finde die Lampe wirklich schön.", "أرى المصباح جميلاً فعلاً."], ["Das finde ich auch. / Das finde ich nicht.", "أنا أيضاً أرى ذلك. / لا أرى ذلك."], ["Der Stuhl ist praktisch, aber nicht modern.", "الكرسي عملي لكنه ليس عصرياً."], ["Das macht dann neun Euro fünfundneunzig.", "المجموع تسعة يورو وخمسة وتسعون سنتاً."]],
+  w: [["der Tisch", "الطاولة", "Wir essen am Tisch.", "Tisch"], ["der Stuhl", "الكرسي", "Ich sitze auf dem Stuhl.", "Stuhl"], ["das Bett", "السرير", "Ich schlafe im Bett.", "Bett"], ["das Sofa", "الأريكة", "Wir sehen auf dem Sofa fern.", "Sofa"], ["der Schrank", "الخزانة", "Meine Kleidung ist im Schrank.", "Schrank"], ["die Lampe", "المصباح", "Die Lampe macht Licht.", "Lampe"], ["der Teppich", "السجادة", "Der Teppich liegt auf dem Boden.", "Teppich"], ["schön", "جميل", "Die Lampe sieht toll aus. Sie ist schön.", "schön"], ["groß", "كبير", "Der Schrank ist zwei Meter hoch. Er ist groß.", "groß"], ["klein", "صغير", "Der Tisch ist nur 40 cm breit. Er ist klein.", "klein"], ["teuer", "غالٍ", "Das Sofa kostet 2000 Euro. Das ist teuer.", "teuer"], ["billig", "رخيص", "Die Lampe kostet nur 5 Euro. Das ist billig.", "billig"], ["modern", "عصري", "Das Sofa hat ein neues Design. Es ist modern.", "modern"], ["praktisch", "عملي", "Der Stuhl ist leicht und stabil. Er ist praktisch.", "praktisch"], ["kosten", "يكلّف", "Der Tisch kostet 90 Euro.", "kostet"], ["brauchen", "يحتاج", "Brauchen Sie Hilfe?", "Brauchen"]]
+}, {
+  t: "Was ist das? – Das ist ein F.",
+  ar: "الأشياء والمنتجات",
+  ic: "📦",
+  m: "Modul 2 · L5",
+  r: [["ein وeine للشيء غير المحدد: ein (مذكر ومحايد)، eine (مؤنث). وللنفي kein (مذكر ومحايد) وkeine (مؤنث وجمع).", "Das ist ein Schlüssel. · Das ist eine Brille. · Das ist kein Buch. · Das ist keine Uhr."], ["للسؤال عن الشيء: Was ist das؟ وللجواب: Das ist ein/eine ... وللسؤال عن الكلمة: Wie heißt das auf Deutsch؟ وعن الإملاء: Wie schreibt man ...؟", "Was ist das? – Das ist eine Uhr."], ["للوصف نستخدم er/es/sie مع اللون أو المادة: Die Brille ist rot. Sie ist aus Kunststoff.", "Der Schlüssel ist aus Metall. · Das Fenster ist aus Glas."], ["لطلب التكرار: Wie bitte؟ أو Noch einmal, bitte. وللشكر: Danke. والرد: Bitte schön. أو Kein Problem.", "Wie bitte? – Das ist eine Uhr."]],
+  s: [["Was ist das? – Das ist eine Brille.", "ما هذا؟ – هذه نظارة."], ["Das ist kein Bleistift. Das ist ein Kugelschreiber.", "هذا ليس قلم رصاص. هذا قلم حبر."], ["Wie heißt das auf Deutsch?", "كيف يُقال هذا بالألمانية؟"], ["Wie schreibt man „Schlüssel“?", "كيف تُكتب كلمة «Schlüssel»؟"], ["Wie bitte? Noch einmal, bitte.", "عفواً؟ مرة أخرى من فضلك."], ["Die Brille ist rot und modern.", "النظارة حمراء وعصرية."], ["Der Tisch ist aus Holz.", "الطاولة من الخشب."], ["Danke! – Bitte schön. / Kein Problem.", "شكراً! – عفواً. / لا مشكلة."]],
+  w: [["die Brille", "النظارة", "Ohne Brille sehe ich schlecht.", "Brille"], ["der Schlüssel", "المفتاح", "Ich öffne die Tür mit dem Schlüssel.", "Schlüssel"], ["die Uhr", "الساعة", "Ich schaue auf die Uhr.", "Uhr"], ["die Tasche", "الحقيبة", "Mein Handy ist in der Tasche.", "Tasche"], ["das Buch", "الكتاب", "Ich lese ein Buch.", "Buch"], ["der Kugelschreiber", "قلم الحبر", "Ich schreibe mit dem Kugelschreiber.", "Kugelschreiber"], ["rot", "أحمر", "Die Tomate ist rot.", "rot"], ["blau", "أزرق", "Der Himmel ist blau.", "blau"], ["gelb", "أصفر", "Die Banane ist gelb.", "gelb"], ["grün", "أخضر", "Das Gras ist grün.", "grün"], ["schwarz", "أسود", "Die Nacht ist schwarz.", "schwarz"], ["weiß", "أبيض", "Die Wolken sind weiß.", "weiß"], ["braun", "بني", "Der Kaffee ist braun.", "braun"], ["das Holz", "الخشب", "Der Tisch ist aus Holz.", "Holz"], ["das Glas", "الزجاج", "Das Fenster ist aus Glas.", "Glas"], ["der Kunststoff", "البلاستيك", "Die Brille ist aus Kunststoff.", "Kunststoff"]]
+}, {
+  t: "Ich brauche kein Büro.",
+  ar: "المكتب والتقنية",
+  ic: "💻",
+  m: "Modul 2 · L6",
+  r: [["للجمع أشكال متعددة: -(e)n (Briefmarke → Briefmarken)، -s (Handy → Handys)، -e أو -¨e (Stift → Stifte، Schrank → Schränke)، -er أو -¨er (Bild → Bilder)، أو بدون نهاية (Drucker → Drucker). أداة الجمع دائماً die، فاحفظ الجمع مع كل اسم.", "das Handy → die Handys · der Stift → die Stifte · die Maus → die Mäuse"], ["Akkusativ: بعد haben وbrauchen وsuchen يتغير المذكر فقط: der → den، ein → einen، kein → keinen. أما المحايد والمؤنث والجمع فلا يتغيرون.", "Da ist der Laptop. → Ich habe den Laptop. · Ich brauche einen Drucker. · Ich habe keine Maus."], ["بالهاتف نعرّف بأنفسنا: Hier ist ... أو ... hier. وننهي المكالمة بـ Auf Wiederhören.", "Hier ist Marlene Neumann. · Auf Wiederhören!"]],
+  s: [["Firma Neumann, guten Tag.", "شركة نويمان، طاب يومك."], ["Guten Tag, hier ist Marlene Neumann.", "طاب يومك، معك مارلين نويمان."], ["Ist Herr Schmidt da? – Einen Moment, bitte.", "هل السيد شميت موجود؟ – لحظة من فضلك."], ["Auf Wiederhören!", "إلى اللقاء (بالهاتف)!"], ["Wo ist denn der Schlüssel? – Ich habe den Schlüssel.", "أين المفتاح؟ – المفتاح عندي."], ["Ich brauche einen Laptop und einen Drucker.", "أحتاج حاسوباً محمولاً وطابعة."], ["Ich habe zwei Handys, aber keine Maus.", "عندي هاتفان لكن ليس عندي فأرة."], ["Ich schreibe eine E-Mail und eine SMS.", "أكتب بريداً إلكترونياً ورسالة نصية."]],
+  w: [["das Telefon", "الهاتف", "Das Telefon klingelt.", "Telefon"], ["das Handy", "الهاتف المحمول", "Ich schreibe eine SMS mit dem Handy.", "Handy"], ["der Laptop", "الحاسوب المحمول", "Ich arbeite im Café mit dem Laptop.", "Laptop"], ["der Computer", "الحاسوب", "Der Computer steht im Büro.", "Computer"], ["der Drucker", "الطابعة", "Der Drucker druckt das Formular.", "Drucker"], ["die Maus", "فأرة الحاسوب", "Ich klicke mit der Maus.", "Maus"], ["der Bildschirm", "الشاشة", "Der Bildschirm ist sehr groß.", "Bildschirm"], ["die E-Mail", "البريد الإلكتروني", "Ich schreibe eine E-Mail an meinen Chef.", "E-Mail"], ["die SMS", "رسالة نصية", "Ich schicke dir eine SMS.", "SMS"], ["der Stift", "القلم", "Ich brauche einen Stift.", "Stift"], ["das Papier", "الورق", "Der Drucker braucht Papier.", "Papier"], ["der Kalender", "التقويم", "Im Kalender stehen meine Termine.", "Kalender"], ["das Formular", "الاستمارة", "Ich fülle das Formular aus.", "Formular"], ["die Rechnung", "الفاتورة", "Die Rechnung kostet 50 Euro.", "Rechnung"], ["die Briefmarke", "الطابع البريدي", "Ich klebe eine Briefmarke auf den Brief.", "Briefmarke"], ["das Büro", "المكتب", "Mein Büro ist klein.", "Büro"]]
+}, {
+  t: "Du kannst wirklich toll ...!",
+  ar: "وقت الفراغ والمجاملات",
+  ic: "🎨",
+  m: "Modul 3 · L7",
+  r: [["können فعل مساعد غير منتظم: ich kann، du kannst، er/sie kann، wir können، ihr könnt، Sie/sie können.", "Ich kann tanzen. · Du kannst gut singen."], ["مع الفعل المساعد يأتي الفعل الأساسي بصيغة المصدر في نهاية الجملة.", "Ich kann gut Gitarre spielen. · Kannst du schwimmen?"], ["للمجاملة: Du kannst ja super tanzen! أو Du kannst wirklich toll singen! وللرد: Vielen Dank! أو Oh, danke! أو Danke sehr!", "Du kannst wirklich toll kochen! – Danke sehr!"], ["للهوايات: Mein Hobby ist ... / Ich ... gern. / Das macht Spaß. وللطلب بأدب: Kann ich mal telefonieren؟ – Ja, klar. / Nein, das geht leider nicht.", "Ich fahre gern Rad. · Das macht Spaß."]],
+  s: [["Du kannst ja super tanzen!", "أنت ترقص ببراعة!"], ["Du kannst wirklich toll singen!", "تغنّي فعلاً بشكل رائع!"], ["Vielen Dank! / Oh, danke! / Danke sehr!", "شكراً جزيلاً! / آه، شكراً! / شكراً كثيراً!"], ["Mein Hobby ist Fußball.", "هوايتي كرة القدم."], ["Was machst du in der Freizeit? – Ich höre gern Musik.", "ماذا تفعل بوقت الفراغ؟ – أحب سماع الموسيقى."], ["Kannst du Ski fahren? – Nein, ich kann nicht Ski fahren.", "هل تستطيع التزلّج؟ – لا، لا أستطيع التزلّج."], ["Kann ich mal telefonieren? – Ja, klar.", "هل أستطيع الاتصال؟ – نعم، طبعاً."], ["Das macht Spaß!", "هذا ممتع!"]],
+  w: [["kochen", "يطبخ", "Meine Mutter kocht jeden Tag.", "kocht"], ["tanzen", "يرقص", "Auf der Party tanzen wir.", "tanzen"], ["schwimmen", "يسبح", "Im Schwimmbad kann man schwimmen.", "schwimmen"], ["fotografieren", "يصوّر", "Ich fotografiere gern Blumen.", "fotografiere"], ["singen", "يغني", "Sie singt ein Lied.", "singt"], ["die Gitarre", "الغيتار", "Er spielt Gitarre und singt.", "Gitarre"], ["das Tennis", "التنس", "Wir spielen am Sonntag Tennis.", "Tennis"], ["Ski fahren", "يتزلّج", "Im Winter kann ich Ski fahren.", "Ski fahren"], ["Rad fahren", "يركب الدراجة", "Ich fahre gern Rad.", "Rad"], ["Musik hören", "يسمع الموسيقى", "Ich höre gern Musik.", "Musik"], ["das Hobby", "الهواية", "Mein Hobby ist Fußball.", "Hobby"], ["die Freizeit", "وقت الفراغ", "In der Freizeit lese ich viel.", "Freizeit"], ["gern", "بحب (أفعل بسرور)", "Ich tanze gern.", "gern"], ["toll", "رائع", "Du kannst wirklich toll tanzen!", "toll"], ["können", "يستطيع", "Ich kann gut kochen.", "kann"], ["spielen", "يلعب", "Die Kinder spielen im Garten.", "spielen"]]
+}, {
+  t: "Kein Problem. Ich habe Zeit!",
+  ar: "الفراغ والمواعيد",
+  ic: "🗓️",
+  m: "Modul 3 · L8",
+  r: [["للاقتراح: الفعل ثم wir: Gehen wir ins Kino؟ وللرد: Gute Idee! / Vielleicht. / Nein, keine Lust. / Leider habe ich keine Zeit.", "Gehen wir ins Kino? – Gute Idee!"], ["للوجهة بعد gehen: ins (in das) مع المحايد: ins Kino، ins Museum. وin die مع المؤنث: in die Disco. وin den مع المذكر: in den Park.", "Ich gehe ins Kino. · Wir gehen in die Disco."], ["للوقت: am مع الأيام وأوقات اليوم (am Montag، am Abend)، وum مع الساعة (um drei Uhr).", "Am Montag habe ich Zeit. · Der Film beginnt um acht Uhr."], ["الفعل في الجملة الخبرية يبقى بالمكان الثاني حتى لو بدأنا بظرف الزمان.", "Ich habe heute keine Zeit. · Heute habe ich keine Zeit."], ["للسؤال عن الوقت: Wie spät ist es؟ ونجيب: Es ist drei Uhr / halb vier (3:30) / Viertel nach drei (3:15) / Viertel vor vier (3:45).", "Es ist halb vier."]],
+  s: [["Was machst du heute Nachmittag?", "ماذا ستفعل هذا العصر؟"], ["Gehen wir ins Kino? – Gute Idee!", "هل نذهب للسينما؟ – فكرة جيدة!"], ["Wann denn? – Um vier Uhr.", "متى إذن؟ – الساعة الرابعة."], ["Heute Abend habe ich leider keine Zeit.", "هذا المساء ليس عندي وقت للأسف."], ["Nöö, keine Lust. / Vielleicht.", "لا، ما عندي رغبة. / ربما."], ["Hast du am Samstag Zeit?", "هل عندك وقت يوم السبت؟"], ["Wie spät ist es? – Es ist halb vier.", "كم الساعة؟ – الثالثة والنصف."], ["Leider kann ich nicht kommen. Vielleicht morgen?", "للأسف لا أستطيع المجيء. ربما غداً؟"]],
+  w: [["das Kino", "السينما", "Im Kino sehen wir einen Film.", "Kino"], ["das Theater", "المسرح", "Im Theater spielen Schauspieler.", "Theater"], ["das Museum", "المتحف", "Im Museum sehen wir alte Bilder.", "Museum"], ["das Schwimmbad", "المسبح", "Im Schwimmbad schwimmen viele Kinder.", "Schwimmbad"], ["das Konzert", "الحفل الموسيقي", "Im Konzert hören wir Musik.", "Konzert"], ["das Restaurant", "المطعم", "Im Restaurant esse ich Fisch.", "Restaurant"], ["die Idee", "الفكرة", "Gute Idee! Gehen wir!", "Idee"], ["vielleicht", "ربما", "Vielleicht komme ich morgen.", "Vielleicht"], ["die Zeit", "الوقت", "Ich habe heute keine Zeit.", "Zeit"], ["die Lust", "الرغبة", "Ich habe keine Lust auf Kino.", "Lust"], ["heute Abend", "هذا المساء", "Heute Abend gehe ich ins Kino.", "Heute Abend"], ["der Nachmittag", "العصر (بعد الظهر)", "Am Nachmittag trinken wir Kaffee.", "Nachmittag"], ["um", "عند (الساعة)", "Der Film beginnt um acht Uhr.", "um"], ["leider", "للأسف", "Ich kann leider nicht kommen.", "leider"], ["einladen", "يدعو", "Ich lade dich zum Essen ein.", "lade"], ["treffen", "يلتقي", "Ich treffe meine Freunde.", "treffe"]]
+}, {
+  t: "Ich möchte was essen.",
+  ar: "الأكل والدعوة للبيت",
+  ic: "🍽️",
+  m: "Modul 3 · L9",
+  r: [["mögen وmöchten: ich mag/möchte، du magst/möchtest، er/sie mag/möchte، wir mögen/möchten، ihr mögt/möchtet. mögen للتفضيل العام، وmöchten للرغبة بأدب (أريد).", "Ich mag Käse. · Ich möchte einen Tee."], ["essen يغيّر حرف العلة مع du وer/sie: ich esse، du isst، er isst.", "Du isst gern Fisch. · Er isst Brot."], ["النفي مع المذكر يصير keinen: Ich mag keinen Käse. ومع المؤنث keine: Ich habe keine Milch. ومع المحايد kein: Ich habe kein Brot.", "Ich mag keinen Fisch. · Ich habe keine Milch."], ["للتكرار: immer (دائماً)، oft (غالباً)، manchmal (أحياناً)، (fast) nie (نادراً أو أبداً).", "Ich esse oft Reis. · Ich trinke nie Kaffee."], ["الأسماء المركّبة تأخذ أداة الكلمة الأخيرة: der Käse + das Brot = das Käsebrot.", "der Schokoladenkuchen · die Fischsuppe · das Käsebrot"]],
+  s: [["Ich habe Hunger. Ich möchte was essen.", "أنا جائع. أريد أن آكل شيئاً."], ["Ich habe Durst. Ich möchte ein Glas Wasser.", "أنا عطشان. أريد كأس ماء."], ["Was isst du gern zum Frühstück?", "ماذا تحب أن تأكل على الفطور؟"], ["Ich mag keinen Käse, aber Müsli esse ich sehr gern.", "لا أحب الجبن، لكن أحب المسلي كثيراً."], ["Möchten Sie noch etwas Tee? – Ja, gern. / Nein, danke.", "هل تريد المزيد من الشاي؟ – نعم، بكل سرور. / لا، شكراً."], ["Ich trinke manchmal Kaffee, aber nie spät am Abend.", "أشرب القهوة أحياناً، لكن لا أشربها متأخراً مساءً."], ["Hast du Milch im Kühlschrank?", "هل عندك حليب في الثلاجة؟"], ["Das schmeckt sehr gut!", "هذا لذيذ جداً!"]],
+  w: [["die Milch", "الحليب", "Ich trinke Milch zum Frühstück.", "Milch"], ["der Käse", "الجبن", "Der Käse ist aus Italien.", "Käse"], ["das Brot", "الخبز", "Zum Frühstück esse ich Brot.", "Brot"], ["der Kuchen", "الكعكة", "Zum Geburtstag gibt es Kuchen.", "Kuchen"], ["die Schokolade", "الشوكولاتة", "Kinder lieben Schokolade.", "Schokolade"], ["die Suppe", "الحساء", "Die Suppe ist heiß.", "Suppe"], ["der Salat", "السلطة", "Zum Fisch esse ich Salat.", "Salat"], ["die Kartoffel", "البطاطا", "Pommes sind aus Kartoffeln.", "Kartoffeln"], ["das Ei", "البيضة", "Zum Frühstück esse ich ein Ei.", "Ei"], ["der Fisch", "السمك", "Der Fisch schwimmt im Wasser.", "Fisch"], ["der Kaffee", "القهوة", "Mein Vater trinkt jeden Morgen Kaffee.", "Kaffee"], ["der Hunger", "الجوع", "Ich habe Hunger. Ich möchte essen.", "Hunger"], ["der Durst", "العطش", "Ich habe Durst. Ich möchte Wasser.", "Durst"], ["mögen", "يحب", "Ich mag keinen Fisch.", "mag"], ["möchten", "يرغب (أريد)", "Ich möchte ein Glas Wasser.", "möchte"], ["essen", "يأكل", "Wir essen um zwölf Uhr zu Mittag.", "essen"]]
+}, {
+  t: "Ich steige jetzt in die U-Bahn ein.",
+  ar: "السفر ووسائل النقل",
+  ic: "🚆",
+  m: "Modul 4 · L10",
+  r: [["الأفعال المنفصلة: بادئتها تنفصل وتذهب لآخر الجملة. anrufen → Ich rufe dich an. einsteigen → Ich steige ein. abfahren → Der Zug fährt ab. ankommen → Er kommt an.", "Ich rufe dich an. · Der Zug fährt um acht Uhr ab."], ["nehmen غير منتظم: ich nehme، du nimmst، er/sie nimmt، wir nehmen. للمواصلات: den Bus nehmen أو mit dem Bus fahren. وللوجهة: zur Arbeit وzum Einkaufen وins Kino.", "Ich nehme den Bus. · Ich fahre mit dem Zug zur Arbeit."], ["للتكرار: täglich (يومياً)، zwei- bis dreimal in der Woche، nur am Wochenende، fast nie، nie.", "Ich fahre täglich zur Arbeit. · Ich fahre nie Fahrrad."], ["للتوديع: Tschüs! / Bis bald! / Bis morgen! / Mach’s gut! / Pass auf dich auf! / Auf Wiedersehen.", "Also dann, bis morgen! Mach’s gut!"]],
+  s: [["Ich steige jetzt in die U-Bahn ein.", "أركب الآن مترو الأنفاق."], ["Wann kommst du an? – In vierzig Minuten.", "متى تصل؟ – بعد أربعين دقيقة."], ["Ich rufe dich später an.", "سأتصل بك لاحقاً."], ["Nimmst du ein Taxi? – Nein, ich nehme die S-Bahn.", "هل تأخذ تاكسي؟ – لا، آخذ القطار السريع."], ["Wo fährt der Zug nach München ab? – Am Bahnsteig zwei.", "من أين يغادر القطار إلى ميونخ؟ – من الرصيف رقم اثنين."], ["Bitte Vorsicht! Nächster Halt: Hauptbahnhof.", "انتبهوا من فضلكم! المحطة التالية: المحطة الرئيسية."], ["Ich fahre täglich mit dem Bus zur Arbeit.", "أذهب كل يوم بالحافلة إلى العمل."], ["Also dann, bis bald! Mach’s gut!", "حسناً إذن، إلى اللقاء قريباً! اعتنِ بنفسك!"]],
+  w: [["der Bahnhof", "محطة القطار", "Der Zug fährt vom Bahnhof ab.", "Bahnhof"], ["der Flughafen", "المطار", "Das Flugzeug startet am Flughafen.", "Flughafen"], ["der Zug", "القطار", "Der Zug nach München hat Verspätung.", "Zug"], ["die U-Bahn", "مترو الأنفاق", "Die U-Bahn fährt unter der Stadt.", "U-Bahn"], ["der Bus", "الحافلة", "Der Bus hält an der Haltestelle.", "Bus"], ["die Haltestelle", "الموقف", "Ich warte an der Haltestelle.", "Haltestelle"], ["das Taxi", "التاكسي", "Ein Taxi bringt mich zum Hotel.", "Taxi"], ["das Flugzeug", "الطائرة", "Das Flugzeug fliegt nach Berlin.", "Flugzeug"], ["der Koffer", "حقيبة السفر", "Mein Koffer ist sehr schwer.", "Koffer"], ["der Bahnsteig", "الرصيف", "Der Zug fährt von Bahnsteig zwei ab.", "Bahnsteig"], ["einsteigen", "يركب", "Ich steige in den Bus ein.", "steige"], ["aussteigen", "ينزل (من مركبة)", "An der Haltestelle steige ich aus.", "aus"], ["ankommen", "يصل", "Der Zug kommt um acht Uhr an.", "an"], ["abfahren", "يغادر (مركبة)", "Der Zug fährt um zehn Uhr ab.", "ab"], ["anrufen", "يتصل هاتفياً", "Ich rufe dich heute Abend an.", "rufe"], ["nehmen", "يأخذ", "Ich nehme den Bus.", "nehme"]]
+}, {
+  t: "Was hast du heute gemacht?",
+  ar: "الروتين اليومي والماضي",
+  ic: "⏰",
+  m: "Modul 4 · L11",
+  r: [["الماضي في الحياة اليومية (Perfekt): haben + اسم المفعول (Partizip II) في نهاية الجملة. مع الأفعال المنتظمة: ge + جذر + t.", "machen → gemacht · lernen → gelernt · arbeiten → gearbeitet · kochen → gekocht"], ["مع بعض الأفعال تنتهي الصيغة بـ en وقد يتغير حرف العلة: essen → gegessen، trinken → getrunken، schlafen → geschlafen، lesen → gelesen، sehen → gesehen، treffen → getroffen.", "Ich habe Kaffee getrunken. · Ich habe Zeitung gelesen."], ["في الأفعال المنفصلة توضع ge بين البادئة والجذر: einkaufen → eingekauft، aufräumen → aufgeräumt، fernsehen → ferngesehen، anrufen → angerufen.", "Ich habe eingekauft. · Ich habe Frau Weber angerufen."], ["للوقت: von ... bis ... (من ... إلى ...)، ab (ابتداءً من)، gestern (أمس)، letzte Woche، letzten Montag.", "Von neun bis eins habe ich gearbeitet. · Gestern habe ich Deutsch gelernt."]],
+  s: [["Was hast du heute gemacht?", "ماذا فعلت اليوم؟"], ["Ich habe um sieben Uhr gefrühstückt.", "تناولت الفطور الساعة السابعة."], ["Von neun bis eins habe ich gearbeitet.", "عملتُ من التاسعة حتى الواحدة."], ["Am Mittag habe ich eine Pause gemacht.", "أخذت استراحة وقت الظهر."], ["Danach habe ich eingekauft und gekocht.", "بعدها تسوّقت وطبخت."], ["Am Abend habe ich Deutsch gelernt.", "بالمساء درست الألمانية."], ["Gestern habe ich lange geschlafen.", "أمس نمت طويلاً."], ["Was hast du gestern gemacht? – Ich habe Freunde getroffen.", "ماذا فعلت أمس؟ – التقيت أصدقائي."]],
+  w: [["aufstehen", "يستيقظ", "Ich stehe um sechs Uhr auf.", "auf"], ["frühstücken", "يتناول الفطور", "Ich frühstücke um sieben Uhr.", "frühstücke"], ["arbeiten", "يعمل", "Von neun bis eins arbeite ich.", "arbeite"], ["eine Pause machen", "يستريح", "Um zwölf mache ich eine Pause.", "Pause"], ["Deutsch lernen", "يتعلم الألمانية", "Am Abend lerne ich Deutsch.", "lerne"], ["Zeitung lesen", "يقرأ الجريدة", "Beim Frühstück lese ich Zeitung.", "lese"], ["kochen", "يطبخ", "Am Mittag koche ich Reis.", "koche"], ["aufräumen", "يرتّب (المكان)", "Am Samstag räume ich die Wohnung auf.", "auf"], ["einkaufen", "يتسوّق", "Ich kaufe im Supermarkt ein.", "ein"], ["fernsehen", "يشاهد التلفاز", "Am Abend sehe ich fern.", "fern"], ["Hausaufgaben machen", "يكتب الواجبات", "Die Kinder machen Hausaufgaben.", "Hausaufgaben"], ["schlafen", "ينام", "Nachts schlafe ich acht Stunden.", "schlafe"], ["gestern", "أمس", "Gestern habe ich gearbeitet.", "Gestern"], ["heute", "اليوم", "Heute habe ich frei.", "Heute"], ["von ... bis", "من ... إلى", "Von neun bis eins habe ich gearbeitet.", "bis"], ["gemacht", "فعل (الماضي)", "Was hast du heute gemacht?", "gemacht"]]
+}, {
+  t: "Was ist denn hier passiert?",
+  ar: "الأعياد والمناسبات",
+  ic: "🎉",
+  m: "Modul 4 · L12",
+  r: [["الماضي مع أفعال الحركة: sein + Partizip II: fahren → ist gefahren، fliegen → ist geflogen، gehen → ist gegangen، kommen → ist gekommen.", "Ich bin nach Berlin gefahren. · Er ist geflogen."], ["للوجهة: nach مع المدن ومعظم الدول (nach München، nach Deutschland)، وin die مع die Schweiz وdie Türkei.", "Wir fahren nach Hamburg. · Er fliegt in die Türkei."], ["للشهر والفصل: im + الشهر أو الفصل: im Oktober، im Herbst. وللماضي: vor drei Monaten، letztes Jahr، letzte Woche.", "Im Winter ist es kalt. · Letztes Jahr bin ich gefahren."], ["للحديث عن الاحتفال: Wann haben Sie das letzte Mal gefeiert؟ – Ich habe letzte Woche Geburtstag gefeiert. Wir haben viel getanzt und gelacht.", "Wir haben im Restaurant gefeiert."]],
+  s: [["Was ist denn hier passiert?", "ماذا حدث هنا؟"], ["Ich glaube, die Leute haben Geburtstag gefeiert.", "أظن أن الناس احتفلوا بعيد ميلاد."], ["Wann haben Sie das letzte Mal gefeiert?", "متى احتفلتَ آخر مرة؟"], ["Ich habe letzte Woche Geburtstag gefeiert.", "احتفلتُ بعيد ميلادي الأسبوع الماضي."], ["Wir haben im Restaurant gefeiert und viel getanzt.", "احتفلنا في مطعم ورقصنا كثيراً."], ["Im Oktober sind wir nach München gefahren.", "في أكتوبر سافرنا إلى ميونخ."], ["Letztes Jahr bin ich in die Türkei geflogen.", "السنة الماضية سافرتُ بالطائرة إلى تركيا."], ["Es hat viel Spaß gemacht!", "كان ممتعاً جداً!"]],
+  w: [["das Fest", "الحفل / العيد", "Das Fest dauert drei Tage.", "Fest"], ["der Geburtstag", "عيد الميلاد", "Zum Geburtstag gibt es Kuchen.", "Geburtstag"], ["die Hochzeit", "العرس", "Auf der Hochzeit tanzen alle.", "Hochzeit"], ["Silvester", "ليلة رأس السنة", "An Silvester feiern viele Menschen.", "Silvester"], ["der Karneval", "الكرنفال", "Der Karneval in Köln ist sehr bekannt.", "Karneval"], ["das Oktoberfest", "مهرجان أكتوبرفيست", "Das Oktoberfest ist in München.", "Oktoberfest"], ["feiern", "يحتفل", "Wir feiern zusammen.", "feiern"], ["der Frühling", "الربيع", "Im Frühling blühen die Blumen.", "Frühling"], ["der Sommer", "الصيف", "Im Sommer ist es heiß.", "Sommer"], ["der Herbst", "الخريف", "Im Herbst fallen die Blätter.", "Herbst"], ["der Winter", "الشتاء", "Im Winter ist es kalt.", "Winter"], ["der Monat", "الشهر", "Ein Jahr hat zwölf Monate.", "Monate"], ["das Jahr", "السنة", "Letztes Jahr bin ich nach Berlin gefahren.", "Jahr"], ["fahren", "يسافر / يقود", "Ich bin mit dem Zug nach Wien gefahren.", "gefahren"], ["fliegen", "يطير", "Wir sind nach Istanbul geflogen.", "geflogen"], ["lachen", "يضحك", "Wir haben viel gelacht.", "gelacht"]]
+}, {
+  t: "Wir suchen das Hotel Maritim.",
+  ar: "وصف الطريق",
+  ic: "🧭",
+  m: "Modul 5 · L13",
+  r: [["للسؤال عن مكان نقول Wo ist ...؟ وللطلب بأدب نبدأ بـ Entschuldigen Sie bitte. ثم نسأل: Kann ich Sie etwas fragen؟ أو Können Sie mir helfen؟", "Entschuldigen Sie bitte. Wo ist das Hotel? · Kann ich Sie etwas fragen? · Können Sie mir helfen?"], ["حروف الجر المكانية تأتي مع الحالة الثالثة (Dativ): in وan وvor وhinter وneben وzwischen. المذكر والمحايد يصبحان dem، والمؤنث der، والجمع den، وغالباً نضيف n للاسم ولا نضيفها إذا انتهى بـ s.", "das Hotel → im Hotel (in dem) · der Bahnhof → am Bahnhof (an dem) · die Ampel → an der Ampel · die Cafés → vor den Cafés"], ["للاتجاهات: geradeaus تعني مباشرة، nach links يساراً، nach rechts يميناً، zurück للخلف، vorbei مروراً بجانب.", "Fahren Sie geradeaus. · Gehen Sie an der Ampel nach links. · Dann fahren Sie am Café vorbei."], ["صيغة الأمر الرسمية: الفعل ثم Sie. وفعل abbiegen منفصل، فبادئته تذهب لآخر الجملة.", "Gehen Sie nach rechts! · Biegen Sie links ab!"]],
+  s: [["Entschuldigen Sie bitte. Wo ist das Hotel Maritim?", "عفواً، أين فندق ماريتيم؟"], ["Das Hotel ist in der Stadtmitte, zwischen dem Bahnhof und dem Dom.", "الفندق في وسط المدينة، بين محطة القطار والكاتدرائية."], ["Fahren Sie geradeaus und dann an der Ampel nach links.", "سر مباشرة ثم عند الإشارة انعطف يساراً."], ["Vor dem Restaurant fahren Sie nach rechts.", "قبل المطعم انعطف يميناً."], ["Dann kommen Sie unter einer Brücke durch.", "بعدها ستمرّ تحت جسر."], ["Sie fahren an den Cafés vorbei.", "ستمرّ بجانب المقاهي."], ["Nach 600 Metern bitte rechts abbiegen.", "بعد 600 متر انعطف يميناً من فضلك."], ["Können Sie mir helfen? – Natürlich, gern.", "هل يمكنك مساعدتي؟ – طبعاً، بكل سرور."]],
+  w: [["rechts", "يميناً", "Fahren Sie nach rechts.", "rechts"], ["links", "يساراً", "An der Ampel fahren Sie nach links.", "links"], ["geradeaus", "مباشرة", "Gehen Sie immer geradeaus.", "geradeaus"], ["die Ampel", "إشارة المرور", "An der Ampel ist es rot.", "Ampel"], ["die Brücke", "الجسر", "Der Zug fährt über die Brücke.", "Brücke"], ["die Straße", "الشارع", "Die Straße ist sehr lang.", "Straße"], ["die Ecke", "الزاوية", "Das Café ist an der Ecke.", "Ecke"], ["der Dom", "الكاتدرائية", "Der Dom ist sehr alt.", "Dom"], ["die Stadtmitte", "وسط المدينة", "Das Hotel ist in der Stadtmitte.", "Stadtmitte"], ["zwischen", "بين", "Das Hotel liegt zwischen dem Bahnhof und dem Dom.", "zwischen"], ["neben", "بجانب", "Die Bank ist neben der Post.", "neben"], ["vor", "أمام / قبل", "Vor dem Restaurant fahren Sie rechts.", "Vor"], ["hinter", "خلف", "Der Park ist hinter dem Haus.", "hinter"], ["der Meter", "المتر", "Nach 600 Metern bitte rechts abbiegen.", "Metern"], ["abbiegen", "ينعطف", "Bitte links abbiegen.", "abbiegen"]]
+}, {
+  t: "Wie findest du Ottos Haus?",
+  ar: "السكن",
+  ic: "🏠",
+  m: "Modul 5 · L14",
+  r: [["لكل غرفة أو مكان في البيت أداة ثابتة، فاحفظ الاسم مع أداته.", "das Wohnzimmer · das Schlafzimmer · die Küche · das Bad · der Flur · der Balkon · der Garten · der Keller"], ["للملكية مع شخص ثالث: sein للمذكر (له)، وihr للمؤنثة (لها). ومع المذكر المفعول به يصبحان seinen وihren.", "Das ist Otto. Das ist sein Haus. · Das ist Vanilla. Das ist ihr Haus. · Seinen Garten mag ich nicht so."], ["مع الأسماء الخاصة نضيف s بدل أداة الملكية.", "Ottos Haus · Vanillas Balkon · Linas Wohnung"], ["للسؤال عن الرأي: Wie findest du ...؟ وللجواب: Ich finde ... مع صفة مثل gemütlich أو interessant أو langweilig.", "Wie findest du den Garten? · Ich finde den Garten schön."], ["للطوابق: das Erdgeschoss هو الأرضي، der erste Stock الأول، der zweite Stock الثاني.", "Die Wohnung ist im zweiten Stock."]],
+  s: [["Wie findest du Ottos Haus? – Ich finde es gemütlich.", "كيف ترى بيت أوتو؟ – أراه مريحاً ودافئاً."], ["Das Haus hat ein Wohnzimmer, eine Küche und zwei Schlafzimmer.", "البيت فيه غرفة جلوس ومطبخ وغرفتا نوم."], ["Sein Garten ist groß, aber ich mag ihn nicht so gern.", "حديقته كبيرة لكنني لا أحبها كثيراً."], ["Vanillas Haus ist klein, aber ihren Garten mag ich besonders.", "بيت فانيلا صغير لكنني أحب حديقتها بشكل خاص."], ["Die Wohnung ist im zweiten Stock und hat einen Balkon.", "الشقة في الطابق الثاني وفيها شرفة."], ["Das Bad hat leider kein Fenster.", "الحمّام للأسف بلا نافذة."], ["Die Küche ist sehr groß und hat einen Herd und einen Kühlschrank.", "المطبخ كبير جداً وفيه موقد وثلاجة."], ["Ich bin umgezogen. Meine neue Wohnung ist 60 Quadratmeter groß.", "انتقلت إلى بيت جديد. شقتي الجديدة مساحتها 60 متراً مربعاً."]],
+  w: [["das Wohnzimmer", "غرفة الجلوس", "Wir sehen im Wohnzimmer fern.", "Wohnzimmer"], ["das Schlafzimmer", "غرفة النوم", "Im Schlafzimmer steht das Bett.", "Schlafzimmer"], ["die Küche", "المطبخ", "In der Küche koche ich Reis.", "Küche"], ["das Bad", "الحمّام", "Im Bad ist die Dusche.", "Bad"], ["der Flur", "الممر", "Im Flur hängen die Jacken.", "Flur"], ["der Balkon", "الشرفة", "Auf dem Balkon trinke ich Tee.", "Balkon"], ["der Garten", "الحديقة", "Im Garten wachsen Blumen.", "Garten"], ["der Keller", "القبو", "Im Keller ist es kalt und dunkel.", "Keller"], ["das Fenster", "النافذة", "Das Fenster ist offen.", "Fenster"], ["die Wohnung", "الشقة", "Die Wohnung hat drei Zimmer.", "Wohnung"], ["das Haus", "البيت", "Das Haus ist sehr alt.", "Haus"], ["der Stock", "الطابق", "Wir wohnen im dritten Stock.", "Stock"], ["die Miete", "الإيجار", "Die Miete kostet 600 Euro im Monat.", "Miete"], ["gemütlich", "مريح ودافئ", "Das Sofa ist weich, das Zimmer ist gemütlich.", "gemütlich"]]
+}, {
+  t: "In Giesing wohnt das Leben!",
+  ar: "في المدينة",
+  ic: "🏙️",
+  m: "Modul 5 · L15",
+  r: [["ضمائر الحالة الثالثة (Dativ): mir وdir وihm وihr وuns وeuch وihnen. نستخدمها مع أفعال مثل gefallen وhelfen وdanken وgehören.", "Das gefällt mir. · Das hilft mir. · Ich danke dir. · Das gehört uns."], ["للتعبير عن الإعجاب نقول gefallen: الشيء هو الفاعل والشخص يأتي بالحالة الثالثة. وللنفي نضيف nicht.", "Die Stadt gefällt mir. · Das Viertel gefällt ihr nicht."], ["في المدينة لكل مكان أداته، ونستخدم in مع الحالة الثالثة للدلالة على المكان.", "die Altstadt → in der Altstadt · der Park → im Park · das Museum → im Museum"], ["للحديث عما نراه من النافذة نبدأ بـ aus meinem Fenster. وللرأي نقول Ich mag den Blick (nicht) so gern.", "Aus meinem Fenster sehe ich einen Park. · Ich mag den Blick sehr."], ["للمقارنة بين المدينة والريف نستخدم gern مع in der Stadt أو auf dem Land.", "Ich lebe gern in der Stadt. · Ich liebe die Ruhe auf dem Land."]],
+  s: [["Seit einem halben Jahr lebe ich in München.", "أعيش في ميونخ منذ نصف سنة."], ["In meinem Viertel gibt es viele Geschäfte, einen Park und ein Kino.", "في حيّي محلات كثيرة وحديقة وسينما."], ["Das Viertel gefällt mir sehr.", "الحيّ يعجبني كثيراً."], ["Ich lebe gern in der Stadt und bin gern unter Menschen.", "أحب العيش في المدينة وأحب أن أكون بين الناس."], ["Aus meinem Fenster sehe ich eine Straße und einen Park.", "من نافذتي أرى شارعاً وحديقة."], ["Ich danke dir. Das hilft mir sehr.", "شكراً لك. هذا يساعدني كثيراً."], ["Der Stadtteil gehört uns allen.", "الحيّ ملكٌ لنا جميعاً."], ["Wohnst du lieber in der Stadt oder auf dem Land?", "هل تفضّل السكن في المدينة أم في الريف؟"]],
+  w: [["die Stadt", "المدينة", "München ist eine große Stadt.", "Stadt"], ["das Viertel", "الحيّ", "Mein Viertel ist ruhig und grün.", "Viertel"], ["die Altstadt", "المدينة القديمة", "In der Altstadt sind die Häuser sehr alt.", "Altstadt"], ["das Geschäft", "المحل", "Im Geschäft kaufe ich Schuhe.", "Geschäft"], ["der Park", "الحديقة العامة", "Im Park laufen viele Kinder.", "Park"], ["die Bibliothek", "المكتبة", "In der Bibliothek leihe ich Bücher.", "Bibliothek"], ["die Schule", "المدرسة", "Die Kinder lernen in der Schule.", "Schule"], ["der Kindergarten", "روضة الأطفال", "Kleine Kinder spielen im Kindergarten.", "Kindergarten"], ["die Jugendherberge", "بيت الشباب", "Junge Reisende schlafen in der Jugendherberge.", "Jugendherberge"], ["das Reisebüro", "مكتب السفر", "Im Reisebüro buche ich meine Reise.", "Reisebüro"], ["der Friseur", "الحلاق", "Beim Friseur schneide ich die Haare.", "Friseur"], ["das Land", "الريف / البلد", "Ich liebe die Ruhe auf dem Land.", "Land"], ["der Blick", "المنظر", "Der Blick aus dem Fenster ist schön.", "Blick"], ["gefallen", "يعجب", "Die Stadt gefällt mir sehr.", "gefällt"]]
+}, {
+  t: "Wir haben hier ein Problem.",
+  ar: "المواعيد",
+  ic: "📅",
+  m: "Modul 6 · L16",
+  r: [["للمواعيد: einen Termin vereinbaren تعني تحديد موعد، وabsagen تعني إلغاءه، وverschieben تعني تأجيله.", "Ich möchte einen Termin vereinbaren. · Ich muss den Termin leider absagen. · Können wir den Termin verschieben?"], ["müssen فعل مساعد: ich muss وdu musst وer muss وwir müssen. والفعل الأساسي بصيغة المصدر في آخر الجملة.", "Ich muss am Dienstag arbeiten. · Du musst um acht Uhr kommen."], ["الساعة الرسمية بنظام 24 ساعة: نقرأ الساعة ثم الدقائق.", "14:30 = vierzehn Uhr dreißig · 08:15 = acht Uhr fünfzehn · 19:45 = neunzehn Uhr fünfundvierzig"]],
+  s: [["Guten Tag, ich möchte einen Termin vereinbaren.", "طاب يومك، أريد تحديد موعد."], ["Haben Sie am Montag um zehn Uhr Zeit?", "هل عندك وقت يوم الاثنين الساعة العاشرة؟"], ["Leider muss ich den Termin absagen.", "للأسف يجب أن ألغي الموعد."], ["Können wir den Termin auf Mittwoch verschieben?", "هل يمكننا تأجيل الموعد إلى الأربعاء؟"], ["Das Zimmer hat kein Wasser. Wir haben ein Problem.", "الغرفة بلا ماء. عندنا مشكلة."], ["Bitte kommen Sie sofort. Das ist wichtig.", "تفضل بالمجيء فوراً. هذا مهم."]],
+  w: [["der Termin", "الموعد", "Ich habe morgen einen Termin beim Arzt.", "Termin"], ["vereinbaren", "يتفق على / يحدد", "Wir vereinbaren einen Termin für Montag.", "vereinbaren"], ["absagen", "يلغي", "Ich muss den Termin leider absagen.", "absagen"], ["verschieben", "يؤجل", "Können wir den Termin verschieben?", "verschieben"], ["müssen", "يجب", "Heute muss ich lange arbeiten.", "muss"], ["das Problem", "المشكلة", "Das Zimmer ist kalt. Das ist ein Problem.", "Problem"], ["das Zimmer", "الغرفة", "Das Zimmer hat ein großes Bett.", "Zimmer"], ["der Aufzug", "المصعد", "Der Aufzug fährt in den dritten Stock.", "Aufzug"], ["der Wecker", "المنبّه", "Der Wecker klingelt um sechs Uhr.", "Wecker"], ["das Handtuch", "المنشفة", "Nach der Dusche nehme ich ein Handtuch.", "Handtuch"], ["die Dusche", "الدُش", "Das Bad hat eine Dusche.", "Dusche"], ["sofort", "فوراً", "Kommen Sie bitte sofort.", "sofort"]]
+}, {
+  t: "Wer will Popstar werden?",
+  ar: "الخطط والأمنيات",
+  ic: "⭐",
+  m: "Modul 6 · L17",
+  r: [["wollen فعل مساعد غير منتظم: ich will وdu willst وer will وwir wollen. ويعبّر عن رغبة قوية أو خطة.", "Ich will Sängerin werden. · Er will im Ausland leben."], ["werden تعني يصبح: ich werde وdu wirst وer wird. ونستخدمه مع المهن.", "Ich werde Ärztin. · Er wird Lehrer."], ["مع الفعل المساعد يأتي الفعل الأساسي بصيغة المصدر في آخر الجملة.", "Ich will einen Führerschein machen. · Sie will Gitarre lernen."]],
+  s: [["Wer will Popstar werden?", "من يريد أن يصبح نجم بوب؟"], ["Ich will Sängerin werden.", "أريد أن أصبح مغنية."], ["Er will um die Welt reisen.", "يريد أن يسافر حول العالم."], ["Ich will den Führerschein machen.", "أريد استخراج رخصة قيادة."], ["Sie will Gitarre lernen und viele Sprachen sprechen.", "تريد تعلّم الغيتار والتحدث بلغات كثيرة."], ["Was möchtest du in Zukunft machen?", "ماذا تريد أن تفعل في المستقبل؟"]],
+  w: [["wollen", "يريد", "Ich will heute früh schlafen.", "will"], ["werden", "يصبح", "Mein Bruder wird Lehrer.", "wird"], ["der Wunsch", "الأمنية", "Mein größter Wunsch ist ein Haus.", "Wunsch"], ["die Zukunft", "المستقبل", "In der Zukunft will ich reisen.", "Zukunft"], ["reisen", "يسافر", "Im Sommer reise ich nach Italien.", "reise"], ["die Welt", "العالم", "Ich möchte die ganze Welt sehen.", "Welt"], ["das Ausland", "الخارج", "Er lebt im Ausland.", "Ausland"], ["der Führerschein", "رخصة القيادة", "Ohne Führerschein darf man nicht Auto fahren.", "Führerschein"], ["das Instrument", "الآلة الموسيقية", "Die Gitarre ist ein Instrument.", "Instrument"], ["die Fremdsprache", "اللغة الأجنبية", "Englisch ist eine Fremdsprache.", "Fremdsprache"], ["der Sänger", "المغني", "Der Sänger singt ein Lied.", "Sänger"], ["die Schule", "المدرسة", "Ab sechs Jahren geht man zur Schule.", "Schule"]]
+}, {
+  t: "Geben Sie ihm doch diesen Tee!",
+  ar: "الصحة والمرض",
+  ic: "🩺",
+  m: "Modul 6 · L18",
+  r: [["للتعبير عن الألم نقول ... tut weh أو Ich habe Schmerzen. وللجمع ... tun weh.", "Mein Kopf tut weh. · Meine Füße tun weh. · Ich habe Bauchschmerzen."], ["صيغة الأمر مع Sie: الفعل ثم Sie. وكلمة doch تجعل النصيحة ألطف.", "Nehmen Sie doch eine Tablette! · Trinken Sie viel Tee! · Bleiben Sie im Bett!"], ["sollen تعني ينبغي: ich soll وdu sollst وer soll. نستخدمها للنصيحة أو الطلب.", "Sie sollen viel trinken. · Ich soll im Bett bleiben."]],
+  s: [["Was fehlt Ihnen? – Ich bin krank.", "ما بك؟ – أنا مريض."], ["Mein Kopf tut weh und ich habe Schnupfen.", "رأسي يؤلمني وعندي زكام."], ["Nehmen Sie doch eine Tablette!", "خذ حبة دواء من فضلك!"], ["Geben Sie ihm doch diesen Tee!", "أعطه هذا الشاي!"], ["Sie sollen viel Wasser trinken und im Bett bleiben.", "عليك أن تشرب ماءً كثيراً وتبقى في الفراش."], ["Meine Füße tun weh. Ich brauche einen Arzt.", "قدماي تؤلمانني. أحتاج طبيباً."]],
+  w: [["der Kopf", "الرأس", "Mit dem Kopf denkt man.", "Kopf"], ["der Hals", "الرقبة / الحلق", "Mein Hals tut weh.", "Hals"], ["der Rücken", "الظهر", "Der Rücken tut nach der Arbeit weh.", "Rücken"], ["der Bauch", "البطن", "Nach dem Essen hat er Bauchschmerzen.", "Bauch"], ["die Hand", "اليد", "Mit der Hand schreibt man.", "Hand"], ["das Bein", "الساق", "Das Bein ist gebrochen.", "Bein"], ["der Fuß", "القدم", "Ich gehe zu Fuß.", "Fuß"], ["das Auge", "العين", "Mit dem Auge sieht man.", "Auge"], ["der Zahn", "السن", "Der Zahn tut weh. Ich gehe zum Zahnarzt.", "Zahn"], ["krank", "مريض", "Ich bin krank und bleibe zu Hause.", "krank"], ["die Tablette", "حبة الدواء", "Er nimmt eine Tablette gegen Schmerzen.", "Tablette"], ["der Schnupfen", "الزكام", "Ich habe Schnupfen und huste.", "Schnupfen"]]
+}, {
+  t: "Der hatte doch keinen Bauch!",
+  ar: "المظهر والشخصية",
+  ic: "🙂",
+  m: "Modul 7 · L19",
+  r: [["الماضي البسيط لـ sein وhaben يُستخدم كثيراً: ich war وdu warst وer war وwir waren. وich hatte وdu hattest وer hatte وwir hatten.", "Früher war er schlank. · Er hatte keinen Bauch. · Wir hatten viel Zeit."], ["للمقارنة بين الماضي والحاضر: früher تعني سابقاً، وheute تعني اليوم.", "Früher hatte er lange Haare. · Heute hat er kurze Haare."], ["للوصف: sieht ... aus تعني يبدو. وfinde ... للرأي.", "Er sieht nett aus. · Ich finde sie sympathisch."]],
+  s: [["Früher war er schlank. Heute hat er einen Bauch.", "سابقاً كان نحيفاً. اليوم عنده كرش."], ["Er hatte doch keinen Bauch!", "لم يكن عنده كرش أبداً!"], ["Sie hat lange, blonde Haare und sieht sehr nett aus.", "عندها شعر أشقر طويل وتبدو لطيفة جداً."], ["Ich finde, er sieht ein bisschen langweilig aus.", "أرى أنه يبدو مملاً قليلاً."], ["Mein Opa war früher sehr sportlich.", "جدي كان رياضياً جداً سابقاً."], ["Wie sieht deine Freundin aus? – Sie ist hübsch und sympathisch.", "كيف تبدو صديقتك؟ – جميلة ولطيفة."]],
+  w: [["schlank", "نحيف", "Er isst gesund und ist schlank.", "schlank"], ["jung", "شاب / صغير بالسن", "Mein kleiner Bruder ist noch jung.", "jung"], ["hübsch", "جميل", "Die Blume ist sehr hübsch.", "hübsch"], ["sympathisch", "محبوب", "Sie ist freundlich und sympathisch.", "sympathisch"], ["nett", "لطيف", "Der Nachbar ist immer nett zu mir.", "nett"], ["langweilig", "ممل", "Der Film ist leider langweilig.", "langweilig"], ["die Haare", "الشعر", "Sie hat lange braune Haare.", "Haare"], ["der Bart", "اللحية", "Mein Vater hat einen Bart.", "Bart"], ["früher", "سابقاً", "Früher hatte er lange Haare.", "Früher"], ["aussehen", "يبدو", "Er sieht müde aus.", "sieht"], ["sportlich", "رياضي", "Er spielt jeden Tag Fußball. Er ist sportlich.", "sportlich"], ["hatte", "كان عنده (ماضٍ)", "Er hatte keinen Bart.", "hatte"]]
+}, {
+  t: "Komm sofort runter!",
+  ar: "الأعمال المنزلية",
+  ic: "🧹",
+  m: "Modul 7 · L20",
+  r: [["الأمر مع du: نحذف du ونحذف نهاية st من الفعل.", "Komm sofort runter! · Räum dein Zimmer auf! · Mach das Fenster zu!"], ["الأمر مع ihr: نستخدم صيغة ihr بدون الضمير، ونضيف bitte للأدب.", "Kommt bitte schnell! · Räumt jetzt auf!"], ["في الأفعال المنفصلة تذهب البادئة لآخر الجملة.", "Räum die Küche auf! · Mach das Licht aus! · Ruf mich an!"]],
+  s: [["Komm sofort runter!", "انزل فوراً!"], ["Räum bitte dein Zimmer auf!", "رتّب غرفتك من فضلك!"], ["Putz das Bad und wasch ab!", "نظّف الحمّام واغسل الصحون!"], ["Ich muss heute die Wäsche waschen.", "يجب أن أغسل الغسيل اليوم."], ["Wer macht das Bett und wer bringt den Müll raus?", "من يرتّب السرير ومن يُخرج القمامة؟"], ["Mach bitte das Fenster zu. Es ist kalt!", "أغلق النافذة من فضلك. الجو بارد!"]],
+  w: [["aufräumen", "يرتّب", "Ich räume mein Zimmer auf.", "räume"], ["putzen", "ينظّف", "Am Samstag putze ich das Bad.", "putze"], ["abwaschen", "يغسل الصحون", "Nach dem Essen wasche ich ab.", "ab"], ["die Wäsche", "الغسيل", "Die Wäsche ist noch nass.", "Wäsche"], ["waschen", "يغسل", "Ich wasche mir die Hände.", "wasche"], ["wischen", "يمسح", "Ich wische den Tisch sauber.", "wische"], ["der Boden", "الأرض", "Der Boden ist sauber.", "Boden"], ["der Müll", "القمامة", "Den Müll bringt man nach draußen.", "Müll"], ["das Geschirr", "الأواني", "Das Geschirr steht in der Spüle.", "Geschirr"], ["der Staubsauger", "المكنسة الكهربائية", "Mit dem Staubsauger reinigt man den Teppich.", "Staubsauger"], ["das Licht", "الضوء", "Mach bitte das Licht aus.", "Licht"], ["das Tagebuch", "اليوميات", "Abends schreibe ich in mein Tagebuch.", "Tagebuch"]]
+}, {
+  t: "Bei Rot musst du stehen ...",
+  ar: "القواعد والقوانين",
+  ic: "🚦",
+  m: "Modul 7 · L21",
+  r: [["dürfen فعل مساعد يعني يُسمح: ich darf وdu darfst وer darf وwir dürfen. وnicht dürfen تعني يُمنع.", "Hier darf man parken. · Hier darf man nicht rauchen."], ["müssen تعني يجب، وnicht müssen تعني ليس مضطراً. وللمنع نستخدم nicht dürfen.", "Bei Rot musst du stehen. · Du musst nicht kommen."], ["كلمة man تعني الشخص بشكل عام. وerlaubt تعني مسموح، وverboten تعني ممنوع.", "Parken ist erlaubt. · Rauchen ist verboten."]],
+  s: [["Bei Rot musst du stehen, bei Grün darfst du gehen.", "عند الأحمر يجب أن تقف، وعند الأخضر يجوز أن تعبر."], ["Hier darf man nicht parken.", "ممنوع الوقوف هنا."], ["Im Krankenhaus darf man nicht rauchen.", "ممنوع التدخين في المستشفى."], ["Im Flugzeug darf man nicht telefonieren.", "لا يجوز استخدام الهاتف في الطائرة."], ["Fahrradfahren ist hier erlaubt.", "ركوب الدراجات مسموح هنا."], ["Ich muss um acht Uhr bei der Arbeit sein.", "يجب أن أكون في العمل الساعة الثامنة."]],
+  w: [["dürfen", "يُسمح", "Hier darf man schwimmen.", "darf"], ["erlaubt", "مسموح", "Parken ist hier erlaubt.", "erlaubt"], ["verboten", "ممنوع", "Rauchen ist hier verboten.", "verboten"], ["die Regel", "القاعدة", "In jedem Spiel gibt es eine Regel.", "Regel"], ["die Polizei", "الشرطة", "Die Polizei hilft bei Problemen.", "Polizei"], ["parken", "يركن السيارة", "Hier kann man nicht parken.", "parken"], ["rauchen", "يدخّن", "Im Zug darf man nicht rauchen.", "rauchen"], ["das Auto", "السيارة", "Das Auto steht vor dem Haus.", "Auto"], ["das Fahrrad", "الدراجة", "Mit dem Fahrrad fahre ich zur Schule.", "Fahrrad"], ["das Schild", "اللافتة", "Das Schild zeigt den Weg.", "Schild"], ["gefährlich", "خطير", "Bei Regen ist die Straße gefährlich.", "gefährlich"], ["der Fußgänger", "المشاة", "Der Fußgänger wartet an der Ampel.", "Fußgänger"]]
+}, {
+  t: "Am besten sind seine Schuhe!",
+  ar: "الملابس",
+  ic: "👕",
+  m: "Modul 8 · L22",
+  r: [["للمقارنة نضيف er للصفة، وللتفضيل الأعلى نستخدم am + الصفة + sten. وgut شاذة: besser وam besten.", "schön → schöner → am schönsten · gut → besser → am besten"], ["passen تعني يناسب (مقاس)، وgefallen تعني يعجب. والشخص يأتي بالحالة الثالثة.", "Die Hose passt mir. · Das Hemd gefällt ihm."], ["للسؤال عن الرأي بالملابس: Wie findest du ...؟ ونجيب: Ich finde ... مع صفة.", "Wie findest du die Schuhe? · Ich finde die Schuhe super."]],
+  s: [["Am besten sind seine Schuhe!", "الأفضل هو حذاؤه!"], ["Wie findest du das Hemd? – Es gefällt mir nicht.", "كيف ترى القميص؟ – لا يعجبني."], ["Die Hose ist zu groß. Haben Sie eine kleinere?", "البنطال كبير جداً. هل عندكم أصغر؟"], ["Ich brauche eine Jacke und einen Mantel für den Winter.", "أحتاج جاكيت ومعطفاً للشتاء."], ["Das Kleid passt mir sehr gut.", "الفستان يناسبني جداً."], ["Welche Farbe hat der Pullover? – Er ist blau.", "ما لون البلوفر؟ – أزرق."]],
+  w: [["die Hose", "البنطال", "Im Winter trage ich eine warme Hose.", "Hose"], ["das Hemd", "القميص", "Der Mann trägt ein weißes Hemd.", "Hemd"], ["das T-Shirt", "التيشيرت", "Im Sommer trage ich oft ein T-Shirt.", "T-Shirt"], ["das Kleid", "الفستان", "Sie trägt ein rotes Kleid.", "Kleid"], ["der Rock", "التنورة", "Der Rock ist kurz.", "Rock"], ["der Mantel", "المعطف", "Im Winter trägt man einen Mantel.", "Mantel"], ["die Jacke", "الجاكيت", "Bei Regen ziehe ich die Jacke an.", "Jacke"], ["die Schuhe", "الحذاء", "Ich kaufe neue Schuhe.", "Schuhe"], ["die Mütze", "القبعة الصوفية", "Die Mütze wärmt den Kopf.", "Mütze"], ["der Pullover", "البلوفر", "Der Pullover ist aus Wolle.", "Pullover"], ["die Socke", "الجورب", "Ich brauche ein Paar Socken.", "Socken"], ["passen", "يناسب", "Die Hose passt mir nicht.", "passt"]]
+}, {
+  t: "Ins Wasser gefallen?",
+  ar: "الطقس",
+  ic: "🌦️",
+  m: "Modul 8 · L23",
+  r: [["للحديث عن الطقس نستخدم es: Es regnet. Es schneit. Es ist warm.", "Es regnet. · Es schneit. · Es ist kalt. · Es sind 25 Grad."], ["للماضي: es hat geregnet وes war kalt.", "Gestern hat es geregnet. · Es war sehr windig."], ["للسؤال عن الطقس: Wie ist das Wetter؟ وللجواب نصف الشمس والغيوم.", "Wie ist das Wetter? · Die Sonne scheint."]],
+  s: [["Wie ist das Wetter heute? – Es regnet.", "كيف الطقس اليوم؟ – تمطر."], ["Im Urlaub war das Wetter leider schlecht.", "في العطلة كان الطقس سيئاً للأسف."], ["Gestern hat es den ganzen Tag geregnet.", "أمس أمطرت طوال اليوم."], ["Im Winter schneit es oft und es ist kalt.", "في الشتاء كثيراً ما تثلج ويكون الجو بارداً."], ["Heute scheint die Sonne. Es sind 25 Grad.", "اليوم الشمس مشرقة. الحرارة 25 درجة."], ["Bei Regen bleibe ich zu Hause und trinke Tee.", "عند المطر أبقى في البيت وأشرب الشاي."]],
+  w: [["das Wetter", "الطقس", "Das Wetter ist heute schön.", "Wetter"], ["die Sonne", "الشمس", "Die Sonne scheint am Himmel.", "Sonne"], ["der Regen", "المطر", "Bei Regen nehme ich einen Schirm.", "Regen"], ["der Wind", "الريح", "Der Wind ist heute stark.", "Wind"], ["die Wolke", "الغيمة", "Am Himmel ist eine graue Wolke.", "Wolke"], ["der Schnee", "الثلج", "Im Winter fällt Schnee.", "Schnee"], ["das Gewitter", "العاصفة الرعدية", "Nach dem Gewitter kommt die Sonne.", "Gewitter"], ["der Sturm", "العاصفة", "Der Sturm macht das Dach kaputt.", "Sturm"], ["das Grad", "الدرجة", "Heute sind es zwanzig Grad.", "Grad"], ["warm", "دافئ", "Im Sommer ist es warm.", "warm"], ["kalt", "بارد", "Im Winter ist es kalt.", "kalt"], ["kühl", "منعش / بارد قليلاً", "Am Abend ist es kühl.", "kühl"]]
+}, {
+  t: "Ich würde am liebsten jeden Tag feiern.",
+  ar: "الأعياد والاحتفالات",
+  ic: "🎉",
+  m: "Modul 8 · L24",
+  r: [["الأرقام الترتيبية مع التاريخ: am ersten وam zweiten وam dritten وam vierten ... وبعد العشرين نضيف sten.", "Heute ist der vierte Mai. · Am zwanzigsten Juli feiern wir."], ["للتهنئة: Herzlichen Glückwunsch! وللتفضيل: würde am liebsten تعني أحب لو.", "Herzlichen Glückwunsch zum Geburtstag! · Ich würde am liebsten jeden Tag feiern."], ["للدعوة: Ich lade dich zu meiner Party ein. وللرد نقول: Ich komme gern أو Leider kann ich nicht.", "Ich lade dich zur Party ein. · Ich komme gern!"]],
+  s: [["Herzlichen Glückwunsch zum Geburtstag!", "عيد ميلاد سعيد وأطيب التهاني!"], ["Ich lade dich zu meiner Party ein.", "أدعوك إلى حفلتي."], ["Die Party ist am vierten Mai um acht Uhr.", "الحفلة يوم الرابع من مايو الساعة الثامنة."], ["Das müssen wir unbedingt feiern!", "يجب أن نحتفل بهذا بالتأكيد!"], ["Ich würde am liebsten jeden Tag feiern.", "أحب لو أحتفل كل يوم."], ["Danke für das Geschenk. Das ist eine tolle Überraschung!", "شكراً على الهدية. هذه مفاجأة رائعة!"]],
+  w: [["das Geschenk", "الهدية", "Zum Geburtstag bekomme ich ein Geschenk.", "Geschenk"], ["der Glückwunsch", "التهنئة", "Herzlichen Glückwunsch zum Geburtstag!", "Glückwunsch"], ["die Überraschung", "المفاجأة", "Die Party ist eine Überraschung für ihn.", "Überraschung"], ["die Einladung", "الدعوة", "Ich schreibe eine Einladung für die Party.", "Einladung"], ["die Party", "الحفلة", "Auf der Party tanzen alle.", "Party"], ["das Datum", "التاريخ", "Das Datum heute ist der vierte Mai.", "Datum"], ["der Gast", "الضيف", "Jeder Gast bekommt ein Stück Torte.", "Gast"], ["gratulieren", "يهنّئ", "Wir gratulieren dir zum Geburtstag.", "gratulieren"], ["der Luftballon", "البالون", "Das Kind hält einen bunten Luftballon.", "Luftballon"], ["die Kerze", "الشمعة", "Auf der Torte brennt eine Kerze.", "Kerze"], ["die Musik", "الموسيقى", "Auf der Party gibt es laute Musik.", "Musik"], ["die Torte", "الكعكة الكبيرة", "Die Torte hat viel Sahne.", "Torte"]]
+}];
+if (!S.v2) {
+  S.known = {};
+  S.best = {};
+  S.v2 = 1;
+  save();
+}
+var ICO = {
+  a: '<svg class="icn" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#5aa9ee"/><text x="24" y="32" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="sans-serif">Aa</text></svg>',
+  s: '<svg class="icn" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#7a8cf0"/><path d="M12 29v-5a12 12 0 0 1 24 0v5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><rect x="9" y="27" width="8" height="12" rx="3.5" fill="#fff"/><rect x="31" y="27" width="8" height="12" rx="3.5" fill="#fff"/></svg>',
+  p: '<svg class="icn" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#f0a24a"/><rect x="11" y="11" width="26" height="19" rx="3" fill="#fff"/><path d="M16 17h16M16 22h10" stroke="#f0a24a" stroke-width="2.5" stroke-linecap="round"/><circle cx="31" cy="34" r="5" fill="#fff"/><path d="M28 38l-2 5 5-2 5 2-2-5" fill="#fff"/></svg>',
+  e: '<svg class="icn" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#3fbf9d"/><rect x="10" y="14" width="28" height="20" rx="3.5" fill="none" stroke="#fff" stroke-width="3"/><path d="M11 17l13 10 13-10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg>'
+};
+var MASCOT = CLOUD();
+function bdi(s) {
+  return s.replace(/[A-Za-z\u00c4\u00d6\u00dc\u00e4\u00f6\u00fc\u00df][A-Za-z\u00c4\u00d6\u00dc\u00e4\u00f6\u00fc\u00df0-9\/+\-.,\u2019'?!=:()\u2192 ]*/g, function (m) {
+    var t = m.replace(/[\s,.:]+$/, "");
+    return '<bdi dir="ltr">' + t + "</bdi>" + m.slice(t.length);
+  });
+}
+function ruleHtml(r) {
+  var items = r[0].replace(/\.{3}/g, "\u2026").split(/\.\s+/).map(function (x) {
+    return x.replace(/\.$/, "").trim();
+  }).filter(Boolean);
+  return '<div class="rule" style="margin-bottom:10px"><ul class="bul">' + items.map(function (x) {
+    return "<li dir=\"rtl\">".concat(bdi(x), "</li>");
+  }).join("") + '</ul>' + r[1].split(" \xB7 ").map(function (x) {
+    return "<div class=\"exl\">".concat(x, "</div>");
+  }).join("") + "</div>";
+}
+function greetText() {
+  var h = new Date().getHours();
+  return h < 11 ? "Guten Morgen" : h < 18 ? "Guten Tag" : "Guten Abend";
+}
+function home() {
+  if (!S.name) {
+    app.innerHTML = "<div class=\"welcome\">".concat(MASCOT, "<h2>Willkommen!</h2><p class=\"ar\" dir=\"rtl\">\u0623\u0647\u0644\u0627\u064B \u0628\u0643 \u0641\u064A Himmel. \u0645\u0627 \u0627\u0633\u0645\u0643\u061F</p><div class=\"nm\"><input id=\"nm\" maxlength=\"30\" placeholder=\"Wie hei\xDFt du?\" aria-label=\"Name\" onkeydown=\"if(event.key==='Enter')setName()\"><button class=\"go\" style=\"margin:0\" onclick=\"setName()\">Los!</button></div></div>");
+    window.scrollTo(0, 0);
+    return;
+  }
+  var k = 0,
+    n = 0;
+  T.forEach(function (t, i) {
+    k += cnt(i);
+    n += t.w.length;
+  });
+  var h = "<p class=\"hi\">".concat(greetText(), ", ").concat(esc(S.name), "!</p><button class=\"lk\" onclick=\"S.name='';save();home()\">Name \xE4ndern</button><button class=\"tile wide\" onclick=\"abc('l')\">").concat(ICO.a, "<span><b>Alphabet und Aussprache</b><br><span class=\"ar\" dir=\"rtl\">\u0627\u0644\u062D\u0631\u0648\u0641 \u0648\u0627\u0644\u0646\u0637\u0642</span></span></button>");
+  var cur = "";
+  T.forEach(function (t, i) {
+    var pr = t.m.split(" \xB7 ");
+    if (pr[0] !== cur) {
+      if (cur) h += "</div>";
+      cur = pr[0];
+      h += "<div class=\"sec\"><b>".concat(cur, "</b></div><div class=\"grid\">");
+    }
+    var c = cnt(i),
+      m = t.w.length || 1;
+    h += "<button class=\"tile".concat(t.soon ? " soon" : "", "\" ").concat(t.soon ? "disabled" : "onclick=\"topic(".concat(i, ",'w')\""), "><span class=\"ic\">").concat(t.ic, "</span><small>").concat(pr[1], "</small><b>").concat(t.t, "</b><span class=\"ar\" dir=\"rtl\">").concat(t.ar, "</span><span class=\"bar\"><i style=\"width:").concat(c / m * 100, "%\"></i></span><small>").concat(t.soon ? "\u0642\u0631\u064A\u0628\u0627\u064B" : c + " / " + m, "</small></button>");
+  });
+  h += "</div><div class=\"sec\"><b>Mehr \xFCben</b></div>" + "<button class=\"tile wide\" onclick=\"shd('m')\">".concat(ICO.s, "<span><b>Shadowing</b><br><span class=\"ar\" dir=\"rtl\">\u0627\u0644\u062A\u0642\u0644\u064A\u062F \u0627\u0644\u0635\u0648\u062A\u064A</span></span></button>") + "<button class=\"tile wide\" onclick=\"prf('l')\">".concat(ICO.p, "<span><b>Pr\xFCfungs-Simulation A1</b><br><span class=\"ar\" dir=\"rtl\">\u0645\u062D\u0627\u0643\u0627\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 (\u063A\u064A\u0631 \u0631\u0633\u0645\u064A)</span></span></button>") + "<button class=\"tile wide\" onclick=\"mail('a')\">".concat(ICO.e, "<span><b>Schreiben: E-Mail</b><br><span class=\"ar\" dir=\"rtl\">\u0643\u062A\u0627\u0628\u0629 \u0627\u0644\u0625\u064A\u0645\u064A\u0644</span></span></button>") + "<p class=\"total\">".concat(k, " von ").concat(n, " W\xF6rtern gelernt</p>");
+  app.innerHTML = h;
+  window.scrollTo(0, 0);
+}
+function mot(s, l) {
+  var r = s / l,
+    n = esc(S.name || "");
+  var a = r >= .9 ? ["Wunderbar, " + n + "! Der Himmel ist klar.", "\u0631\u0627\u0626\u0639 \u064A\u0627 " + n + "! \u0633\u0645\u0627\u0624\u0643 \u0635\u0627\u0641\u064A\u0629 \u062A\u0645\u0627\u0645\u0627\u064B."] : r >= .6 ? ["Gut gemacht, " + n + "! Noch eine Runde?", "\u0623\u062D\u0633\u0646\u062A \u064A\u0627 " + n + "! \u062C\u0648\u0644\u0629 \u0623\u062E\u0631\u0649\u061F"] : ["Kein Problem, " + n + ". \xDCbung macht den Meister!", "\u0644\u0627 \u0645\u0634\u0643\u0644\u0629 \u064A\u0627 " + n + "\u060C \u0627\u0644\u062A\u0645\u0631\u064A\u0646 \u064A\u0635\u0646\u0639 \u0627\u0644\u0625\u062A\u0642\u0627\u0646!"];
+  return "<p class=\"mot\">".concat(a[0], "</p><p class=\"mot\" dir=\"rtl\">").concat(bdi(a[1]), "</p>");
+}
+function resCard(s, l, again) {
+  return "<div class=\"res\"><div class=\"big\">".concat(s == l ? "\u2600\uFE0F" : "\u2601\uFE0F".repeat(Math.min(s, 10)), "</div><p>").concat(s, " / ").concat(l, " richtig</p>").concat(mot(s, l), "<button class=\"go\" onclick=\"").concat(again, "\">Nochmal</button></div>");
+}
+function nextQ() {
+  Z.n++;
+  if (Z.n < Z.q.length) return qshow();
+  var l = Z.q.length;
+  if (S.best[Z.i] == null || Z.s > S.best[Z.i]) {
+    S.best[Z.i] = Z.s;
+    save();
+  }
+  $("#qz").innerHTML = resCard(Z.s, l, "quiz(" + Z.i + ")");
+}
+var G;
+function gq(sel, qs, again) {
+  G = {
+    sel: sel,
+    qs: sh(qs),
+    n: 0,
+    s: 0
+  };
+  gs();
+}
+function gs() {
+  var q = G.qs[G.n],
+    o = sh(q.o);
+  G.cur = o;
+  if (q.say) speak(q.say);
+  $(G.sel).innerHTML = "<div class=\"qh\">Frage ".concat(G.n + 1, " / ").concat(G.qs.length, "</div><span class=\"bar\"><i style=\"width:").concat(G.n / G.qs.length * 100, "%\"></i></span><div class=\"qp\" dir=\"auto\" style=\"margin-top:12px\">").concat(q.p, "</div>") + (q.say ? "<button class=\"ib\" aria-label=\"Aussprache\" onclick=\"speak(G.qs[G.n].say)\" style=\"margin-bottom:10px\">\uD83D\uDD0A</button>" : "") + o.map(function (x, k) {
+    return "<button class=\"opt\" dir=\"auto\" onclick=\"gp(this,".concat(k, ")\">").concat(x, "</button>");
+  }).join("") + '<div id="gx"></div>';
+}
+function gp(b, k) {
+  var q = G.qs[G.n],
+    ok = G.cur[k] === q.a;
+  if (ok) G.s++;
+  document.querySelectorAll(G.sel + " .opt").forEach(function (x, m) {
+    x.disabled = true;
+    if (G.cur[m] === q.a) x.classList.add("ok");
+  });
+  if (!ok) b.classList.add("bad");
+  $("#gx").innerHTML = (q.m ? "<p class=\"hint\" dir=\"auto\">".concat(q.m, "</p>") : "") + "<button class=\"go\" onclick=\"gn()\">".concat(G.n + 1 < G.qs.length ? "Weiter" : "Ergebnis", "</button>");
+}
+function gn() {
+  G.n++;
+  if (G.n < G.qs.length) return gs();
+  $(G.sel).innerHTML = resCard(G.s, G.qs.length, "gagain()");
+}
+function gagain() {
+  gq(G.sel, G.qs);
+}
+var PP = P.concat([["Wahl", "\u0627\u062E\u062A\u064A\u0627\u0631", "Wall", "\u0633\u0648\u0631"], ["Miete", "\u0625\u064A\u062C\u0627\u0631", "Mitte", "\u0648\u0633\u0637"], ["Ofen", "\u0641\u0631\u0646", "offen", "\u0645\u0641\u062A\u0648\u062D"], ["Zahl", "\u0631\u0642\u0645", "Saal", "\u0642\u0627\u0639\u0629"], ["Bett", "\u0633\u0631\u064A\u0631", "Bad", "\u062D\u0645\u0627\u0645"]]);
+function ayq() {
+  gq("#yq", PP.map(function (p) {
+    var w = Math.random() < .5 ? p[0] : p[2];
+    return {
+      p: "Welches Wort h\xF6rst du?",
+      say: w,
+      o: [p[0], p[2]],
+      a: w,
+      m: p[0] + " = " + p[1] + "<br>" + p[2] + " = " + p[3]
+    };
+  }));
+}
+var MQ2 = MQ.concat([["Welcher Anfang passt zu einer E-Mail an deinen Lehrer, Herrn Braun?", ["Sehr geehrter Herr Braun,", "Hallo Braun,", "Liebe Herr Braun,"]], ["Du schreibst an eine Freundin. Welcher Schluss passt?", ["Liebe Gr\xFC\xDFe", "Mit freundlichen Gr\xFC\xDFen", "Sehr geehrte Damen und Herren"]], ["Ich _____ am Samstag Geburtstag.", ["habe", "hast", "hat"]], ["Was passt in den Betreff einer Einladung?", ["Einladung zur Party", "Auf Wiedersehen", "Liebe Anna"]]]);
+function mqs() {
+  gq("#mq", MQ2.map(function (q) {
+    return {
+      p: q[0],
+      o: q[1],
+      a: q[1][0]
+    };
+  }));
+}
+function examQs() {
+  var q = [];
+  LS.forEach(function (t) {
+    return t[2].forEach(function (s) {
+      return q.push({
+        p: t[1] + "<br><b>" + s[0] + "</b>",
+        o: ["Richtig", "Falsch"],
+        a: s[1] ? "Richtig" : "Falsch"
+      });
+    });
+  });
+  HO.forEach(function (h) {
+    return q.push({
+      p: h[1],
+      say: h[0],
+      o: h[2],
+      a: h[2][h[3]]
+    });
+  });
+  return q;
+}
+var _prfA = prf;
+window.prf = function prfA(tab) {
+  _prfA(tab === "t" ? "l" : tab);
+  var tb = document.querySelector(".tabs");
+  tb.insertAdjacentHTML("beforeend", "<button class=\"".concat(tab === "t" ? "on" : "", "\" onclick=\"prf('t')\">Test</button>"));
+  if (tab === "t") {
+    tb.querySelectorAll("button").forEach(function (b) {
+      return b.classList.remove("on");
+    });
+    tb.lastChild.classList.add("on");
+    var n = tb.nextSibling;
+    while (n) {
+      var x = n.nextSibling;
+      n.remove();
+      n = x;
+    }
+    tb.insertAdjacentHTML("afterend", '<div id="gq"></div>');
+    gq("#gq", examQs());
+  }
+};
+var SHL = [["Hallo, ich heiße Lina und ich komme aus dem Irak.", "مرحباً، اسمي لينا وأنا من العراق."], ["Ich bin achtundzwanzig Jahre alt und arbeite im Labor.", "عمري ثمانية وعشرون عاماً وأعمل في المختبر."], ["Das ist meine Familie: mein Vater, meine Mutter und mein Bruder.", "هذه عائلتي: أبي وأمي وأخي."], ["Wie viel kostet der Tisch? – Er kostet neunzig Euro.", "كم سعر الطاولة؟ – سعرها تسعون يورو."], ["Ich brauche einen Stift und ein Heft für den Deutschkurs.", "أحتاج قلماً ودفتراً لدورة الألمانية."], ["Am Samstag gehe ich mit meiner Freundin ins Kino.", "يوم السبت أذهب مع صديقتي إلى السينما."], ["Ich möchte einen Tee und ein Brot mit Käse, bitte.", "أريد شاياً وخبزاً مع جبن، من فضلك."], ["Hast du heute Abend Zeit? Gehen wir zusammen essen?", "هل عندك وقت هذا المساء؟ هل نذهب لنأكل معاً؟"], ["Der Zug nach Berlin fährt um zehn Uhr ab.", "القطار إلى برلين يغادر الساعة العاشرة."], ["Entschuldigung, wo ist der Bahnhof? – Geradeaus und dann links.", "عفواً، أين محطة القطار؟ – مباشرة ثم يساراً."], ["Ich stehe um sechs Uhr auf und frühstücke um sieben Uhr.", "أستيقظ في السادسة وأتناول الفطور في السابعة."], ["Gestern habe ich Deutsch gelernt und Tee getrunken.", "أمس تعلّمت الألمانية وشربت الشاي."], ["Meine Wohnung hat zwei Zimmer, eine Küche und einen Balkon.", "شقتي فيها غرفتان ومطبخ وشرفة."], ["Im Sommer ist es heiß, aber im Winter ist es kalt.", "في الصيف يكون الجو حاراً، لكن في الشتاء يكون بارداً."], ["Ich spreche Arabisch, Englisch und ein bisschen Deutsch.", "أتكلم العربية والإنجليزية وقليلاً من الألمانية."], ["Können Sie mir bitte helfen? Ich verstehe das nicht.", "هل يمكنك مساعدتي من فضلك؟ لا أفهم هذا."]];
+var SI = 0;
+function shm(d) {
+  var n = SHL.length;
+  if (d > 0 && SI === n - 1) {
+    SI = 0;
+    return shd("t");
+  }
+  SI = (SI + d + n) % n;
+  shd("u");
+}
+function shq() {
+  gq("#shq", sh(SHL).slice(0, 10).map(function (s) {
+    var o = sh(SHL.filter(function (x) {
+      return x !== s;
+    })).slice(0, 2).map(function (x) {
+      return x[1];
+    });
+    return {
+      p: s[0],
+      say: s[0],
+      o: [s[1]].concat(o),
+      a: s[1]
+    };
+  }));
+}
+function shd(tab) {
+  var h = "<button class=\"back\" onclick=\"home()\">Zur\xFCck</button><h2>Shadowing</h2><div class=\"ar\" dir=\"rtl\">\u0627\u0644\u062A\u0642\u0644\u064A\u062F \u0627\u0644\u0635\u0648\u062A\u064A</div><div class=\"tabs\">" + [["m", "Methode"], ["u", "\xDCben"], ["t", "Test"]].map(function (_ref1) {
+    var _ref10 = _slicedToArray(_ref1, 2),
+      k = _ref10[0],
+      l = _ref10[1];
+    return "<button class=\"".concat(k == tab ? "on" : "", "\" onclick=\"shd('").concat(k, "')\">").concat(l, "</button>");
+  }).join("") + "</div>";
+  if (tab == "m") {
+    var _L = ["\u0627\u0633\u0645\u0639 \u0627\u0644\u062C\u0645\u0644\u0629 \u0643\u0627\u0645\u0644\u0629 \u0645\u0631\u062A\u064A\u0646 \u0623\u0648 \u062B\u0644\u0627\u062B\u0627\u064B \u062F\u0648\u0646 \u0623\u0646 \u062A\u062A\u0643\u0644\u0645\u060C \u0648\u0631\u0643\u0651\u0632 \u0639\u0644\u0649 \u0627\u0644\u0646\u063A\u0645\u0629 \u0648\u0627\u0644\u0625\u064A\u0642\u0627\u0639.", "\u0627\u0642\u0631\u0623 \u0627\u0644\u062C\u0645\u0644\u0629 \u0627\u0644\u0623\u0644\u0645\u0627\u0646\u064A\u0629 \u0623\u062B\u0646\u0627\u0621 \u0627\u0644\u0627\u0633\u062A\u0645\u0627\u0639\u060C \u0648\u0627\u0646\u062A\u0628\u0647 \u0644\u0644\u0623\u0635\u0648\u0627\u062A \u0627\u0644\u0635\u0639\u0628\u0629.", "\u0623\u0639\u062F \u0627\u0644\u062C\u0645\u0644\u0629 \u0628\u0635\u0648\u062A \u0639\u0627\u0644\u064D \u0628\u0639\u062F \u0627\u0646\u062A\u0647\u0627\u0626\u0647\u0627 \u0645\u0628\u0627\u0634\u0631\u0629\u060C \u0648\u0642\u0644\u0651\u062F \u0627\u0644\u0646\u0628\u0631\u0629 \u0648\u0627\u0644\u0633\u0631\u0639\u0629.", "\u0627\u0628\u062F\u0623 \u0628\u0627\u0644\u0633\u0631\u0639\u0629 \u0627\u0644\u0628\u0637\u064A\u0626\u0629\u060C \u062B\u0645 \u0627\u0646\u062A\u0642\u0644 \u0625\u0644\u0649 \u0627\u0644\u0633\u0631\u0639\u0629 \u0627\u0644\u0639\u0627\u062F\u064A\u0629.", "\u0643\u0631\u0651\u0631 \u0643\u0644 \u062C\u0645\u0644\u0629 \u0639\u062F\u0629 \u0645\u0631\u0627\u062A \u0642\u0628\u0644 \u0627\u0644\u0627\u0646\u062A\u0642\u0627\u0644 \u0625\u0644\u0649 \u0627\u0644\u062A\u0627\u0644\u064A\u0629.", "\u0665 \u0625\u0644\u0649 \u0661\u0660 \u062F\u0642\u0627\u0626\u0642 \u064A\u0648\u0645\u064A\u0627\u064B \u0623\u0641\u0636\u0644 \u0645\u0646 \u0633\u0627\u0639\u0629 \u0648\u0627\u062D\u062F\u0629 \u0645\u0631\u0629 \u0628\u0627\u0644\u0623\u0633\u0628\u0648\u0639.", "\u0627\u0644\u0635\u0648\u062A \u062F\u0627\u062E\u0644 \u0627\u0644\u062A\u0637\u0628\u064A\u0642 \u0627\u0635\u0637\u0646\u0627\u0639\u064A\u060C \u0641\u0627\u0633\u062A\u0645\u0639 \u0623\u064A\u0636\u0627\u064B \u0644\u0645\u062A\u062D\u062F\u062B\u064A\u0646 \u062D\u0642\u064A\u0642\u064A\u064A\u0646."];
+    h += "<div class=\"rule\"><ul class=\"bul\">" + _L.map(function (x) {
+      return "<li dir=\"rtl\">".concat(x, "</li>");
+    }).join("") + "</ul></div><button class=\"go\" onclick=\"shd('u')\">\xDCben</button>";
+  } else if (tab == "u") {
+    var s = SHL[SI];
+    h += "<div class=\"ld\"><div class=\"qh\">".concat(SI + 1, " / ").concat(SHL.length, "</div><span class=\"bar\"><i style=\"width:").concat((SI + 1) / SHL.length * 100, "%\"></i></span><div class=\"qp\" dir=\"ltr\" style=\"margin-top:12px\">").concat(s[0], "</div><div class=\"ar\" dir=\"rtl\">").concat(s[1], "</div><div class=\"ws\"><button class=\"wb sp ").concat(SR === .6 ? "okb" : "", "\" onclick=\"shsp(.6,this)\">\uD83D\uDC22 Langsam</button><button class=\"wb sp ").concat(SR === .85 ? "okb" : "", "\" onclick=\"shsp(.85,this)\">Normal</button></div><p><button class=\"go\" onclick=\"speakR(SHL[SI][0],SR)\">\uD83D\uDD0A Anh\xF6ren</button></p></div><div class=\"ws\"><button class=\"wb\" onclick=\"shm(-1)\">Zur\xFCck</button><button class=\"wb\" onclick=\"shm(1)\">Weiter</button></div>");
+  } else {
+    h += '<div id="shq"></div>';
+  }
+  app.innerHTML = h;
+  window.scrollTo(0, 0);
+  if (tab == "t") shq();
+}
+if (!S.v3) {
+  S.best = {};
+  S.v3 = 1;
+  save();
+}
+function CLOUD(w) {
+  return '<svg class="mascot" viewBox="0 0 220 150" width="' + (w || 230) + '" aria-hidden="true"><g class="sun"><circle cx="172" cy="36" r="19" fill="#ffd36b"/><g class="ray" stroke="#ffd36b" stroke-width="4" stroke-linecap="round"><path d="M172 6v8M172 58v8M142 36h8M194 36h8M151 15l6 6M193 57l-6-6M193 15l-6 6M151 57l6-6"/></g></g><path d="M50 128a30 30 0 0 1 5-59 40 40 0 0 1 74-8 33 33 0 0 1 16 67z" fill="#fff" stroke="#9cc9f2" stroke-width="3"/><ellipse class="eye" cx="86" cy="98" rx="5.5" ry="7.5" fill="#12355b"/><ellipse class="eye" cx="116" cy="98" rx="5.5" ry="7.5" fill="#12355b"/><path d="M88 109q14 17 28 0z" fill="#e0536e" stroke="#12355b" stroke-width="3" stroke-linejoin="round"/><circle cx="74" cy="110" r="7" fill="#ffb3b3" opacity=".65"/><circle cx="130" cy="110" r="7" fill="#ffb3b3" opacity=".65"/><path class="spk" d="M28 44l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#ffd36b"/><path class="spk" style="animation-delay:.7s" d="M198 96l2.5 5.5 5.5 2.5-5.5 2.5-2.5 5.5-2.5-5.5-5.5-2.5 5.5-2.5z" fill="#9cc9f2"/></svg>';
+}
+function ring(p) {
+  var c = 2 * Math.PI * 42;
+  return '<svg class="ring" viewBox="0 0 100 100" aria-label="' + p + '%"><circle cx="50" cy="50" r="42" fill="none" class="rb" stroke-width="9"/><circle class="rg" cx="50" cy="50" r="42" fill="none" stroke-width="9" stroke-linecap="round" stroke-dasharray="' + c + '" stroke-dashoffset="' + c * (1 - p / 100) + '" transform="rotate(-90 50 50)" style="--c:' + c + '"/><text x="50" y="58" text-anchor="middle" font-size="24" font-weight="800" fill="currentColor">' + p + '%</text></svg>';
+}
+function noteOf(p) {
+  return p >= 90 ? ["Sehr gut", "ممتاز"] : p >= 75 ? ["Gut", "جيد جداً"] : p >= 60 ? ["Befriedigend", "جيد"] : ["Noch üben", "يحتاج مزيداً من التدريب"];
+}
+function resCard(s, l, again) {
+  var p = Math.round(s / l * 100),
+    nt = noteOf(p);
+  return '<div class="res">' + CLOUD(150) + ring(p) + '<p class="sc">' + s + ' / ' + l + ' richtig</p><p class="mot">Note: ' + nt[0] + '</p><p class="mot" dir="rtl">التقدير: ' + nt[1] + '</p>' + mot(s, l) + '<button class="go" onclick="' + again + '">Nochmal</button></div>';
+}
+var VO = [];
+function loadV() {
+  try {
+    VO = speechSynthesis.getVoices().filter(function (v) {
+      return /^de/i.test(v.lang);
+    });
+  } catch (e) {}
+}
+try {
+  loadV();
+  speechSynthesis.onvoiceschanged = loadV;
+} catch (e) {}
+function say1(t, who, cb) {
+  try {
+    var u = new SpeechSynthesisUtterance(t);
+    u.lang = "de-DE";
+    u.rate = .85;
+    if (VO.length) {
+      u.voice = VO[who === "B" && VO.length > 1 ? 1 : 0];
+    }
+    u.pitch = who === "B" ? .75 : 1.2;
+    u.onend = cb;
+    u.onerror = cb;
+    speechSynthesis.speak(u);
+  } catch (e) {
+    if (cb) cb();
+  }
+}
+function speakDialog(lines) {
+  var k = ++spT,
+    i = 0;
+  try {
+    speechSynthesis.cancel();
+  } catch (e) {}
+  (function nx() {
+    if (k !== spT || i >= lines.length) return;
+    say1(lines[i][1], lines[i][0], function () {
+      i++;
+      setTimeout(nx, 300);
+    });
+  })();
+}
+function hplay(i, b) {
+  HP[i] = (HP[i] || 0) + 1;
+  speakDialog(HO[i][4]);
+  b.textContent = "\uD83D\uDD0A " + (2 - HP[i]) + "\xD7 \xFCbrig";
+  if (HP[i] >= 2) b.disabled = true;
+}
+function hpick(i, k, b) {
+  var q = HO[i],
+    p = b.parentNode;
+  p.querySelectorAll(".opt").forEach(function (x, m) {
+    x.disabled = true;
+    if (m === q[3]) x.classList.add("ok");
+  });
+  if (k !== q[3]) b.classList.add("bad");
+  p.querySelector(".tr").innerHTML = q[4].map(function (l) {
+    return "<b>" + l[0] + ":</b> " + l[1];
+  }).join("<br>");
+}
+function gsay() {
+  var q = G.qs[G.n];
+  if (q.dlg) speakDialog(q.dlg);else speak(q.say);
+}
+function gs() {
+  var q = G.qs[G.n],
+    o = sh(q.o);
+  G.cur = o;
+  if (q.dlg) speakDialog(q.dlg);else if (q.say) speak(q.say);
+  $(G.sel).innerHTML = '<div class="qh">Frage ' + (G.n + 1) + ' / ' + G.qs.length + '</div><span class="bar"><i style="width:' + G.n / G.qs.length * 100 + '%"></i></span><div class="qp" dir="auto" style="margin-top:12px">' + q.p + '</div>' + (q.dlg || q.say ? "<button class=\"ib\" aria-label=\"Aussprache\" onclick=\"gsay()\" style=\"margin-bottom:10px\">\uD83D\uDD0A</button>" : "") + o.map(function (x, k) {
+    return '<button class="opt" dir="auto" onclick="gp(this,' + k + ')">' + x + '</button>';
+  }).join("") + '<div id="gx"></div>';
+}
+function examQs() {
+  var q = [];
+  sh(LS.reduce(function (a, t) {
+    t[2].forEach(function (s) {
+      a.push({
+        p: t[1] + "<br><b>" + s[0] + "</b>",
+        o: ["Richtig", "Falsch"],
+        a: s[1] ? "Richtig" : "Falsch"
+      });
+    });
+    return a;
+  }, [])).slice(0, 5).forEach(function (x) {
+    q.push(x);
+  });
+  HO.forEach(function (h) {
+    q.push({
+      p: h[1],
+      dlg: h[4],
+      o: h[2],
+      a: h[2][h[3]]
+    });
+  });
+  return q;
+}
+function dropRec() {
+  var pl = document.getElementById("pl");
+  if (pl && pl.parentNode) pl.parentNode.parentNode.removeChild(pl.parentNode);
+}
+var _abcB = abc;
+window.abc = function abcB(t, s) {
+  _abcB(t, s);
+  dropRec();
+};
+var _prfC = prf;
+window.prf = function prfC(tab) {
+  _prfC(tab);
+  dropRec();
+  var h2 = document.querySelector("h2");
+  if (h2) h2.textContent = "Pr\xFCfungs-Simulation A1";
+  var ar = document.querySelector(".ar");
+  if (ar) {
+    ar.textContent = "\u0645\u062D\u0627\u0643\u0627\u0629 \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 (\u062A\u062F\u0631\u064A\u0628 \u063A\u064A\u0631 \u0631\u0633\u0645\u064A)";
+    ar.insertAdjacentHTML("afterend", "<div class=\"sim\">SIMULATION \xB7 \u0645\u062D\u0627\u0643\u0627\u0629</div>");
+  }
+};
+var RULES2 = [[["الأفعال المنتظمة تأخذ نهاية تختلف حسب الضمير.", "ich komme · du kommst · Sie kommen · ich heiße · du heißt · Sie heißen"], ["فعل الكينونة غير منتظم، فاحفظ تصريفه كاملاً.", "ich bin · du bist · er/sie ist · Sie sind · Das ist Paco."], ["للأصدقاء والصغار نستخدم ضمير المخاطب غير الرسمي. وللكبار والمواقف الرسمية نستخدم ضمير المخاطب الرسمي.", "du: Wie geht’s? · Sie: Wie geht es Ihnen?"], ["أسئلة الاستفهام تبدأ بكلمة استفهام ثم الفعل في المكان الثاني.", "Wer ist das? · Wie heißen Sie? · Woher kommst du?"], ["للدول: مع أغلب الدول نقول من دون أداة، ومع بعضها نضيف الأداة.", "aus Mexiko · aus der Schweiz · aus der Türkei · aus dem Irak"]], [["أفعال العمل والسكن منتظمة، وفعل الامتلاك غير منتظم.", "ich arbeite · du arbeitest · Sie arbeiten · ich habe · du hast · Sie haben"], ["للمهنة نقول أنا ثم المهنة بدون أداة، أو أعمل بصفة كذا. وللمؤنث نضيف نهاية خاصة غالباً.", "Er ist Lehrer. · Sie ist Lehrerin. · Ich arbeite als Ärztin."], ["الأرقام حتى العشرين كلمات مستقلة. بعد العشرين نقول الآحاد أولاً ثم العشرات.", "null · eins · zwei · zehn · zwanzig · 21 = einundzwanzig · 62 = zweiundsechzig · 100 = hundert"], ["للعمر نقول: عمري كذا سنة.", "Wie alt bist du? · Ich bin 28 Jahre alt."]], [["أدوات الملكية: الأولى للمذكر والمحايد، والثانية للمؤنث والجمع.", "mein Vater · meine Mutter · meine Eltern · dein Bruder · deine Schwester"], ["السؤال بنعم أو لا يبدأ بالفعل، أما الجملة الخبرية فالفعل فيها ثانياً.", "Ist das deine Frau? · Das ist meine Mutter."], ["للنفي العادي نقول لا، وللرد بالإيجاب على سؤال منفي نقول بلى.", "Ist das deine Frau? – Nein. · Ist das nicht deine Mutter? – Doch."], ["مع ضمائر الجمع تنتهي الأفعال غالباً بنفس النهاية. وتصريف الكينونة والامتلاك يجب حفظه.", "wir sind · wir haben · sie wohnen · ihr seid · ihr habt · ihr wohnt"], ["بعض الأفعال يتغير فيها حرف العلة مع ضمير المخاطب والغائب.", "ich spreche · du sprichst · er spricht"]], [["لكل اسم جنس وأداة، فاحفظ الاسم دائماً مع أداته.", "der Tisch · das Bett · die Lampe"], ["بدل تكرار الاسم نستخدم ضميراً يناسب جنسه.", "der Tisch → Er kostet 90 €. · das Bett → Es ist groß. · die Lampe → Sie ist schön."], ["للسؤال عن السعر نستخدم فعل التكلفة.", "Wie viel kostet die Lampe? · Sie kostet 119 Euro."], ["للرأي نستخدم فعل الإيجاد، وللموافقة والاعتراض عبارات ثابتة.", "Ich finde die Lampe schön. · Das finde ich auch. · Das finde ich nicht. · Der Tisch ist zu groß."], ["الأرقام الكبيرة: مئة وألف ومليون. والسعر يُقرأ باليورو ثم السنت.", "100 = hundert · 1000 = tausend · 351 = dreihunderteinundfünfzig · 9,99 € = neun Euro neunundneunzig"]], [["الأداة غير المعرّفة للمذكر والمحايد تختلف عن المؤنث، وللنفي نفس التقسيم.", "ein Schlüssel · eine Brille · kein Buch · keine Uhr"], ["للسؤال عن الشيء وللجواب عنه.", "Was ist das? · Das ist eine Uhr."], ["للسؤال عن الكلمة وعن الإملاء.", "Wie heißt das auf Deutsch? · Wie schreibt man „Schlüssel“?"], ["للوصف نستخدم ضميراً مع اللون أو المادة.", "Die Brille ist rot. · Der Schlüssel ist aus Metall. · Das Fenster ist aus Glas."], ["لطلب التكرار وللشكر والرد عليه.", "Wie bitte? · Noch einmal, bitte. · Danke! · Bitte schön. · Kein Problem."]], [["للجمع أشكال متعددة، فاحفظ الجمع مع كل اسم.", "das Handy → die Handys · der Stift → die Stifte · die Maus → die Mäuse · der Drucker → die Drucker"], ["أداة الجمع واحدة دائماً.", "die Handys · die Stifte · die Bilder"], ["بعد أفعال الامتلاك والحاجة والبحث يتغير المذكر فقط في المفعول به.", "der Laptop → Ich habe den Laptop. · Ich brauche einen Drucker. · Ich habe keine Maus."], ["بالهاتف نعرّف بأنفسنا بعبارة ثابتة وننهي بتحية خاصة بالهاتف.", "Hier ist Marlene Neumann. · Auf Wiederhören!"]], [["الفعل المساعد للقدرة غير منتظم.", "ich kann · du kannst · er/sie kann · wir können · ihr könnt · Sie können"], ["مع الفعل المساعد يأتي الفعل الأساسي بصيغة المصدر في آخر الجملة.", "Ich kann gut kochen. · Kannst du schwimmen?"], ["للمجاملة والرد عليها.", "Du kannst wirklich toll singen! · Danke sehr! · Vielen Dank!"], ["للهوايات وللطلب بأدب.", "Mein Hobby ist Fußball. · Ich fahre gern Rad. · Kann ich mal telefonieren? · Ja, klar. · Nein, das geht leider nicht."]], [["للاقتراح: الفعل ثم الضمير. وللرد عبارات ثابتة.", "Gehen wir ins Kino? · Gute Idee! · Vielleicht. · Keine Lust. · Leider habe ich keine Zeit."], ["للوجهة مع المحايد والمؤنث والمذكر أشكال مختلفة.", "ins Kino · ins Museum · in die Disco · in den Park"], ["للأيام وأوقات اليوم نستخدم حرفاً، وللساعة حرفاً آخر.", "am Montag · am Abend · um acht Uhr"], ["الفعل يبقى ثانياً في الجملة حتى لو بدأنا بظرف الزمان.", "Ich habe heute keine Zeit. · Heute habe ich keine Zeit."], ["للسؤال عن الساعة وللإجابة عنها.", "Wie spät ist es? · Es ist halb vier (3:30). · Viertel nach drei (3:15). · Viertel vor vier (3:45)."]], [["فعلان للرغبة: الأول للتفضيل العام والثاني للرغبة بأدب.", "ich mag · du magst · er mag · ich möchte · du möchtest · wir möchten"], ["فعل الأكل يغيّر حرف العلة مع ضمير المخاطب والغائب.", "ich esse · du isst · er isst"], ["للنفي: المذكر يأخذ نهاية خاصة، والمؤنث والمحايد لهما صيغتان.", "Ich mag keinen Käse. · Ich habe keine Milch. · Ich habe kein Brot."], ["للتكرار كلمات مرتبة من الأكثر إلى الأقل.", "immer · oft · manchmal · (fast) nie"], ["الاسم المركّب يأخذ أداة الكلمة الأخيرة.", "der Käse + das Brot = das Käsebrot · die Fischsuppe · der Schokoladenkuchen"]], [["الأفعال المنفصلة تنفصل بادئتها وتذهب لآخر الجملة.", "anrufen → Ich rufe dich an. · einsteigen → Ich steige ein. · abfahren → Der Zug fährt ab. · ankommen → Er kommt an."], ["فعل الأخذ غير منتظم.", "ich nehme · du nimmst · er nimmt · wir nehmen"], ["للمواصلات والوجهة تعابير ثابتة.", "mit dem Bus fahren · den Bus nehmen · zur Arbeit · zum Einkaufen · ins Kino"], ["للتكرار وللتوديع عبارات ثابتة.", "täglich · nur am Wochenende · fast nie · Bis bald! · Mach’s gut! · Pass auf dich auf!"]], [["الماضي في الحياة اليومية: فعل الامتلاك المساعد ثم اسم المفعول في آخر الجملة.", "machen → gemacht · lernen → gelernt · arbeiten → gearbeitet · kochen → gekocht"], ["بعض الأفعال تنتهي صيغتها بنهاية مختلفة وقد يتغير حرف العلة.", "essen → gegessen · trinken → getrunken · schlafen → geschlafen · lesen → gelesen · treffen → getroffen"], ["في الأفعال المنفصلة توضع علامة الماضي بين البادئة والجذر.", "einkaufen → eingekauft · aufräumen → aufgeräumt · fernsehen → ferngesehen · anrufen → angerufen"], ["للوقت: من ... إلى ...، وأمس، والأسبوع الماضي.", "von neun bis eins · gestern · letzte Woche · letzten Montag"]], [["الماضي مع أفعال الحركة: فعل الكينونة المساعد ثم اسم المفعول.", "fahren → ist gefahren · fliegen → ist geflogen · gehen → ist gegangen · kommen → ist gekommen"], ["للوجهة: حرف مع المدن ومعظم الدول، وعبارة أخرى مع بعض الدول.", "nach München · nach Deutschland · in die Schweiz · in die Türkei"], ["للشهر والفصل نستخدم حرفاً واحداً، وللماضي عبارات زمنية.", "im Oktober · im Herbst · letztes Jahr · vor drei Monaten"], ["للحديث عن الاحتفال.", "Wann haben Sie das letzte Mal gefeiert? · Wir haben viel getanzt und gelacht."]], [["للسؤال عن مكان وللطلب بأدب.", "Entschuldigen Sie bitte. · Wo ist das Hotel? · Kann ich Sie etwas fragen? · Können Sie mir helfen?"], ["حروف الجر المكانية تأتي مع الحالة الثالثة، والأدوات تتغير بحسب الجنس والجمع.", "im Hotel · am Bahnhof · an der Ampel · vor den Cafés"], ["كلمات الاتجاه.", "geradeaus · nach links · nach rechts · zurück · vorbei"], ["صيغة الأمر الرسمية: الفعل ثم الضمير الرسمي. والأفعال المنفصلة تذهب بادئتها للآخر.", "Gehen Sie nach rechts! · Biegen Sie links ab!"]], [["لكل غرفة أداة ثابتة.", "das Wohnzimmer · das Schlafzimmer · die Küche · das Bad · der Flur · der Balkon · der Garten · der Keller"], ["للملكية مع شخص ثالث: الأولى للمذكر والثانية للمؤنث. ومع المذكر المفعول به تتغير النهاية.", "sein Haus · ihr Haus · Seinen Garten mag ich nicht so."], ["مع الأسماء الخاصة نضيف حرفاً في آخر الاسم.", "Ottos Haus · Vanillas Balkon · Linas Wohnung"], ["للسؤال عن الرأي وللجواب عنه.", "Wie findest du den Garten? · Ich finde den Garten schön. · gemütlich · interessant · langweilig"], ["للطوابق.", "das Erdgeschoss · der erste Stock · der zweite Stock · Die Wohnung ist im zweiten Stock."]], [["ضمائر الحالة الثالثة تأتي مع أفعال الإعجاب والمساعدة والشكر والملكية.", "mir · dir · ihm · ihr · uns · euch · ihnen"], ["في أفعال الإعجاب الشيء هو الفاعل والشخص بالحالة الثالثة.", "Die Stadt gefällt mir. · Das Viertel gefällt ihr nicht. · Das hilft mir. · Ich danke dir."], ["للمكان في المدينة نستخدم حرفاً مع الحالة الثالثة.", "in der Altstadt · im Park · im Museum"], ["للحديث عما نراه من النافذة.", "Aus meinem Fenster sehe ich einen Park. · Ich mag den Blick sehr."], ["للمقارنة بين المدينة والريف.", "Ich lebe gern in der Stadt. · Ich liebe die Ruhe auf dem Land."]], [["للمواعيد ثلاثة أفعال: التحديد والإلغاء والتأجيل.", "einen Termin vereinbaren · einen Termin absagen · einen Termin verschieben"], ["فعل الوجوب غير منتظم، والفعل الأساسي بصيغة المصدر في آخر الجملة.", "ich muss · du musst · er muss · wir müssen · Ich muss am Dienstag arbeiten."], ["الساعة الرسمية بنظام 24 ساعة: نقرأ الساعة ثم الدقائق.", "14:30 = vierzehn Uhr dreißig · 08:15 = acht Uhr fünfzehn · 19:45 = neunzehn Uhr fünfundvierzig"]], [["فعل الرغبة القوية أو الخطة غير منتظم.", "ich will · du willst · er will · wir wollen · Ich will Sängerin werden."], ["فعل الصيرورة يُستخدم مع المهن.", "ich werde · du wirst · er wird · Ich werde Ärztin."], ["مع الفعل المساعد يأتي الفعل الأساسي مصدراً في آخر الجملة.", "Ich will einen Führerschein machen. · Sie will Gitarre lernen."]], [["للتعبير عن الألم.", "Mein Kopf tut weh. · Meine Füße tun weh. · Ich habe Bauchschmerzen."], ["صيغة الأمر الرسمية: الفعل ثم الضمير الرسمي. وكلمة صغيرة تجعل النصيحة ألطف.", "Nehmen Sie doch eine Tablette! · Trinken Sie viel Tee! · Bleiben Sie im Bett!"], ["فعل النصيحة والطلب غير منتظم.", "ich soll · du sollst · er soll · Sie sollen viel trinken."]], [["الماضي البسيط لفعلي الكينونة والامتلاك يُستخدم كثيراً.", "ich war · du warst · er war · wir waren · ich hatte · du hattest · er hatte · wir hatten"], ["للمقارنة بين الماضي والحاضر.", "Früher hatte er lange Haare. · Heute hat er kurze Haare."], ["للوصف ولإبداء الرأي.", "Er sieht nett aus. · Ich finde sie sympathisch."]], [["الأمر للمخاطب المفرد: نحذف الضمير ونحذف نهاية المخاطب من الفعل.", "Komm sofort runter! · Räum dein Zimmer auf! · Mach das Fenster zu!"], ["الأمر للجمع: صيغة المخاطب الجمع بدون الضمير، ونضيف كلمة الأدب.", "Kommt bitte schnell! · Räumt jetzt auf!"], ["في الأفعال المنفصلة تذهب البادئة لآخر الجملة.", "Räum die Küche auf! · Mach das Licht aus! · Ruf mich an!"]], [["فعل الإذن غير منتظم، وإذا نفيناه صار منعاً.", "ich darf · du darfst · er darf · wir dürfen · Hier darf man nicht rauchen."], ["فعل الوجوب، والنفي معه يعني أنه ليس مضطراً.", "Bei Rot musst du stehen. · Du musst nicht kommen."], ["كلمة للشخص العام، وكلمتان للمسموح والممنوع.", "man · erlaubt · verboten · Parken ist erlaubt. · Rauchen ist verboten."]], [["للمقارنة نضيف نهاية للصفة، وللتفضيل الأعلى نستخدم تركيباً خاصاً.", "schön → schöner → am schönsten · gut → besser → am besten"], ["فعل للملاءمة وفعل للإعجاب، والشخص بالحالة الثالثة.", "Die Hose passt mir. · Das Hemd gefällt ihm."], ["للسؤال عن الرأي بالملابس وللإجابة.", "Wie findest du die Schuhe? · Ich finde die Schuhe super."]], [["للحديث عن الطقس نستخدم ضميراً ثابتاً.", "Es regnet. · Es schneit. · Es ist kalt. · Es sind 25 Grad."], ["للحديث عن الماضي.", "Gestern hat es geregnet. · Es war sehr windig."], ["للسؤال عن الطقس وللوصف.", "Wie ist das Wetter? · Die Sonne scheint."]], [["الأرقام الترتيبية مع التاريخ.", "am ersten · am zweiten · am dritten · am vierten · am zwanzigsten · Heute ist der vierte Mai."], ["للتهنئة وللتفضيل.", "Herzlichen Glückwunsch zum Geburtstag! · Ich würde am liebsten jeden Tag feiern."], ["للدعوة وللرد عليها.", "Ich lade dich zur Party ein. · Ich komme gern! · Leider kann ich nicht."]]];
+for (var ri = 0; ri < RULES2.length; ri++) {
+  if (T[ri]) T[ri].r = RULES2[ri];
+}
+var LN = ["ah", "beh", "tseh", "deh", "eh", "eff", "geh", "hah", "ih", "jott", "kah", "ell", "emm", "enn", "oh", "peh", "kuh", "err", "ess", "teh", "uh", "fau", "weh", "iks", "\xFCpsilon", "tsett", "\xE4h", "\xF6h", "\xFCh", "ess-tsett"];
+function speakLetter(i) {
+  speakR(LN[i], .8);
+}
+var _abcD = abc;
+window.abc = function abcD(t, s) {
+  _abcD(t, s);
+  if (t === "l") {
+    var g = document.querySelector(".lg");
+    if (g && g.previousElementSibling && g.previousElementSibling.classList.contains("hint")) g.parentNode.removeChild(g.previousElementSibling);
+    [].forEach.call(document.querySelectorAll(".lt"), function (b, i) {
+      b.onclick = function () {
+        abc("l", i);
+        speakLetter(i);
+      };
+    });
+  }
+};
+var _atF = applyTheme;
+window.applyTheme = function atF() {
+  _atF();
+  if (window.__varfix) window.__varfix();
+};
+applyTheme();
+setInterval(applyTheme, 600000);
+home();
+window.__ok = 1;
+</script>
+</body>
+</html>
